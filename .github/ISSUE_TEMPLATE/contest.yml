@@ -1,0 +1,16 @@
+name: Add or fix a contest
+description: Tell us about a contest that is missing, or a detail that is wrong. 漏了或者写错了的比赛
+labels: [contest]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Official contest page
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: What should we know?
+      description: For a new contest, the prize and the deadline if you have them. For a fix, what is wrong. 中文、英文都可以
