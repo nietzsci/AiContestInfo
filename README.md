@@ -1,6 +1,6 @@
 # AI competitions and hackathons open now
 
-**98 contests, $4,495,922 in cash prizes.** Updated December 9, 2026.
+**99 contests, $4,495,922 in cash prizes.** Updated December 10, 2026.
 
 Every contest here is open for entry and has been checked against its official rules: the prize, the deadline, who can enter and who runs it. Contests with an entry fee or an organizer we can't identify are left out. "Open" in the last column means no limit to one group; some contests still exclude a few countries, which each contest page lists.
 
@@ -68,6 +68,7 @@ Every contest here is open for entry and has been checked against its official r
 | Jan 3, 18:29 | **[DataForge 2027](https://aicontest.info/contest/dataforge-2027/)**<br>After an online quiz and a written proposal, finalists build AI/ML models in 24 hours on site. | $860 | [IIT Roorkee](https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285) | Students in India only, finale in Roorkee |
 | Jan 5, 23:59 | **[Physical Engineering’s Last Exam](https://aicontest.info/contest/physical-engineerings-last-exam/)**<br>Build an open-source agent harness to solve real civil, structural, electrical, and mechanical engineering problems. | $400,000 | [Google](https://www.kaggle.com/competitions/physical-engineerings-last-exam) | Open |
 | Jan 6, 06:30 | **[NeuroHack](https://aicontest.info/contest/neurohack/)**<br>Recognize emotions from EEG data, with the second round and final held in person in Chennai | $859 | [IIT Madras](https://unstop.com/hackathons/neurohack-2027-iit-madras-1781449) | Students only, Round 2 on-site in Chennai |
+| Jan 6, 15:59 | **[iconfont x Tmall Campus AI Video Contest](https://aicontest.info/contest/iconfont-ai-video-2027/)**<br>Make an AI short of 50 seconds or more with if Studio, on any subject. | iPhone 18 Pro Max | [iconfont](https://www.iconfont.cn/activity/entries/index?activity_id=17) | Open |
 | Jan 6, 23:59 | **[NFL Big Data Bowl 2027](https://aicontest.info/contest/nfl-big-data-bowl-2027/)**<br>Use NFL Scouting Combine sensor data to find signals that predict professional on-field performance. | $100,000 | [NFL](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027) | Open |
 | Jan 8, 07:45 | **[Chroma Awards Season 2](https://aicontest.info/contest/chroma-awards-season-2/)**<br>Make a short film, ad, music video or web game with AI, judged in five divisions. | $333,500 | [ElevenLabs](https://www.chromaawards.com/) | Open |
 | Jan 8, 23:59 | **[PTCG AI Battle Challenge Playground](https://aicontest.info/contest/ptcg-ai-battle-challenge-playground/)**<br>Train an AI agent to play the Pokémon Trading Card Game and battle on the leaderboard. | Kaggle swag | [The Pokémon Company](https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground) | Open |

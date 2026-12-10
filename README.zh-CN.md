@@ -1,6 +1,6 @@
 # 正在报名的 AI 比赛和黑客松
 
-**98 场，现金奖金合计约 $4,495,922。** 2026 年 12 月 10 日更新。
+**99 场，现金奖金合计约 $4,495,922。** 2026 年 12 月 10 日更新。
 
 这里的比赛都还在报名，上架前对着官网核过奖金、截止时间、参赛资格和主办方。收报名费的、查不到主办方的不收。
 
@@ -68,6 +68,7 @@
 | 1月4日 02:29 | **[DataForge 2027](https://aicontest.nietzsci.com/contest/dataforge-2027/)**<br>测验、交方案后线下 24 小时做 AI/ML 模型 | $860 | [IIT Roorkee](https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285) | 不可以，限印度在校生，决赛到鲁尔基 |
 | 1月6日 07:59 | **[Physical Engineering’s Last Exam](https://aicontest.nietzsci.com/contest/physical-engineerings-last-exam/)**<br>给大模型搭 agent 框架，去做土木、结构、电气、机械的真实工程题 | $400,000 | [Google](https://www.kaggle.com/competitions/physical-engineerings-last-exam) | 可以 |
 | 1月6日 14:30 | **[NeuroHack](https://aicontest.nietzsci.com/contest/neurohack/)**<br>用脑电数据做情绪识别，复赛和决赛在金奈线下 | $859 | [IIT Madras](https://unstop.com/hackathons/neurohack-2027-iit-madras-1781449) | 不可以，限在校生，复赛要到金奈 |
+| 1月6日 23:59 | **[iconfont × 天猫校园 AI 视频大赛](https://aicontest.nietzsci.com/contest/iconfont-ai-video-2027/)**<br>用 if Studio 做一条 50 秒以上的 AI 短片，题材不限 | iPhone 18 Pro Max | [iconfont](https://www.iconfont.cn/activity/entries/index?activity_id=17) | 可以 |
 | 1月7日 07:59 | **[NFL Big Data Bowl 2027](https://aicontest.nietzsci.com/contest/nfl-big-data-bowl-2027/)**<br>用选秀体测的传感器数据，找出能预测职业赛场表现的信号 | $100,000 | [NFL](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027) | 可以 |
 | 1月8日 15:45 | **[Chroma Awards Season 2](https://aicontest.nietzsci.com/contest/chroma-awards-season-2/)**<br>用 AI 做短片、广告、MV 或网页游戏，5 个大类分别评奖 | $333,500 | [ElevenLabs](https://www.chromaawards.com/) | 可以 |
 | 1月9日 07:59 | **[PTCG AI Battle Challenge Playground](https://aicontest.nietzsci.com/contest/ptcg-ai-battle-challenge-playground/)**<br>训练一个玩宝可梦集换式卡牌游戏的 AI Agent，在排行榜上对战。 | Kaggle 周边 | [The Pokémon Company](https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground) | 可以 |
