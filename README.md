@@ -1,6 +1,6 @@
 # AI competitions and hackathons open now
 
-**126 contests, $13,892,991 in cash prizes.** Updated December 12, 2026.
+**125 contests, $13,892,991 in cash prizes.** Updated December 12, 2026.
 
 Every contest here is open for entry and has been checked against its official rules: the prize, the deadline, who can enter and who runs it. Contests with an entry fee or an organizer we can't identify are left out. "Open" in the last column means no limit to one group; some contests still exclude a few countries, which each contest page lists.
 
@@ -10,7 +10,6 @@ Every contest here is open for entry and has been checked against its official r
 
 | Deadline (UTC) | Contest | Prize | Run by | Who can enter |
 | --- | --- | --- | --- | --- |
-| Dec 12, 02:00 | **[Relate by Neo4j Hackathon](https://aicontest.info/contest/relate-by-neo4j-hackathon/)**<br>Build a project using Relate, Neo4j's embedded graph database for AI agents. | Mac Studio M5 Max | [Neo4j](https://relate.devpost.com/) | Open |
 | Dec 13, 11:30 | **[Underwater Vessel Noise Challenge](https://aicontest.info/contest/underwater-vessel-noise-challenge/)**<br>Use machine learning to predict vessel noise energy share and evidence score from underwater acoustic data. | $5,000 | [French Embassy in South Africa](https://zindi.world/competitions/french-embassy-underwater-vessel-noise-challenge) | Open |
 | Dec 13, 23:29 | **[Dis-Chem Product Data Enrichment Challenge](https://aicontest.info/contest/dis-chem-product-data-enrichment-challenge/)**<br>Complete and validate Dis-Chem product catalog records from multiple data sources. | $5,000 | [Dis-Chem](https://zindi.world/competitions/dischem-product-data-entichment-challenge) | Open |
 | Dec 13, 23:29 | **[Fongbe Tonal ASR Challenge](https://aicontest.info/contest/fongbe-tonal-asr-challenge/)**<br>Fongbe tonal speech recognition, inference must run on a single CPU thread. | $5,000 | [Benin MTDI](https://zindi.world/competitions/frugal-tonal-asr-challenge-for-fongbe) | Open |
@@ -35,12 +34,12 @@ Every contest here is open for entry and has been checked against its official r
 | Dec 18, 15:59 | **[GLM-5.3-Flash Inference Challenge on Ascend](https://aicontest.info/contest/ascend-glm-flash-inference-2026/)**<br>Speed up GLM-5.3-Flash inference on Ascend NPUs. | HUAWEI Pura X Max | [Huawei](https://competition.gitcode.com/competition/2129630048986300418/intro) | Open |
 | Dec 18, 15:59 | **[Guan'ou Hackathon 2026](https://aicontest.info/contest/guanou-hackathon-kunming-2026/)**<br>Build AI apps for businesses in Kunming's Guandu district, with a 26-hour final on site. | ¥142,000 | [Guandu District, Kunming](https://hackathon.sparko.cn/) | In-person final in Kunming, China |
 | Dec 18, 16:00 | **[AI Agents for Founders Challenge](https://aicontest.info/contest/ai-agents-for-founders-challenge/)**<br>Students worldwide team up to build AI agents that save founders time, using only free models. | €1,000 | [HETIC](https://ai-agents-founders-hetic-26.devpost.com/) | Higher education students only |
+| Dec 19, 07:59 | **[OpenGame Game Jam #1](https://aicontest.info/contest/opengame-game-jam-1/)**<br>Make a browser game in a month; AI-generated assets and code are allowed. | $100,000 | [OpenGame](https://opengame.io/rules) | Open |
 
 ## Later in December 2026
 
 | Deadline (UTC) | Contest | Prize | Run by | Who can enter |
 | --- | --- | --- | --- | --- |
-| Dec 19, 07:59 | **[OpenGame Game Jam #1](https://aicontest.info/contest/opengame-game-jam-1/)**<br>Make a browser game in a month; AI-generated assets and code are allowed. | $100,000 | [OpenGame](https://opengame.io/rules) | Open |
 | Dec 19, 15:59 | **[Primebot Star Creator Contest: Idea Round](https://aicontest.info/contest/qiyuan-star-robot-2026/)**<br>Come up with an app idea for a robot, no coding needed. | ¥66,000 | [Primebot](https://dev.primebot.com/contest/1) | Open |
 | Dec 20, 14:59 | **[AI WINTER MAGIC 2026](https://aicontest.info/contest/ai-winter-magic-2026/)**<br>Make short winter, Christmas or New Year videos or images with generative AI. | $9,044 | [JACIO](https://jacio.or.jp/aiwintermagic2026) | Open |
 | Dec 20, 14:59 | **[YBM Booster AI Video Contest](https://aicontest.info/contest/ybm-booster-ai-video-contest/)**<br>Make an AI video of up to 30 seconds for a Korean college entrance exam English textbook. | $3,790 | [YBM](https://www.ybmbooksam.com/html/event/booster_ai_2027/index.html?eventSeq=10116) | Open |

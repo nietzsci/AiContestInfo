@@ -1,6 +1,6 @@
 # 正在报名的 AI 比赛和黑客松
 
-**126 场，现金奖金合计约 $13,892,991。** 2026 年 12 月 12 日更新。
+**125 场，现金奖金合计约 $13,892,991。** 2026 年 12 月 12 日更新。
 
 这里的比赛都还在报名，上架前对着官网核过奖金、截止时间、参赛资格和主办方。收报名费的、查不到主办方的不收。
 
@@ -10,7 +10,6 @@
 
 | 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
 | --- | --- | --- | --- | --- |
-| 12月12日 10:00 | **[Relate by Neo4j Hackathon](https://aicontest.nietzsci.com/contest/relate-by-neo4j-hackathon/)**<br>用 Neo4j 面向 AI Agent 的嵌入式图数据库 Relate 做项目 | Mac Studio M5 Max | [Neo4j](https://relate.devpost.com/) | 可以 |
 | 12月13日 19:30 | **[Underwater Vessel Noise Challenge](https://aicontest.nietzsci.com/contest/underwater-vessel-noise-challenge/)**<br>用机器学习从水下声学数据预测船只噪声能量占比和证据分数 | $5,000 | [French Embassy in South Africa](https://zindi.world/competitions/french-embassy-underwater-vessel-noise-challenge) | 可以 |
 | 12月14日 07:29 | **[Dis-Chem Product Data Enrichment Challenge](https://aicontest.nietzsci.com/contest/dis-chem-product-data-enrichment-challenge/)**<br>从多来源数据中补全并校验 Dis-Chem 产品目录记录 | $5,000 | [Dis-Chem](https://zindi.world/competitions/dischem-product-data-entichment-challenge) | 可以 |
 | 12月14日 07:29 | **[Fongbe Tonal ASR Challenge](https://aicontest.nietzsci.com/contest/fongbe-tonal-asr-challenge/)**<br>Fongbe 语带声调语音识别，推理只能用单个 CPU 线程 | $5,000 | [Benin MTDI](https://zindi.world/competitions/frugal-tonal-asr-challenge-for-fongbe) | 可以 |
@@ -35,12 +34,12 @@
 | 12月18日 23:59 | **[GLM-5.3-Flash 推理性能挑战赛](https://aicontest.nietzsci.com/contest/ascend-glm-flash-inference-2026/)**<br>在昇腾上把 GLM-5.3-Flash 推理调快 | HUAWEI Pura X Max | [华为](https://competition.gitcode.com/competition/2129630048986300418/intro) | 可以 |
 | 12月18日 23:59 | **[2026 官鸥黑客松](https://aicontest.nietzsci.com/contest/guanou-hackathon-kunming-2026/)**<br>给昆明官渡的企业做 AI 应用，26 小时现场决赛 | ¥142,000 | [昆明市官渡区](https://hackathon.sparko.cn/) | 可以，决赛要到昆明线下 |
 | 12月19日 00:00 | **[AI Agents for Founders Challenge](https://aicontest.nietzsci.com/contest/ai-agents-for-founders-challenge/)**<br>全球高校生组队做帮创始人省时间的 AI 代理，只许用免费模型 | €1,000 | [HETIC](https://ai-agents-founders-hetic-26.devpost.com/) | 可以，限高校在读生 |
+| 12月19日 15:59 | **[OpenGame Game Jam #1](https://aicontest.nietzsci.com/contest/opengame-game-jam-1/)**<br>一个月做一款网页游戏，素材和代码都能用 AI 生成 | $100,000 | [OpenGame](https://opengame.io/rules) | 可以 |
 
 ## 12 月晚些时候截止
 
 | 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
 | --- | --- | --- | --- | --- |
-| 12月19日 15:59 | **[OpenGame Game Jam #1](https://aicontest.nietzsci.com/contest/opengame-game-jam-1/)**<br>一个月做一款网页游戏，素材和代码都能用 AI 生成 | $100,000 | [OpenGame](https://opengame.io/rules) | 可以 |
 | 12月19日 23:59 | **[启元星计划创作者大赛：创意征集赛](https://aicontest.nietzsci.com/contest/qiyuan-star-robot-2026/)**<br>想一个机器人应用的点子，不用写代码 | ¥66,000 | [启元机器人](https://dev.primebot.com/contest/1) | 可以 |
 | 12月20日 22:59 | **[AI WINTER MAGIC 2026](https://aicontest.nietzsci.com/contest/ai-winter-magic-2026/)**<br>用生成式 AI 做冬季、圣诞、新年主题的短视频或图片 | $9,044 | [JACIO](https://jacio.or.jp/aiwintermagic2026) | 没确认 |
 | 12月20日 22:59 | **[YBM Booster AI 视频大赛](https://aicontest.nietzsci.com/contest/ybm-booster-ai-video-contest/)**<br>给韩国高考英语教材做 30 秒内的 AI 视频 | $3,790 | [YBM](https://www.ybmbooksam.com/html/event/booster_ai_2027/index.html?eventSeq=10116) | 没确认 |
