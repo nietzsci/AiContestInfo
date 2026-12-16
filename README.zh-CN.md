@@ -1,6 +1,6 @@
 # 正在报名的 AI 比赛和黑客松
 
-**160 场，现金奖金合计约 $17,661,288。** 2026 年 12 月 16 日更新。
+**164 场，现金奖金合计约 $18,169,294。** 2026 年 12 月 17 日更新。
 
 这里的比赛都还在报名，上架前对着官网核过奖金、截止时间、参赛资格和主办方。收报名费的、查不到主办方的不收。
 
@@ -29,6 +29,7 @@
 | 12月21日 13:00 | **[Arbiter Hacks V1](https://aicontest.nietzsci.com/contest/arbiter-hacks-v1/)**<br>学生黑客松，分开放创新和 Rethinking Waste 两赛道，做项目赢现金 | $7,800 | [Arbiter](https://arbiter-hacks-v1.devpost.com/) | 可以，限 13 岁以上学生 |
 | 12月21日 15:59 | **[Burn The Chat](https://aicontest.nietzsci.com/contest/burn-the-chat-openui/)**<br>用开源工具 OpenUI 让 AI 用界面来回答 | $1,500 | [Thesys](https://www.burnthechat.com/) | 可以 |
 | 12月21日 15:59 | **[Fireworks Ultra-fast Buildathon](https://aicontest.nietzsci.com/contest/fireworks-ultra-fast-buildathon/)**<br>用 Fireworks Nexus 一周做一个新项目 | $90,000 | [Fireworks AI](https://ultra-fast-buildathon.fireworks.ai/) | 没确认 |
+| 12月21日 23:59 | **[华为云码道零门槛训练营](https://aicontest.nietzsci.com/contest/huaweicloud-codearts-camp-2026/)**<br>用华为云码道的 AI 智能体做个小作品，写成博文领现金 | ¥7,350 | [华为](https://competitions.atomgit.com/competition/2122945152518844418/intro) | 可以，赛道一限码道新用户 |
 | 12月22日 01:00 | **[Dark Factory Hackathon](https://aicontest.nietzsci.com/contest/starfield-dark-factory-hackathon/)**<br>让至少 3 个编程 Agent 自己分工，做出一个应用 | $3,500 | [Starfield Labs](https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon) | 可以 |
 | 12月22日 23:00 | **[Nano Banana 3 Winter Magic Challenge](https://aicontest.nietzsci.com/contest/nano-banana-3-winter-magic-challenge/)**<br>用 Nano Banana 3 生成冬季主题图，评委选 5 张 | $25,000 | [Picsart](https://picsart.com/picsart-x-nano-banana-3-winter-magic-challenge/) | 可以 |
 | 12月23日 04:00 | **[Codegeist 2026](https://aicontest.nietzsci.com/contest/codegeist-2026/)**<br>用 Atlassian Forge 做一个给团队提供上下文的应用，3 个赛道各取前三 | $120,000 | [Atlassian](https://codegeist2026.devpost.com/) | 可以 |
@@ -135,6 +136,8 @@
 | 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
 | --- | --- | --- | --- | --- |
 | 2月1日 06:59 | **[Ultimate AI Game Hackathon](https://aicontest.nietzsci.com/contest/ultimate-ai-game-hackathon/)**<br>用 AI 做一款能玩的游戏，类型、平台、引擎都不限 | PS5 Pro + GTA VI | [Starfield Labs](https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon) | 可以 |
+| 2月1日 12:00 | **[鲲鹏高性能计算全球挑战赛 S3 赛季](https://aicontest.nietzsci.com/contest/kunpeng-hpc-challenge-s3/)**<br>在鲲鹏平台上优化 WRF 和 OpenFOAM 的求解性能 | ¥280,000 | [华为](https://www.hikunpeng.com/developer/contests/details/7dd2a94d2ce4489d95b295af4594e45a) | 可以 |
+| 2月1日 12:00 | **[昇腾算子挑战赛 S10 赛季](https://aicontest.nietzsci.com/contest/ascend-operator-challenge-s10/)**<br>给昇腾 NPU 写 5 个常用算子，按性能排名 | ¥120,000 | [华为](https://www.hiascend.com/developer/contests/details/6c5600918af74ed79da00256c7a8813e) | 可以 |
 | 2月1日 12:59 | **[FrontierOR Challenge](https://aicontest.nietzsci.com/contest/frontieror-challenge/)**<br>搭一套智能体流程，让它自己给运筹优化问题设计算法 | $21,000 | [Alpha Z](https://frontieror-challenge.com/) | 可以 |
 | 2月1日 15:59 | **[AI Hardware Creative Challenge](https://aicontest.nietzsci.com/contest/ai-hardware-creative-challenge/)**<br>做一个带 AI 功能、能实际跑起来的硬件作品并写完整报告 | $2,000 | [Tindie](https://www.tindie.com/campaigns/ai-hardware-2026/) | 可以 |
 | 2月1日 23:00 | **[Speed Demon II](https://aicontest.nietzsci.com/contest/speed-demon-2/)**<br>带着 AI Agent，把慢语言的代码跑到最快 | $2,000 | [Hackathon Raptors](https://speeddemon.dev/2027/) | 可以 |
@@ -176,6 +179,7 @@
 | 3月22日 01:00 | **[WiCS Geaux Hack 2027](https://aicontest.nietzsci.com/contest/wics-geaux-hack-2027/)**<br>到 LSU 线下组队做应用，AI/ML 是 5 个赛道之一 | 4 个 Logitech G PRO X 游戏耳机 | [LSU WiCS](https://wics-geaux-hack-2027.devpost.com/) | 不可以，限美国，要到 LSU 线下 |
 | 3月23日 11:59 | **[Lee Family AI Prize Competition](https://aicontest.nietzsci.com/contest/lee-family-ai-prize-competition/)**<br>Lehigh 学生用 AI 解决一个真实问题，做出能演示的方案 | $20,000 | [Lehigh](https://ai.lehigh.edu/lee-family-ai-prize-competition) | 不可以，限 Lehigh 在校生 |
 | 3月29日 18:00 | **[第七届华为大学生电力电子创新大赛](https://aicontest.nietzsci.com/contest/huawei-power-electronics-2027/)**<br>给 AI 数据中心的 GPU 服务器设计一个 2000W 电源模块 | ¥795,000 | [华为](https://developer.huaweicloud.com/competition/information/1300000382/introduction) | 可以，限高校在校本硕博学生 |
+| 3月31日 23:59 | **[奥林帕斯奖 2026](https://aicontest.nietzsci.com/contest/huawei-olympus-mons-awards-2026/)**<br>面向全球征集 Agentic AI 数据存储难题的解法 | ¥3,000,000 | [华为](https://e.huawei.com/cn/topic/storage/olympus-mons-awards) | 可以，限科研人员和团队 |
 | 3月31日 23:59 | **[第七届西藏网络影像节：AI 创意单元](https://aicontest.nietzsci.com/contest/tibet-online-image-festival-7/)**<br>用 AI 做一件西藏题材的图片、视频或音乐 | ¥514,000 | [西藏自治区党委网信办](https://wlt.xizang.gov.cn/xwzx_69/tzgg/202609/t20260920_559835.html) | 可以 |
 | 3月31日 23:59 | **[2027 移远开发者大赛](https://aicontest.nietzsci.com/contest/quectel-developer-2027/)**<br>用移远的开发板做物联网、AI 或机器人作品 | ¥600,000 | [移远通信](https://www.quectel.com.cn/qdc) | 可以 |
 | 3月31日 23:59 | **[2026-2027 紫金奖 AIGC 创意大赛](https://aicontest.nietzsci.com/contest/zijin-award-aigc-2027/)**<br>用 AI 做短视频或中长视频，已上线的 AI 短剧另设单项奖 | ¥1,440,000 | [江苏省广播电视总台](https://hd3.jstv.com/zijinaigc/index.html) | 可以 |
