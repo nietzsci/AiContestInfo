@@ -1,6 +1,6 @@
 # AI competitions and hackathons open now
 
-**182 contests, $18,997,926 in cash prizes.** Updated December 17, 2026.
+**180 contests, $18,988,425 in cash prizes.** Updated December 17, 2026.
 
 Every contest here is open for entry and has been checked against its official rules: the prize, the deadline, who can enter and who runs it. Contests with an entry fee or an organizer we can't identify are left out. "Open" in the last column means no limit to one group; some contests still exclude a few countries, which each contest page lists.
 
@@ -10,8 +10,6 @@ Every contest here is open for entry and has been checked against its official r
 
 | Deadline (UTC) | Contest | Prize | Run by | Who can enter |
 | --- | --- | --- | --- | --- |
-| Dec 17, 15:59 | **[AI Enterprise Hackathon: Yonglian](https://aicontest.info/contest/yonglian-ai-hackathon-2026/)**<br>Stay in Yonglian Village in Zhangjiagang and build AI tools for its businesses. | ¥61,000 | [Yonglian Industry](https://apply.orionsheep.com/yl/) | In person in Zhangjiagang, China |
-| Dec 17, 18:31 | **[Pixels To Prognosis](https://aicontest.info/contest/pixels-to-prognosis/)**<br>Train a glioma segmentation model on brain MRI, with an in-person final in Chennai | $376 | [IIT Madras](https://unstop.com/hackathons/pixels-to-prognosis-iit-madras-1781358) | Students only, final on-site in Chennai |
 | Dec 18, 15:59 | **[GLM-5.3-Flash Inference Challenge on Ascend](https://aicontest.info/contest/ascend-glm-flash-inference-2026/)**<br>Speed up GLM-5.3-Flash inference on Ascend NPUs. | HUAWEI Pura X Max | [Huawei](https://competition.gitcode.com/competition/2129630048986300418/intro) | Open |
 | Dec 18, 16:00 | **[AI Agents for Founders Challenge](https://aicontest.info/contest/ai-agents-for-founders-challenge/)**<br>Students worldwide team up to build AI agents that save founders time, using only free models. | €1,000 | [HETIC](https://ai-agents-founders-hetic-26.devpost.com/) | Higher education students only |
 | Dec 19, 01:00 | **[PICO Space Program 2026 China Developer Contest](https://aicontest.info/contest/pico-space-program-2026-china/)**<br>Build spatial apps for PICO headsets, and use AI coding assistants to develop them. | ¥300,000 | [PICO](https://spaceprogram-cn.picoxr.com/) | Final pitch held in person in Beijing |
@@ -37,13 +35,13 @@ Every contest here is open for entry and has been checked against its official r
 | Dec 23, 18:00 | **[Adversarial Fine-Tuning Challenge](https://aicontest.info/contest/adversarial-fine-tuning-challenge/)**<br>Write a training dataset and test whether fine-tuning can break a large model's safety guardrails. | $90,000 | [Gray Swan](https://app.grayswan.ai/arena/challenge/adversarial-fine-tuning) | Open |
 | Dec 23, 18:29 | **[Night Shift](https://aicontest.info/contest/night-shift-wemakedevs/)**<br>Build a team of AI agents that finishes routine development chores by itself overnight. | $3,500 | [WeMakeDevs](https://www.wemakedevs.org/hackathons/nightshift) | Open |
 | Dec 23, 19:00 | **[Indirect Prompt Injection: Dec 2026](https://aicontest.info/contest/indirect-prompt-injection-dec-2026/)**<br>Hide instructions in emails, support tickets and similar content, and see whether AI agents fall for them. | $33,000 | [Gray Swan](https://app.grayswan.ai/arena/challenge/ipi-dec-2026) | Open |
+| Dec 24, 07:59 | **[OpenClaw Challenge: Round 2](https://aicontest.info/contest/openclaw-challenge-round-2/)**<br>Use OpenClaw to build an automated workflow that solves a real problem. | NVIDIA DGX Spark | [OpenClaw](https://dev.to/challenges/openclaw-2026-12-16) | Hardware prize for 32 countries and regions only |
+| Dec 24, 15:59 | **[Chuangyi Wujie AI Film Contest](https://aicontest.info/contest/qixiang-chuangyi-wujie-2026/)**<br>Make a story film or a creative short with Qixiang AI, on any theme. | ¥200,000 | [Qixiang AI](https://www.qixiangai.com.cn/film) | Open |
 
 ## Later in December 2026
 
 | Deadline (UTC) | Contest | Prize | Run by | Who can enter |
 | --- | --- | --- | --- | --- |
-| Dec 24, 07:59 | **[OpenClaw Challenge: Round 2](https://aicontest.info/contest/openclaw-challenge-round-2/)**<br>Use OpenClaw to build an automated workflow that solves a real problem. | NVIDIA DGX Spark | [OpenClaw](https://dev.to/challenges/openclaw-2026-12-16) | Hardware prize for 32 countries and regions only |
-| Dec 24, 15:59 | **[Chuangyi Wujie AI Film Contest](https://aicontest.info/contest/qixiang-chuangyi-wujie-2026/)**<br>Make a story film or a creative short with Qixiang AI, on any theme. | ¥200,000 | [Qixiang AI](https://www.qixiangai.com.cn/film) | Open |
 | Dec 25, 14:59 | **[Pollo AI Christmas Video Challenge 2026 (Japan)](https://aicontest.info/contest/pollo-ai-christmas-video-challenge-2026/)**<br>Use Pollo MCP 2.0 to make a Christmas short film of 20 to 40 seconds. | $759 | [Pollo AI](https://pollo.ai/ja/hub/pollo-ai-christmas-video-challenge-2026) | Open |
 | Dec 25, 15:59 | **[Kling AI x WaytoAGI: Zhou Shen AI Music Video Contest](https://aicontest.info/contest/kling-shengruge-aimv-2026/)**<br>Make an AI music video of 60 seconds or longer for a song by Chinese singer Zhou Shen. | ¥116,208 | [Kling AI](https://hackathon.waytoagi.com/c/kling-aimv) | Open |
 | Dec 25, 15:59 | **[TRAE AI University Creativity Contest](https://aicontest.info/contest/trae-university-2026/)**<br>Build something people can try from scratch with TRAE, as a solo entrant. | ¥139,000 | [ByteDance](https://forum.trae.cn/t/topic/604504) | University students in China only |

@@ -1,6 +1,6 @@
 # 正在报名的 AI 比赛和黑客松
 
-**182 场，现金奖金合计约 $18,997,926。** 2026 年 12 月 17 日更新。
+**180 场，现金奖金合计约 $18,988,425。** 2026 年 12 月 18 日更新。
 
 这里的比赛都还在报名，上架前对着官网核过奖金、截止时间、参赛资格和主办方。收报名费的、查不到主办方的不收。
 
@@ -10,8 +10,6 @@
 
 | 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
 | --- | --- | --- | --- | --- |
-| 12月17日 23:59 | **[AI 入企黑客松：永联实业专场](https://aicontest.nietzsci.com/contest/yonglian-ai-hackathon-2026/)**<br>住进张家港永联村，给村办企业做 AI 工具 | ¥61,000 | [永联实业](https://apply.orionsheep.com/yl/) | 可以，要到张家港线下参赛 |
-| 12月18日 02:31 | **[Pixels To Prognosis](https://aicontest.nietzsci.com/contest/pixels-to-prognosis/)**<br>用脑部 MRI 训练胶质瘤分割模型，决赛到金奈线下 | $376 | [IIT Madras](https://unstop.com/hackathons/pixels-to-prognosis-iit-madras-1781358) | 不可以，限在校生，决赛要到金奈 |
 | 12月18日 23:59 | **[GLM-5.3-Flash 推理性能挑战赛](https://aicontest.nietzsci.com/contest/ascend-glm-flash-inference-2026/)**<br>在昇腾上把 GLM-5.3-Flash 推理调快 | HUAWEI Pura X Max | [华为](https://competition.gitcode.com/competition/2129630048986300418/intro) | 可以 |
 | 12月19日 00:00 | **[AI Agents for Founders Challenge](https://aicontest.nietzsci.com/contest/ai-agents-for-founders-challenge/)**<br>全球高校生组队做帮创始人省时间的 AI 代理，只许用免费模型 | €1,000 | [HETIC](https://ai-agents-founders-hetic-26.devpost.com/) | 可以，限高校在读生 |
 | 12月19日 09:00 | **[PICO Space Program 2026 中国区开发者大赛](https://aicontest.nietzsci.com/contest/pico-space-program-2026-china/)**<br>给 PICO 头显做空间应用，可以用 AI 编程助手开发 | ¥300,000 | [PICO](https://spaceprogram-cn.picoxr.com/) | 可以，决赛要到北京路演 |
@@ -37,13 +35,13 @@
 | 12月24日 02:00 | **[Adversarial Fine-Tuning Challenge](https://aicontest.nietzsci.com/contest/adversarial-fine-tuning-challenge/)**<br>写一份训练数据，测微调能不能破掉大模型的安全防护 | $90,000 | [Gray Swan](https://app.grayswan.ai/arena/challenge/adversarial-fine-tuning) | 可以 |
 | 12月24日 02:29 | **[Night Shift](https://aicontest.nietzsci.com/contest/night-shift-wemakedevs/)**<br>做一组 AI Agent，夜里自己把开发杂活干完 | $3,500 | [WeMakeDevs](https://www.wemakedevs.org/hackathons/nightshift) | 可以 |
 | 12月24日 03:00 | **[Indirect Prompt Injection: Dec 2026](https://aicontest.nietzsci.com/contest/indirect-prompt-injection-dec-2026/)**<br>在邮件、工单这类内容里藏指令，看 AI 智能体会不会上当 | $33,000 | [Gray Swan](https://app.grayswan.ai/arena/challenge/ipi-dec-2026) | 可以 |
+| 12月24日 15:59 | **[OpenClaw Challenge: Round 2](https://aicontest.nietzsci.com/contest/openclaw-challenge-round-2/)**<br>用 OpenClaw 做个解决真实问题的自动化流程 | NVIDIA DGX Spark | [OpenClaw](https://dev.to/challenges/openclaw-2026-12-16) | 不可以，32 个国家和地区能领实物奖 |
+| 12月24日 23:59 | **[创意无界 AI 影视创作大赛](https://aicontest.nietzsci.com/contest/qixiang-chuangyi-wujie-2026/)**<br>用奇想 AI 做剧情片或创意短片，不限主题 | ¥200,000 | [奇想AI](https://www.qixiangai.com.cn/film) | 可以 |
 
 ## 12 月晚些时候截止
 
 | 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
 | --- | --- | --- | --- | --- |
-| 12月24日 15:59 | **[OpenClaw Challenge: Round 2](https://aicontest.nietzsci.com/contest/openclaw-challenge-round-2/)**<br>用 OpenClaw 做个解决真实问题的自动化流程 | NVIDIA DGX Spark | [OpenClaw](https://dev.to/challenges/openclaw-2026-12-16) | 不可以，32 个国家和地区能领实物奖 |
-| 12月24日 23:59 | **[创意无界 AI 影视创作大赛](https://aicontest.nietzsci.com/contest/qixiang-chuangyi-wujie-2026/)**<br>用奇想 AI 做剧情片或创意短片，不限主题 | ¥200,000 | [奇想AI](https://www.qixiangai.com.cn/film) | 可以 |
 | 12月25日 22:59 | **[Pollo AI 圣诞视频挑战赛 2026](https://aicontest.nietzsci.com/contest/pollo-ai-christmas-video-challenge-2026/)**<br>用 Pollo MCP 2.0 做一支 20 到 40 秒的圣诞短片 | $759 | [Pollo AI](https://pollo.ai/ja/hub/pollo-ai-christmas-video-challenge-2026) | 没确认 |
 | 12月25日 23:59 | **[周深《生如歌》AIMV 创作大赛](https://aicontest.nietzsci.com/contest/kling-shengruge-aimv-2026/)**<br>给周深的《生如歌》做一支 60 秒以上的 AI MV | ¥116,208 | [可灵 AI](https://hackathon.waytoagi.com/c/kling-aimv) | 可以 |
 | 12月25日 23:59 | **[TRAE AI 全国大学生创造力大赛](https://aicontest.nietzsci.com/contest/trae-university-2026/)**<br>用 TRAE 从零做一个能体验的作品，一个人参赛 | ¥139,000 | [字节跳动](https://forum.trae.cn/t/topic/604504) | 可以，限国内高校在校生 |
