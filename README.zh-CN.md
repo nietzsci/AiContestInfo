@@ -34,12 +34,12 @@
 | 12月22日 23:00 | **[Nano Banana 3 Winter Magic Challenge](https://aicontest.nietzsci.com/contest/nano-banana-3-winter-magic-challenge/)**<br>用 Nano Banana 3 生成冬季主题图，评委选 5 张 | $25,000 | [Picsart](https://picsart.com/picsart-x-nano-banana-3-winter-magic-challenge/) | 可以 |
 | 12月23日 04:00 | **[Codegeist 2026](https://aicontest.nietzsci.com/contest/codegeist-2026/)**<br>用 Atlassian Forge 做一个给团队提供上下文的应用，3 个赛道各取前三 | $120,000 | [Atlassian](https://codegeist2026.devpost.com/) | 可以 |
 | 12月23日 08:00 | **[Emergent AI Video Fest](https://aicontest.nietzsci.com/contest/emergent-ai-video-fest/)**<br>用 Emergent 做视频发社交平台，按互动排名 | $26,400 | [Emergent](https://app.emergent.sh/video-fest) | 可以 |
+| 12月24日 02:29 | **[Night Shift](https://aicontest.nietzsci.com/contest/night-shift-wemakedevs/)**<br>做一组 AI Agent，夜里自己把开发杂活干完 | $3,500 | [WeMakeDevs](https://www.wemakedevs.org/hackathons/nightshift) | 可以 |
 
 ## 12 月晚些时候截止
 
 | 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
 | --- | --- | --- | --- | --- |
-| 12月24日 02:29 | **[Night Shift](https://aicontest.nietzsci.com/contest/night-shift-wemakedevs/)**<br>做一组 AI Agent，夜里自己把开发杂活干完 | $3,500 | [WeMakeDevs](https://www.wemakedevs.org/hackathons/nightshift) | 可以 |
 | 12月24日 23:59 | **[创意无界 AI 影视创作大赛](https://aicontest.nietzsci.com/contest/qixiang-chuangyi-wujie-2026/)**<br>用奇想 AI 做剧情片或创意短片，不限主题 | ¥200,000 | [奇想AI](https://www.qixiangai.com.cn/film) | 可以 |
 | 12月25日 23:59 | **[TRAE AI 全国大学生创造力大赛](https://aicontest.nietzsci.com/contest/trae-university-2026/)**<br>用 TRAE 从零做一个能体验的作品，一个人参赛 | ¥139,000 | [字节跳动](https://forum.trae.cn/t/topic/604504) | 可以，限国内高校在校生 |
 | 12月25日 23:59 | **[AIGC 赏金猎人计划 · 第二期](https://aicontest.nietzsci.com/contest/modelscope-450/)**<br>用 AI 做 1~5 分钟故事短片，分自由创作和广告两赛道 | ¥4,000 | [Novaframe](https://www.modelscope.cn/events/450) | 可以 |

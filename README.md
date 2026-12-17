@@ -1,6 +1,6 @@
 # AI competitions and hackathons open now
 
-**164 contests, $18,169,294 in cash prizes.** Updated December 16, 2026.
+**164 contests, $18,169,294 in cash prizes.** Updated December 17, 2026.
 
 Every contest here is open for entry and has been checked against its official rules: the prize, the deadline, who can enter and who runs it. Contests with an entry fee or an organizer we can't identify are left out. "Open" in the last column means no limit to one group; some contests still exclude a few countries, which each contest page lists.
 
@@ -34,12 +34,12 @@ Every contest here is open for entry and has been checked against its official r
 | Dec 22, 15:00 | **[Nano Banana 3 Winter Magic Challenge](https://aicontest.info/contest/nano-banana-3-winter-magic-challenge/)**<br>Create a winter-themed image with Nano Banana 3, and judges pick 5 winners. | $25,000 | [Picsart](https://picsart.com/picsart-x-nano-banana-3-winter-magic-challenge/) | Open |
 | Dec 22, 20:00 | **[Codegeist 2026](https://aicontest.info/contest/codegeist-2026/)**<br>Build an app on Atlassian Forge that gives teams context, with top three winners in each of three tracks. | $120,000 | [Atlassian](https://codegeist2026.devpost.com/) | Open |
 | Dec 23, 00:00 | **[Emergent AI Video Fest](https://aicontest.info/contest/emergent-ai-video-fest/)**<br>Make a video with Emergent, post it on social media and get ranked by engagement. | $26,400 | [Emergent](https://app.emergent.sh/video-fest) | Open |
+| Dec 23, 18:29 | **[Night Shift](https://aicontest.info/contest/night-shift-wemakedevs/)**<br>Build a team of AI agents that finishes routine development chores by itself overnight. | $3,500 | [WeMakeDevs](https://www.wemakedevs.org/hackathons/nightshift) | Open |
 
 ## Later in December 2026
 
 | Deadline (UTC) | Contest | Prize | Run by | Who can enter |
 | --- | --- | --- | --- | --- |
-| Dec 23, 18:29 | **[Night Shift](https://aicontest.info/contest/night-shift-wemakedevs/)**<br>Build a team of AI agents that finishes routine development chores by itself overnight. | $3,500 | [WeMakeDevs](https://www.wemakedevs.org/hackathons/nightshift) | Open |
 | Dec 24, 15:59 | **[Chuangyi Wujie AI Film Contest](https://aicontest.info/contest/qixiang-chuangyi-wujie-2026/)**<br>Make a story film or a creative short with Qixiang AI, on any theme. | ¥200,000 | [Qixiang AI](https://www.qixiangai.com.cn/film) | Open |
 | Dec 25, 15:59 | **[TRAE AI University Creativity Contest](https://aicontest.info/contest/trae-university-2026/)**<br>Build something people can try from scratch with TRAE, as a solo entrant. | ¥139,000 | [ByteDance](https://forum.trae.cn/t/topic/604504) | University students in China only |
 | Dec 25, 15:59 | **[AIGC Bounty Hunter Program · Season 2](https://aicontest.info/contest/modelscope-450/)**<br>Make a 1 to 5 minute story short with AI, in two tracks: open narrative and narrative advertising. | ¥4,000 | [Novaframe](https://www.modelscope.cn/events/450) | Open; Chinese platform account needed |
