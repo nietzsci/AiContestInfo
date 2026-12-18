@@ -1,6 +1,6 @@
 # AI competitions and hackathons open now
 
-**194 contests, $19,160,385 in cash prizes.** Updated December 18, 2026.
+**192 contests, $19,159,293 in cash prizes.** Updated December 18, 2026.
 
 Every contest here is open for entry and has been checked against its official rules: the prize, the deadline, who can enter and who runs it. Contests with an entry fee or an organizer we can't identify are left out. "Open" in the last column means no limit to one group; some contests still exclude a few countries, which each contest page lists.
 
@@ -10,8 +10,6 @@ Every contest here is open for entry and has been checked against its official r
 
 | Deadline (UTC) | Contest | Prize | Run by | Who can enter |
 | --- | --- | --- | --- | --- |
-| Dec 18, 15:59 | **[GLM-5.3-Flash Inference Challenge on Ascend](https://aicontest.info/contest/ascend-glm-flash-inference-2026/)**<br>Speed up GLM-5.3-Flash inference on Ascend NPUs. | HUAWEI Pura X Max | [Huawei](https://competition.gitcode.com/competition/2129630048986300418/intro) | Open |
-| Dec 18, 16:00 | **[AI Agents for Founders Challenge](https://aicontest.info/contest/ai-agents-for-founders-challenge/)**<br>Students worldwide team up to build AI agents that save founders time, using only free models. | €1,000 | [HETIC](https://ai-agents-founders-hetic-26.devpost.com/) | Higher education students only |
 | Dec 19, 01:00 | **[PICO Space Program 2026 China Developer Contest](https://aicontest.info/contest/pico-space-program-2026-china/)**<br>Build spatial apps for PICO headsets, and use AI coding assistants to develop them. | ¥300,000 | [PICO](https://spaceprogram-cn.picoxr.com/) | Final pitch held in person in Beijing |
 | Dec 19, 07:59 | **[OpenGame Game Jam #1](https://aicontest.info/contest/opengame-game-jam-1/)**<br>Make a browser game in a month; AI-generated assets and code are allowed. | $100,000 | [OpenGame](https://opengame.io/rules) | Open |
 | Dec 19, 15:59 | **[Primebot Star Creator Contest: Idea Round](https://aicontest.info/contest/qiyuan-star-robot-2026/)**<br>Come up with an app idea for a robot, no coding needed. | ¥66,000 | [Primebot](https://dev.primebot.com/contest/1) | Open |
@@ -38,15 +36,15 @@ Every contest here is open for entry and has been checked against its official r
 | Dec 23, 19:00 | **[Indirect Prompt Injection: Dec 2026](https://aicontest.info/contest/indirect-prompt-injection-dec-2026/)**<br>Hide instructions in emails, support tickets and similar content, and see whether AI agents fall for them. | $33,000 | [Gray Swan](https://app.grayswan.ai/arena/challenge/ipi-dec-2026) | Open |
 | Dec 24, 07:59 | **[OpenClaw Challenge: Round 2](https://aicontest.info/contest/openclaw-challenge-round-2/)**<br>Use OpenClaw to build an automated workflow that solves a real problem. | NVIDIA DGX Spark | [OpenClaw](https://dev.to/challenges/openclaw-2026-12-16) | Hardware prize for 32 countries and regions only |
 | Dec 24, 15:59 | **[Chuangyi Wujie AI Film Contest](https://aicontest.info/contest/qixiang-chuangyi-wujie-2026/)**<br>Make a story film or a creative short with Qixiang AI, on any theme. | ¥200,000 | [Qixiang AI](https://www.qixiangai.com.cn/film) | Open |
+| Dec 25, 14:59 | **[Pollo AI Christmas Video Challenge 2026 (Japan)](https://aicontest.info/contest/pollo-ai-christmas-video-challenge-2026/)**<br>Use Pollo MCP 2.0 to make a Christmas short film of 20 to 40 seconds. | $759 | [Pollo AI](https://pollo.ai/ja/hub/pollo-ai-christmas-video-challenge-2026) | Open |
+| Dec 25, 15:59 | **[Kling AI x WaytoAGI: Zhou Shen AI Music Video Contest](https://aicontest.info/contest/kling-shengruge-aimv-2026/)**<br>Make an AI music video of 60 seconds or longer for a song by Chinese singer Zhou Shen. | ¥116,208 | [Kling AI](https://hackathon.waytoagi.com/c/kling-aimv) | Open |
+| Dec 25, 15:59 | **[TRAE AI University Creativity Contest](https://aicontest.info/contest/trae-university-2026/)**<br>Build something people can try from scratch with TRAE, as a solo entrant. | ¥139,000 | [ByteDance](https://forum.trae.cn/t/topic/604504) | University students in China only |
+| Dec 25, 15:59 | **[AIGC Bounty Hunter Program · Season 2](https://aicontest.info/contest/modelscope-450/)**<br>Make a 1 to 5 minute story short with AI, in two tracks: open narrative and narrative advertising. | ¥4,000 | [Novaframe](https://www.modelscope.cn/events/450) | Open; Chinese platform account needed |
 
 ## Later in December 2026
 
 | Deadline (UTC) | Contest | Prize | Run by | Who can enter |
 | --- | --- | --- | --- | --- |
-| Dec 25, 14:59 | **[Pollo AI Christmas Video Challenge 2026 (Japan)](https://aicontest.info/contest/pollo-ai-christmas-video-challenge-2026/)**<br>Use Pollo MCP 2.0 to make a Christmas short film of 20 to 40 seconds. | $759 | [Pollo AI](https://pollo.ai/ja/hub/pollo-ai-christmas-video-challenge-2026) | Open |
-| Dec 25, 15:59 | **[Kling AI x WaytoAGI: Zhou Shen AI Music Video Contest](https://aicontest.info/contest/kling-shengruge-aimv-2026/)**<br>Make an AI music video of 60 seconds or longer for a song by Chinese singer Zhou Shen. | ¥116,208 | [Kling AI](https://hackathon.waytoagi.com/c/kling-aimv) | Open |
-| Dec 25, 15:59 | **[TRAE AI University Creativity Contest](https://aicontest.info/contest/trae-university-2026/)**<br>Build something people can try from scratch with TRAE, as a solo entrant. | ¥139,000 | [ByteDance](https://forum.trae.cn/t/topic/604504) | University students in China only |
-| Dec 25, 15:59 | **[AIGC Bounty Hunter Program · Season 2](https://aicontest.info/contest/modelscope-450/)**<br>Make a 1 to 5 minute story short with AI, in two tracks: open narrative and narrative advertising. | ¥4,000 | [Novaframe](https://www.modelscope.cn/events/450) | Open; Chinese platform account needed |
 | Dec 25, 23:59 | **[Santa Auditions (Magnific x Kling)](https://aicontest.info/contest/santa-auditions-magnific-kling/)**<br>Use Kling 4.0 to make a short audition film for your own Santa candidate. | $50,000 | [Magnific](https://www.magnific.com/santa-auditions) | Open |
 | Dec 26, 18:29 | **[India AI Open 2026](https://aicontest.info/contest/india-ai-open-2026/)**<br>A solo contest: an online written test and AI interview first, then build an AI project on your own | $1,288 | [AccioJob](https://unstop.com/hackathons/india-ai-open-2026-free-ai-talent-contest-for-students-and-engineers-acciojob-1820502) | Students and engineers with 0-5 years' experience |
 | Dec 27, 15:59 | **[Pavo First Shot AI Short Film Contest](https://aicontest.info/contest/pavo-first-shot-2026/)**<br>Make an AI short with Pavo and post it on Douyin, in three tracks by length. | ¥26,600 | [Pavo](https://icn1st7f10d2.feishu.cn/wiki/MMjhwRcwAiX8gGkLBCBcJNYonqf) | Open |
