@@ -1,6 +1,6 @@
 # 正在报名的 AI 比赛和黑客松
 
-**180 场，现金奖金合计约 $18,988,425。** 2026 年 12 月 18 日更新。
+**194 场，现金奖金合计约 $19,160,385。** 2026 年 12 月 18 日更新。
 
 这里的比赛都还在报名，上架前对着官网核过奖金、截止时间、参赛资格和主办方。收报名费的、查不到主办方的不收。
 
@@ -29,6 +29,7 @@
 | 12月21日 15:59 | **[Fireworks Ultra-fast Buildathon](https://aicontest.nietzsci.com/contest/fireworks-ultra-fast-buildathon/)**<br>用 Fireworks Nexus 一周做一个新项目 | $90,000 | [Fireworks AI](https://ultra-fast-buildathon.fireworks.ai/) | 没确认 |
 | 12月21日 23:59 | **[华为云码道零门槛训练营](https://aicontest.nietzsci.com/contest/huaweicloud-codearts-camp-2026/)**<br>用华为云码道的 AI 智能体做个小作品，写成博文领现金 | ¥7,350 | [华为](https://competitions.atomgit.com/competition/2122945152518844418/intro) | 可以，赛道一限码道新用户 |
 | 12月22日 01:00 | **[Dark Factory Hackathon](https://aicontest.nietzsci.com/contest/starfield-dark-factory-hackathon/)**<br>让至少 3 个编程 Agent 自己分工，做出一个应用 | $3,500 | [Starfield Labs](https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon) | 可以 |
+| 12月22日 02:00 | **[Code Olympics Winter Championship 2026](https://aicontest.nietzsci.com/contest/code-olympics-winter-championship-2026/)**<br>72 小时线上编程赛，四个项目选一个做完，可以用 AI 工具 | $2,000 | [Hackathon Raptors](https://codeolympics.com/winter-2026) | 可以 |
 | 12月22日 23:00 | **[Nano Banana 3 Winter Magic Challenge](https://aicontest.nietzsci.com/contest/nano-banana-3-winter-magic-challenge/)**<br>用 Nano Banana 3 生成冬季主题图，评委选 5 张 | $25,000 | [Picsart](https://picsart.com/picsart-x-nano-banana-3-winter-magic-challenge/) | 可以 |
 | 12月23日 04:00 | **[Codegeist 2026](https://aicontest.nietzsci.com/contest/codegeist-2026/)**<br>用 Atlassian Forge 做一个给团队提供上下文的应用，3 个赛道各取前三 | $120,000 | [Atlassian](https://codegeist2026.devpost.com/) | 可以 |
 | 12月23日 08:00 | **[Emergent AI Video Fest](https://aicontest.nietzsci.com/contest/emergent-ai-video-fest/)**<br>用 Emergent 做视频发社交平台，按互动排名 | $26,400 | [Emergent](https://app.emergent.sh/video-fest) | 可以 |
@@ -53,11 +54,13 @@
 | 12月28日 15:59 | **[Presage SmartSpectra SDK Challenge Round Two](https://aicontest.nietzsci.com/contest/presage-smartspectra-sdk-challenge-round-two/)**<br>用 Presage SDK 靠摄像头读生理信号做实时应用 | $3,000 | [Presage Technologies](https://dev.to/challenges/presage-2026-12-09) | 可以 |
 | 12月28日 15:59 | **[Sentry Agent Tracing Challenge](https://aicontest.nietzsci.com/contest/sentry-agent-tracing-challenge/)**<br>给 AI 智能体接上 Sentry 追踪，写一篇排查优化复盘 | $3,000 | [Sentry](https://dev.to/challenges/sentry-2026-12-02) | 可以 |
 | 12月28日 22:59 | **[NEXMUSE 2027 AI 音乐视频大赛](https://aicontest.nietzsci.com/contest/nexmuse-2027/)**<br>选一个 AI 偶像当主角，用 AI 做歌和音乐视频 | $15,922 | [NEXMUSE](https://nexmuse.kr/) | 可以 |
+| 12月28日 23:59 | **[Kling 4.5 Preview 动作大片创作赛](https://aicontest.nietzsci.com/contest/kling-4-5-preview-action-film-challenge/)**<br>用 Kling 4.5 Preview 做一条动作大片短片 | $25,000 | [快手](https://kling.ai/app/activity-zone/brand-activity?id=961103821860646958) | 可以 |
 | 12月28日 23:59 | **[2026 邯郸和氏璧奖 AIGC 短视频大赛](https://aicontest.nietzsci.com/contest/handan-heshibi-aigc-2026/)**<br>用 AI 拍一条 1~10 分钟的邯郸主题短片 | ¥450,000 | [邯郸市文化广电和旅游局](https://www.hdopc.com/competition/) | 可以 |
 | 12月29日 04:59 | **[Tabular Turing Test](https://aicontest.nietzsci.com/contest/tabular-turing-test/)**<br>从 38 张表里找出合成的行，并判断是哪种方法生成的 | $2,667 | [Dal](https://www.kaggle.com/competitions/dal-tabular-turing) | 不可以，现金奖只发沙特居民 |
 | 12月29日 12:00 | **[2026 官鸥黑客松](https://aicontest.nietzsci.com/contest/guanou-hackathon-kunming-2026/)**<br>给昆明官渡的企业做 AI 应用，26 小时现场决赛 | ¥142,000 | [昆明市官渡区](https://hackathon.sparko.cn/) | 可以，决赛要到昆明线下 |
 | 12月30日 22:30 | **[Quackathon 24 小时 Coding Agent 黑客松](https://aicontest.nietzsci.com/contest/quackathon-coding-agent-2026/)**<br>用编程 Agent 在 24 小时内从零做出一个软件 | $543 | [Produck](https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011) | 不可以，限人在印度，满 18 岁 |
 | 12月30日 22:59 | **[Dobogó AI Series Awards 2027](https://aicontest.nietzsci.com/contest/dobogo-ai-series-awards-2027/)**<br>用 AI 做一部横屏剧集，先交 4 分钟以上的第一集 | $30,000 | [Dobogó](https://studio.dobogo.app/awards/) | 没确认 |
+| 12月30日 23:59 | **[Kling 4.5 Preview Animation Challenge](https://aicontest.nietzsci.com/contest/kling-4-5-preview-animation-challenge/)**<br>用 Kling 4.5 Preview 做一条原创动画短片 | $47,000 | [快手](https://kling.ai/app/activity-zone/brand-activity?id=962166130473975814) | 可以 |
 | 12月31日 02:30 | **[XGEN AI 工程黑客松](https://aicontest.nietzsci.com/contest/xgen-ai-hackathon-2026/)**<br>先线上比编程，入围后到现场限时做一个能演示的 AI 方案 | $760 | [Xiarch](https://unstop.com/hackathons/xgen-ai-xiarch-solutions-1865683) | 不可以，限应届和在职，决赛线下 |
 | 12月31日 07:59 | **[MetaMorph x TapNow 冬季赛](https://aicontest.nietzsci.com/contest/metamorph-tapnow-winter-2026/)**<br>用 TapNow 做一部 10 分钟以内的 AI 短片 | £500 | [MetaMorph Award](https://www.metamorph-award.com/tapnow-activation) | 没确认 |
 | 12月31日 12:00 | **[知乎知学堂大模型挑战赛](https://aicontest.nietzsci.com/contest/tianchi-532510/)**<br>用通义千问识别复杂表格，完成结构恢复、提取或推理计算 | ¥20,000 | [知乎知学堂](https://tianchi.aliyun.com/competition/entrance/532510/introduction) | 可以 |
@@ -73,15 +76,18 @@
 | 1月1日 12:59 | **[IRIS 5 手语 AI 黑客松](https://aicontest.nietzsci.com/contest/iris-5-sign-language-hackathon/)**<br>用 Sign-Speak 的手语识别接口做一个能用的应用 | $7,500 | [Sign-Speak](https://www.sign-speak.com/hackathon) | 可以 |
 | 1月1日 15:59 | **[Migoo Video Challenge 2026](https://aicontest.nietzsci.com/contest/migoo-video-challenge-2026/)**<br>用 Migoo 做产品广告、AI 网红短片或品牌故事广告 | $12,300 | [Migoo](https://migoo.ai/campaign/agenthon) | 不可以，限美国居民，18 岁以上 |
 | 1月1日 15:59 | **[OMNI Tokyo 2027 AI 电影节](https://aicontest.nietzsci.com/contest/omni-tokyo-2027/)**<br>用 AI 做短片、动画或 30 秒广告，入选的在东京放映 | $3,112 | [OMNI AI Film Festival](https://www.omnitokyo.com/2027/) | 可以 |
+| 1月2日 07:59 | **[Xelta AI Global Creator Challenge 2026](https://aicontest.nietzsci.com/contest/xelta-ai-global-creator-challenge-2026/)**<br>用任意 AI 工具做一条带 Xelta 品牌的原创视频 | iPhone 18 Pro | [Xelta](https://xelta.ai/contest) | 可以 |
 | 1月2日 23:00 | **[Lockdown 智能体越狱挑战](https://aicontest.nietzsci.com/contest/huntr-lockdown-agent-jailbreak/)**<br>手打提示词让 AI 编程智能体泄露密钥、推送密钥、删受保护文件 | $15,000 | [huntr](https://huntr.com/challenges/2IcSieNAjMSh0OAMoGhrbZ/v1/rules) | 没确认 |
 | 1月3日 18:00 | **[华为算法挑战赛：推理请求内核图在线调度](https://aicontest.nietzsci.com/contest/huawei-1300000410/)**<br>把在线到达的推理请求计算图调度到多块 GPU 上，压低延迟 | ¥150,000 | [华为](https://developer.huaweicloud.com/competition/information/1300000410/introduction) | 可以 |
 | 1月3日 23:59 | **[LibTV 手机出大片挑战赛](https://aicontest.nietzsci.com/contest/libtv-mobile-ai-film-2026/)**<br>只用手机上的 LibTV 做一支 AI 短片、广告片或概念片 | ¥195,000 | [LiblibAI](https://www.libtv.com/activity/77) | 可以 |
+| 1月4日 02:29 | **[BATON IGNITE 2027](https://aicontest.nietzsci.com/contest/baton-ignite-2027/)**<br>用 AI 做金融方向的项目，先交提案，前 20 队线下决赛 | $596 | [Baton Systems](https://unstop.com/competitions/baton-ignite-baton-systems-1869350) | 不可以，限印度毕业年级学生，线下决赛 |
 | 1月4日 02:29 | **[Odisha Energy Innovation Hackathon 2027](https://aicontest.nietzsci.com/contest/odisha-energy-innovation-hackathon-2027/)**<br>用奥里萨邦电网脱敏数据做负荷预测、窃电识别等 AI 应用 | $11,313 | [PanIIT](https://unstop.com/hackathons/odisha-energy-innovation-challenge-hackathon-2027-odisha-energy-innovation-challange-hackathon-2027-paniit-al-1836876) | 不可以，限印度居民和印度注册机构 |
 | 1月4日 02:29 | **[DataForge 2027](https://aicontest.nietzsci.com/contest/dataforge-2027/)**<br>测验、交方案后线下 24 小时做 AI/ML 模型 | $860 | [IIT Roorkee](https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285) | 不可以，限印度在校生，决赛到鲁尔基 |
 | 1月4日 22:00 | **[EdenSpark Game Jam #5](https://aicontest.nietzsci.com/contest/edenspark-game-jam-5/)**<br>用 EdenSpark 引擎做一款 Miracles 主题的游戏 | $5,000 | [Gaijin](https://itch.io/jam/edenspark-game-jam-5) | 可以 |
 | 1月5日 22:59 | **[NEW TAKE ON AI 视频大赛](https://aicontest.nietzsci.com/contest/new-take-on-ai-video-contest/)**<br>用 AI 做短片、短剧，或给 Newtake 拍广告 | $16,676 | [Newtake](https://aikive.com/event/801d4e8cf26949ddba0ed968517f1e05) | 不可以，限韩国公民 |
 | 1月5日 23:59 | **[「音画无界」AIMV 创作大赛](https://aicontest.nietzsci.com/contest/mvland-happyshrimp-aimv-2027/)**<br>用 HappyShrimp 写歌，再用 MVLAND 做成一支 AI 音乐短片 | ¥100,000 | [美图](https://mvland.cn/activity/3) | 可以 |
 | 1月6日 07:59 | **[Physical Engineering’s Last Exam](https://aicontest.nietzsci.com/contest/physical-engineerings-last-exam/)**<br>给大模型搭 agent 框架，去做土木、结构、电气、机械的真实工程题 | $400,000 | [Google](https://www.kaggle.com/competitions/physical-engineerings-last-exam) | 可以 |
+| 1月6日 14:30 | **[Build & Break AI Hackathon](https://aicontest.nietzsci.com/contest/build-break-ai-hackathon/)**<br>做一个 AI 应用并守住它，同时攻破别队的 AI 助手 | $868 | [IIT Roorkee](https://unstop.com/hackathons/buildbreak-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1866770) | 不可以，限印度在校生，决赛在鲁尔基 |
 | 1月6日 14:30 | **[NeuroHack](https://aicontest.nietzsci.com/contest/neurohack/)**<br>用脑电数据做情绪识别，复赛和决赛在金奈线下 | $859 | [IIT Madras](https://unstop.com/hackathons/neurohack-2027-iit-madras-1781449) | 不可以，限在校生，复赛要到金奈 |
 | 1月6日 23:59 | **[iconfont × 天猫校园 AI 视频大赛](https://aicontest.nietzsci.com/contest/iconfont-ai-video-2027/)**<br>用 if Studio 做一条 50 秒以上的 AI 短片，题材不限 | iPhone 18 Pro Max | [iconfont](https://www.iconfont.cn/activity/entries/index?activity_id=17) | 可以 |
 | 1月7日 07:59 | **[NFL Big Data Bowl 2027](https://aicontest.nietzsci.com/contest/nfl-big-data-bowl-2027/)**<br>用选秀体测的传感器数据，找出能预测职业赛场表现的信号 | $100,000 | [NFL](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027) | 可以 |
@@ -121,6 +127,7 @@
 | 1月16日 15:59 | **[Flick AI Film Festival](https://aicontest.nietzsci.com/contest/flick-ai-film-festival/)**<br>用 AI 做短片、动画、MV 或竖屏短剧，7 个类别 | $27,500 | [Flick](https://flick.art/festival) | 可以 |
 | 1月17日 12:59 | **[RAISE-27](https://aicontest.nietzsci.com/contest/raise-27/)**<br>用数据分析和 AI 方法评估 AI 的真实价值和泡沫 | $8,500 | [Rutgers](https://sites.rutgers.edu/raise/raise-27/) | 不可以，限美国高校在校生 |
 | 1月18日 02:29 | **[EY Techathon 7.0](https://aicontest.nietzsci.com/contest/ey-techathon-7-0/)**<br>做听懂印度多种语言的语音 AI，帮市民、工人和小企业办事 | $5,387 | [EY](https://unstop.com/competitions/crp-ey-techathon-70-ey-1839992) | 不可以，限在印度上学的印度公民 |
+| 1月18日 07:00 | **[HackStorm 3.0](https://aicontest.nietzsci.com/contest/hackstorm-3-0/)**<br>48 小时用 AI 开发板或机械臂做会感知、能动手的硬件 | $6,000 | [HackStorm](https://www.hackstorm.ai) | 不可以，要到加州山景城线下参赛 |
 | 1月18日 15:59 | **[ContextCon](https://aicontest.nietzsci.com/contest/contextcon/)**<br>用 Meko 上下文引擎做能共享记忆的多 Agent 应用 | $10,000 | [Yugabyte](https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/) | 可以 |
 | 1月19日 12:59 | **[YouCam Muse AI 音乐视频挑战赛](https://aicontest.nietzsci.com/contest/youcam-muse-ai-music-video-challenge/)**<br>把一首原创歌做成 60 秒内的音乐视频 | $4,400 | [Perfect Corp](https://youcammuse.ai/contest) | 不可以 |
 | 1月19日 19:30 | **[Moss Inference Hackathon（班加罗尔站）](https://aicontest.nietzsci.com/contest/moss-inference-hackathon-bengaluru/)**<br>用 Moss Inference 做一个 200 毫秒内开始回答的 AI Agent | $280 | [HiDevs](https://moss-inference-hackathon-blb.devpost.com/) | 不可以，决赛要到班加罗尔线下 |
@@ -129,6 +136,7 @@
 | 1月20日 18:00 | **[小鼠视觉重建 BCI 竞赛](https://aicontest.nietzsci.com/contest/kaggle-182291/)**<br>从小鼠视觉皮层脉冲信号重建 64×64 灰度汉字图像 | $10,000 | [SiClink](https://www.kaggle.com/competitions/siclink-mouse-visual-reconstruction-bci-challenge) | 可以 |
 | 1月21日 02:29 | **[Interloop AI Hackathon](https://aicontest.nietzsci.com/contest/interloop-ai-hackathon/)**<br>印度本科生做 AI 等方向原型，三轮选 10 队线下决赛 | $698 | [Interloop](https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005) | 不可以，限印度本科生，决赛到德里线下 |
 | 1月21日 07:59 | **[Google 量子线路编译](https://aicontest.nietzsci.com/contest/google-verifiable-quantum-circuit-compilation/)**<br>用 AI agent 压缩容错量子算法里的关键线路 | $150,000 | [Google](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation) | 可以 |
+| 1月23日 17:00 | **[Foundry for Good Social Good Hackathon](https://aicontest.nietzsci.com/contest/foundry-for-good-social-good-hackathon/)**<br>一天内用 AI 工具给公益机构做出能用的软件 MVP | $5,461 | [Foundry for Good](https://venturestudio.foundryforgood.com/hackathon) | 不可以，要到菲律宾马卡蒂线下参赛 |
 | 1月23日 19:59 | **[MEDIQA-RADEVAL 2027](https://aicontest.nietzsci.com/contest/mediqa-radeval-2027/)**<br>做放射报告质量的自动评价指标，和专家评估对齐 | $1,000 | [ClinicalNLP](https://sites.google.com/view/mediqa2027/mediqa-radeval) | 没确认 |
 | 1月23日 19:59 | **[MEDIQA-MULTIREFEVAL 2027](https://aicontest.nietzsci.com/contest/mediqa-multirefeval-2027/)**<br>给皮肤科图文问答的回答做自动评价指标，分中英文 | $2,000 | [ClinicalNLP](https://sites.google.com/view/mediqa2027/mediqa-eval) | 没确认 |
 | 1月23日 23:59 | **[百度 AI 未来创作联赛 S5](https://aicontest.nietzsci.com/contest/baidu-ai-future-creation-league-s5/)**<br>高校学生用 AI 做视频、互动游戏或互动剧，三个方向分别评奖 | ¥275,000 | [百度](https://www.cdec.org.cn/articleDetail/2552) | 可以，限高校在校生 |
@@ -150,6 +158,7 @@
 | 2月1日 06:59 | **[Ultimate AI Game Hackathon](https://aicontest.nietzsci.com/contest/ultimate-ai-game-hackathon/)**<br>用 AI 做一款能玩的游戏，类型、平台、引擎都不限 | PS5 Pro + GTA VI | [Starfield Labs](https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon) | 可以 |
 | 2月1日 12:00 | **[鲲鹏高性能计算全球挑战赛 S3 赛季](https://aicontest.nietzsci.com/contest/kunpeng-hpc-challenge-s3/)**<br>在鲲鹏平台上优化 WRF 和 OpenFOAM 的求解性能 | ¥280,000 | [华为](https://www.hikunpeng.com/developer/contests/details/7dd2a94d2ce4489d95b295af4594e45a) | 可以 |
 | 2月1日 12:00 | **[昇腾算子挑战赛 S10 赛季](https://aicontest.nietzsci.com/contest/ascend-operator-challenge-s10/)**<br>给昇腾 NPU 写 5 个常用算子，按性能排名 | ¥120,000 | [华为](https://www.hiascend.com/developer/contests/details/6c5600918af74ed79da00256c7a8813e) | 可以 |
+| 2月1日 12:59 | **[CMBB Biotech Bridge Hackathon 2027](https://aicontest.nietzsci.com/contest/cmbb-biotech-bridge-hackathon-2027/)**<br>FAU 学生跨专业组队，用生物技术、AI 和数据加快医疗进步 | $4,500 | [FAU](https://www.fau.edu/science/research/cmbb/hackathon/index.php) | 不可以，限 FAU 在校生 |
 | 2月1日 12:59 | **[FrontierOR Challenge](https://aicontest.nietzsci.com/contest/frontieror-challenge/)**<br>搭一套智能体流程，让它自己给运筹优化问题设计算法 | $21,000 | [Alpha Z](https://frontieror-challenge.com/) | 可以 |
 | 2月1日 15:59 | **[AI Hardware Creative Challenge](https://aicontest.nietzsci.com/contest/ai-hardware-creative-challenge/)**<br>做一个带 AI 功能、能实际跑起来的硬件作品并写完整报告 | $2,000 | [Tindie](https://www.tindie.com/campaigns/ai-hardware-2026/) | 可以 |
 | 2月1日 23:00 | **[Speed Demon II](https://aicontest.nietzsci.com/contest/speed-demon-2/)**<br>带着 AI Agent，把慢语言的代码跑到最快 | $2,000 | [Hackathon Raptors](https://speeddemon.dev/2027/) | 可以 |
@@ -170,6 +179,7 @@
 | 2月19日 08:00 | **[Low Cost Motor Imagery Decoding for Rehab (Cross Subject)](https://aicontest.nietzsci.com/contest/low-cost-motor-imagery-decoding-for-rehab-cross-subject/)**<br>用 8 通道 EEG 训练跨受试者模型，区分静息和尝试动手 | $650 | [UK BCI Consortium](https://www.kaggle.com/competitions/low-cost-motor-imagery-decoding-for-rehab-cross-subject) | 可以 |
 | 2月19日 08:00 | **[Low Cost Motor Imagery Decoding for Rehab (Single Subject)](https://aicontest.nietzsci.com/contest/low-cost-motor-imagery-decoding-for-rehab-single-subject/)**<br>用 8 通道 EEG 给每名受试者单独区分静息和尝试动手 | $650 | [UK BCI Consortium](https://www.kaggle.com/competitions/low-cost-motor-imagery-decoding-for-rehab) | 可以 |
 | 2月22日 17:00 | **[AI Co-Scientist Challenge Korea 2027（ASK 2027）](https://aicontest.nietzsci.com/contest/ai-co-scientist-challenge-korea-2027/)**<br>用 AI 解大学出的科学难题，或做科研用 AI 智能体 | $24,142 | [韩国科学技术信息通信部](https://aifactory.space/page/ask) | 不可以，队长须为韩国国籍 |
+| 2月22日 23:59 | **[NTU EEE Robotics Innovation Hackathon 2026](https://aicontest.nietzsci.com/contest/ntu-eee-robotics-innovation-hackathon-2026/)**<br>让四足机器人、AGV 或仿真小车全自主完成巡检和配送任务 | $6,905 | [NTU](https://event.ntu.edu.sg/document/a369291b-5530-4844-a22d-7530cb5d4cba) | 不可以，限 NTU 和新加坡学生 |
 | 2月24日 07:59 | **[NASA Data to Discovery：太空作物与航天员健康](https://aicontest.nietzsci.com/contest/nasa-data-to-discovery/)**<br>用 NASA 公开的太空生物数据做新研究，先交一份方案就能拿奖 | $380,000 | [NASA](https://www.drivendata.org/competitions/314/data-to-discovery-propose/) | 不可以，只有美国公民和绿卡能领奖 |
 | 2月27日 19:59 | **[RailSanya 2027 Problem Solving Competition](https://aicontest.nietzsci.com/contest/railsanya-2027-problem-solving-competition/)**<br>高铁突发事件下重排列车运行图，输出可行调整方案 | €3,000 | [IAROR](https://www.kaggle.com/competitions/rail-sanya-2027-problem-solving-competition) | 可以 |
 | 2月27日 23:59 | **[「数生光影」数智 AI 短剧大赛](https://aicontest.nietzsci.com/contest/guizhou-ai-short-drama-2027/)**<br>用 AI 拍一部有贵州元素的短剧，三个主题任选 | ¥340,000 | [贵州大数据集团](https://gasdc.gzdex.com.cn/contest) | 可以 |
@@ -183,6 +193,7 @@
 | 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
 | --- | --- | --- | --- | --- |
 | 3月1日 07:59 | **[AI Fur Good 宠物救助筹款](https://aicontest.nietzsci.com/contest/petfinder-ai-fur-good/)**<br>用数据科学或机器学习做一个帮流浪动物救助线上筹款的系统 | $50,000 | [PetFinder.my](https://www.kaggle.com/competitions/petfinder-ai-fur-good) | 可以 |
+| 3月1日 08:00 | **[HackRare 2027](https://aicontest.nietzsci.com/contest/hackrare-2027/)**<br>在哈佛用基因组和开放数据给罕见病患者做计算工具或方案 | $8,000 | [Harvard](https://www.hackrare.org/the-hackathon) | 不可以，限在校生，要到哈佛线下参赛 |
 | 3月1日 13:59 | **[Imagine Cup 2027](https://aicontest.nietzsci.com/contest/imagine-cup-2027/)**<br>初创公司拿用 Azure 做的软件产品来比 | $350,000 | [Microsoft](https://imaginecup.microsoft.com/en-us) | 可以，限成立约两年内的公司 |
 | 3月2日 05:30 | **[FarmEdge TinyML Challenge](https://aicontest.nietzsci.com/contest/farmedge-tinyml-challenge/)**<br>在 ESP32 上离线识别作物生长阶段并预测产量 | $1,000 | [ITU](https://zindi.world/competitions/farmedge-tinyml-challenge) | 可以 |
 | 3月2日 07:59 | **[Generalist Gaming Agent](https://aicontest.nietzsci.com/contest/generalist-gaming-agent/)**<br>构建离线 agent 玩 32 个实时浏览器游戏，覆盖 10 个类型 | $50,000 | [Princeton](https://www.kaggle.com/competitions/generalist-gaming-agent) | 可以 |
@@ -192,6 +203,8 @@
 | 3月15日 23:59 | **[2027 深圳环球设计大奖鲲鹏奖](https://aicontest.nietzsci.com/contest/kunpeng-design-award-2027/)**<br>交智能产品、数字内容、时尚或城市空间的设计作品 | ¥3,000,000 | [深圳市文化创意与设计联合会](https://www.k-p-a.design/) | 可以 |
 | 3月16日 02:29 | **[IoT & AI Inference Design Challenge 2026](https://aicontest.nietzsci.com/contest/iot-ai-inference-design-challenge-2026/)**<br>用指定开发板做一个边缘 AI 或物联网项目 | $3,241 | [CircuitDigest](https://circuitdigest.com/contest/iot-ai-inference-design-challenge-2026/) | 不可以，限印度境内参赛者 |
 | 3月16日 06:59 | **[AI Cinema & Future Storytelling（第 9 届中国-欧盟电影节）](https://aicontest.nietzsci.com/contest/eu-china-film-festival-ai-cinema-2027/)**<br>用 AI 参与创作的电影、短片、微短剧和动画投稿评奖 | €18,000 | [EU-China Film Festival](https://www.eucnff.com/ai-cinema/call-for-entries-en/) | 可以 |
+| 3月19日 07:59 | **[Breast Cancer Progression Prediction](https://aicontest.nietzsci.com/contest/breast-cancer-progression-prediction/)**<br>用治疗头 99 天的临床记录，给晚期乳腺癌患者排病情恶化风险 | $50,000 | [Novartis](https://www.kaggle.com/competitions/novartis-breastcancer) | 可以 |
+| 3月21日 07:59 | **[AI and Space Computing Challenge 2027](https://aicontest.nietzsci.com/contest/ai-and-space-computing-challenge-2027/)**<br>用卫星遥感数据做交通、溢油、森林监测的太空 AI 模型和方案 | $9,630 | [ITU](https://ascc.app.workspace.zero2x.org/2027.html) | 可以 |
 | 3月22日 01:00 | **[WiCS Geaux Hack 2027](https://aicontest.nietzsci.com/contest/wics-geaux-hack-2027/)**<br>到 LSU 线下组队做应用，AI/ML 是 5 个赛道之一 | 4 个 Logitech G PRO X 游戏耳机 | [LSU WiCS](https://wics-geaux-hack-2027.devpost.com/) | 不可以，限美国，要到 LSU 线下 |
 | 3月23日 11:59 | **[Lee Family AI Prize Competition](https://aicontest.nietzsci.com/contest/lee-family-ai-prize-competition/)**<br>Lehigh 学生用 AI 解决一个真实问题，做出能演示的方案 | $20,000 | [Lehigh](https://ai.lehigh.edu/lee-family-ai-prize-competition) | 不可以，限 Lehigh 在校生 |
 | 3月29日 18:00 | **[第七届华为大学生电力电子创新大赛](https://aicontest.nietzsci.com/contest/huawei-power-electronics-2027/)**<br>给 AI 数据中心的 GPU 服务器设计一个 2000W 电源模块 | ¥795,000 | [华为](https://developer.huaweicloud.com/competition/information/1300000382/introduction) | 可以，限高校在校本硕博学生 |
@@ -209,6 +222,7 @@
 | 4月2日 18:00 | **[第七届深圳创意设计新锐奖](https://aicontest.nietzsci.com/contest/sday-7-shenzhen-2027/)**<br>给青年设计师的奖，用 AI 辅助做的设计也能投 | ¥600,000 | [深圳市文化创意设计协会](https://www.sday.design/sday-2026/must-knows) | 可以，限创意城市 35 岁以下设计师 |
 | 4月5日 23:59 | **[Runway AI Festival 2027](https://aicontest.nietzsci.com/contest/runway-ai-festival-2027/)**<br>AI 影像节，收短片、广告、时尚、游戏和设计 | $140,000 | [Runway](https://aif.runwayml.com/) | 可以 |
 | 4月15日 23:59 | **[「AI 北京」城市公共品牌 IP 共创大赛](https://aicontest.nietzsci.com/contest/ai-beijing-city-ip-2027/)**<br>用 AI 给中轴线、大运河、天坛这些北京文化做形象、短片和文创 | ¥161,000 | [北京国际设计周](https://aibj.caasa.org.cn/) | 可以 |
+| 4月25日 20:00 | **[BR41N.IO Designers’ Hackathon 2027](https://aicontest.nietzsci.com/contest/br41n-io-designers-hackathon-2027/)**<br>用脑电设备或患者脑电数据做脑机接口应用，三个类别各取前三 | $6,000 | [g.tec](https://www.gtec.at/hackathon/2027-spring-school/) | 可以 |
 | 4月30日 05:00 | **[NIH 肾脏 AI 发现挑战赛](https://aicontest.nietzsci.com/contest/nih-kidney-ai-discovery-challenge/)**<br>用找天文异常的思路，从肾脏病理图像里找出没人发现过的特征 | $100,000 | [NIH](https://www.herox.com/KidneyAI) | 不可以，只有美国公民和绿卡能领奖 |
 
 ## 2027 年 5 月截止
