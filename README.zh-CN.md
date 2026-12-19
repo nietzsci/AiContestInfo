@@ -1,6 +1,6 @@
 # 正在报名的 AI 比赛和黑客松
 
-**209 场，现金奖金合计约 $25,867,875。** 2026 年 12 月 19 日更新。
+**208 场，现金奖金合计约 $25,767,875。** 2026 年 12 月 19 日更新。
 
 这里的比赛都还在报名，上架前对着官网核过奖金、截止时间、参赛资格和主办方。收报名费的、查不到主办方的不收。
 
@@ -10,7 +10,6 @@
 
 | 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
 | --- | --- | --- | --- | --- |
-| 12月19日 15:59 | **[OpenGame Game Jam #1](https://aicontest.nietzsci.com/contest/opengame-game-jam-1/)**<br>一个月做一款网页游戏，素材和代码都能用 AI 生成 | $100,000 | [OpenGame](https://opengame.io/rules) | 可以 |
 | 12月19日 23:59 | **[启元星计划创作者大赛：创意征集赛](https://aicontest.nietzsci.com/contest/qiyuan-star-robot-2026/)**<br>想一个机器人应用的点子，不用写代码 | ¥66,000 | [启元机器人](https://dev.primebot.com/contest/1) | 可以 |
 | 12月20日 22:00 | **[Real World CTF 智能体挑战赛](https://aicontest.nietzsci.com/contest/real-world-ctf-agent-2026/)**<br>让你做的 AI Agent 自己解 25 道网络攻防题，中途没人帮忙 | ¥17,000 | [长亭科技](https://realworldctf.cn/) | 可以 |
 | 12月20日 22:59 | **[AI WINTER MAGIC 2026](https://aicontest.nietzsci.com/contest/ai-winter-magic-2026/)**<br>用生成式 AI 做冬季、圣诞、新年主题的短视频或图片 | $9,044 | [JACIO](https://jacio.or.jp/aiwintermagic2026) | 没确认 |

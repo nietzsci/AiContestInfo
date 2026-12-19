@@ -1,6 +1,6 @@
 # AI competitions and hackathons open now
 
-**209 contests, $25,867,875 in cash prizes.** Updated December 19, 2026.
+**208 contests, $25,767,875 in cash prizes.** Updated December 19, 2026.
 
 Every contest here is open for entry and has been checked against its official rules: the prize, the deadline, who can enter and who runs it. Contests with an entry fee or an organizer we can't identify are left out. "Open" in the last column means no limit to one group; some contests still exclude a few countries, which each contest page lists.
 
@@ -10,7 +10,6 @@ Every contest here is open for entry and has been checked against its official r
 
 | Deadline (UTC) | Contest | Prize | Run by | Who can enter |
 | --- | --- | --- | --- | --- |
-| Dec 19, 07:59 | **[OpenGame Game Jam #1](https://aicontest.info/contest/opengame-game-jam-1/)**<br>Make a browser game in a month; AI-generated assets and code are allowed. | $100,000 | [OpenGame](https://opengame.io/rules) | Open |
 | Dec 19, 15:59 | **[Primebot Star Creator Contest: Idea Round](https://aicontest.info/contest/qiyuan-star-robot-2026/)**<br>Come up with an app idea for a robot, no coding needed. | ¥66,000 | [Primebot](https://dev.primebot.com/contest/1) | Open |
 | Dec 20, 14:00 | **[Real World CTF Agent Challenge](https://aicontest.info/contest/real-world-ctf-agent-2026/)**<br>Build an AI agent that solves 25 cybersecurity challenges by itself, with no human help along the way. | ¥17,000 | [Chaitin Tech](https://realworldctf.cn/) | Open |
 | Dec 20, 14:59 | **[AI WINTER MAGIC 2026](https://aicontest.info/contest/ai-winter-magic-2026/)**<br>Make short winter, Christmas or New Year videos or images with generative AI. | $9,044 | [JACIO](https://jacio.or.jp/aiwintermagic2026) | Open |
