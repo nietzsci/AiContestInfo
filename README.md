@@ -1,6 +1,6 @@
 # AI competitions and hackathons open now
 
-**213 contests, $26,031,492 in cash prizes.** Updated December 20, 2026.
+**205 contests, $25,961,587 in cash prizes.** Updated December 20, 2026.
 
 Every contest here is open for entry and has been checked against its official rules: the prize, the deadline, who can enter and who runs it. Contests with an entry fee or an organizer we can't identify are left out. "Open" in the last column means no limit to one group; some contests still exclude a few countries, which each contest page lists.
 
@@ -10,14 +10,6 @@ Every contest here is open for entry and has been checked against its official r
 
 | Deadline (UTC) | Contest | Prize | Run by | Who can enter |
 | --- | --- | --- | --- | --- |
-| Dec 20, 14:00 | **[Real World CTF Agent Challenge](https://aicontest.info/contest/real-world-ctf-agent-2026/)**<br>Build an AI agent that solves 25 cybersecurity challenges by itself, with no human help along the way. | ¥17,000 | [Chaitin Tech](https://realworldctf.cn/) | Open |
-| Dec 20, 14:59 | **[AI WINTER MAGIC 2026](https://aicontest.info/contest/ai-winter-magic-2026/)**<br>Make short winter, Christmas or New Year videos or images with generative AI. | $9,044 | [JACIO](https://jacio.or.jp/aiwintermagic2026) | Open |
-| Dec 20, 14:59 | **[YBM Booster AI Video Contest](https://aicontest.info/contest/ybm-booster-ai-video-contest/)**<br>Make an AI video of up to 30 seconds for a Korean college entrance exam English textbook. | $3,790 | [YBM](https://www.ybmbooksam.com/html/event/booster_ai_2027/index.html?eventSeq=10116) | Open |
-| Dec 20, 15:59 | **[UCM Model Week Challenge](https://aicontest.info/contest/ucm-model-week-2026/)**<br>Make DeepSeek, Kimi, MiniMax or GLM models store their KV Cache in external storage. | ¥90,000 | [ModelEngine community](https://competitions.atomgit.com/competition/2130637388415569922/intro) | Open |
-| Dec 20, 15:59 | **[Tencent Ardot AI Flavor Makeover Contest](https://aicontest.info/contest/ardot-ai-flavor-2026/)**<br>Pick a design that looks too AI-generated and redesign it so it looks good. | ¥42,000 | [Tencent](https://activity.ardot.tencent.com/ai-flavor/) | Open |
-| Dec 20, 15:59 | **[LibTV x VOGUE Image Partner Program](https://aicontest.info/contest/libtv-vogue-2026/)**<br>Make a vertical AI short of 30 seconds or more with LibTV, in one of three tracks. | ¥100,000 | [LiblibAI](https://www.libtv.com/activity/78) | Open |
-| Dec 20, 15:59 | **[Migu Nantong Chongchuan AIGC Creation Contest](https://aicontest.info/contest/migu-nantong-aigc-2026/)**<br>Make a 3 to 5 minute comic-style animated drama with AI about the city of Nantong. | ¥130,000 | [Chongchuan District, Nantong](https://n.cmread.com/nap/p/ntdshl.jsp?z=1) | Open |
-| Dec 20, 18:29 | **[Agentic Arena](https://aicontest.info/contest/agentic-arena/)**<br>Pick a problem and build an agent, then develop it on-site for 24 hours and attack other teams' agents | $429 | [SVPCET](https://unstop.com/hackathons/agentic-arena-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820895) | Students only, on-site round in Nagpur |
 | Dec 20, 23:00 | **[ROGII Wellbore curves recognition](https://aicontest.info/contest/wellbore-curves-recognition/)**<br>Automatically trace the curves in scanned well log images and return them as polyline coordinates | $10,001 | [ROGII](https://www.kaggle.com/competitions/rogii-2-wellbore-curve-tracing) | Open |
 | Dec 21, 04:59 | **[Fireworks Ultra-fast Buildathon](https://aicontest.info/contest/fireworks-ultra-fast-buildathon/)**<br>Build a new project in one week with Fireworks Nexus. | $90,000 | [Fireworks AI](https://ultra-fast-buildathon.fireworks.ai/) | Open |
 | Dec 21, 05:00 | **[Arbiter Hacks V1](https://aicontest.info/contest/arbiter-hacks-v1/)**<br>A student hackathon with two tracks—open innovation and Rethinking Waste—where participants build projects to win cash. | $7,800 | [Arbiter](https://arbiter-hacks-v1.devpost.com/) | Students aged 13 and older only |
@@ -40,13 +32,13 @@ Every contest here is open for entry and has been checked against its official r
 | Dec 25, 15:59 | **[AIGC Bounty Hunter Program · Season 2](https://aicontest.info/contest/modelscope-450/)**<br>Make a 1 to 5 minute story short with AI, in two tracks: open narrative and narrative advertising. | ¥4,000 | [Novaframe](https://www.modelscope.cn/events/450) | Open; Chinese platform account needed |
 | Dec 25, 23:59 | **[Santa Auditions (Magnific x Kling)](https://aicontest.info/contest/santa-auditions-magnific-kling/)**<br>Use Kling 4.0 to make a short audition film for your own Santa candidate. | $50,000 | [Magnific](https://www.magnific.com/santa-auditions) | Open |
 | Dec 26, 18:29 | **[India AI Open 2026](https://aicontest.info/contest/india-ai-open-2026/)**<br>A solo contest: an online written test and AI interview first, then build an AI project on your own | $1,288 | [AccioJob](https://unstop.com/hackathons/india-ai-open-2026-free-ai-talent-contest-for-students-and-engineers-acciojob-1820502) | Students and engineers with 0-5 years' experience |
+| Dec 27, 15:59 | **[Pavo First Shot AI Short Film Contest](https://aicontest.info/contest/pavo-first-shot-2026/)**<br>Make an AI short with Pavo and post it on Douyin, in three tracks by length. | ¥26,600 | [Pavo](https://icn1st7f10d2.feishu.cn/wiki/MMjhwRcwAiX8gGkLBCBcJNYonqf) | Open |
+| Dec 27, 15:59 | **[2026 Amap Spatial Intelligence Developer Competition](https://aicontest.info/contest/modelscope-443/)**<br>Build a spatial intelligence AI app with Amap Qianyu or Amap Open Platform capabilities | ¥20,000 | [Amap](https://www.modelscope.cn/events/443) | Open; Chinese platform account needed |
 
 ## Later in December 2026
 
 | Deadline (UTC) | Contest | Prize | Run by | Who can enter |
 | --- | --- | --- | --- | --- |
-| Dec 27, 15:59 | **[Pavo First Shot AI Short Film Contest](https://aicontest.info/contest/pavo-first-shot-2026/)**<br>Make an AI short with Pavo and post it on Douyin, in three tracks by length. | ¥26,600 | [Pavo](https://icn1st7f10d2.feishu.cn/wiki/MMjhwRcwAiX8gGkLBCBcJNYonqf) | Open |
-| Dec 27, 15:59 | **[2026 Amap Spatial Intelligence Developer Competition](https://aicontest.info/contest/modelscope-443/)**<br>Build a spatial intelligence AI app with Amap Qianyu or Amap Open Platform capabilities | ¥20,000 | [Amap](https://www.modelscope.cn/events/443) | Open; Chinese platform account needed |
 | Dec 28, 07:59 | **[Presage SmartSpectra SDK Challenge Round Two](https://aicontest.info/contest/presage-smartspectra-sdk-challenge-round-two/)**<br>Use the Presage SDK to build a real-time app that reads physiological signals through a camera. | $3,000 | [Presage Technologies](https://dev.to/challenges/presage-2026-12-09) | Open |
 | Dec 28, 07:59 | **[Sentry Agent Tracing Challenge](https://aicontest.info/contest/sentry-agent-tracing-challenge/)**<br>Add Sentry tracing to an AI agent and write up how you debugged and optimized it. | $3,000 | [Sentry](https://dev.to/challenges/sentry-2026-12-02) | Open |
 | Dec 28, 14:59 | **[TapNow AI Sports Animation Contest](https://aicontest.info/contest/tapnow-ai-sports-animation-2026/)**<br>Make an original sports animation of 30 seconds to 3 minutes with Kling. | $1,000 | [TapNow](https://app.tapnow.ai/event/85) | Open |
