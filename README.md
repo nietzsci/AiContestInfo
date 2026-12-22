@@ -1,6 +1,6 @@
 # AI competitions and hackathons open now
 
-**260 contests, $27,595,643 in cash prizes.** Updated December 22, 2026.
+**259 contests, $27,570,643 in cash prizes.** Updated December 22, 2026.
 
 Every contest here is open for entry and has been checked against its official rules: the prize, the deadline, who can enter and who runs it. Contests with an entry fee or an organizer we can't identify are left out. "Open" in the last column means no limit to one group; some contests still exclude a few countries, which each contest page lists.
 
@@ -10,7 +10,6 @@ Every contest here is open for entry and has been checked against its official r
 
 | Deadline (UTC) | Contest | Prize | Run by | Who can enter |
 | --- | --- | --- | --- | --- |
-| Dec 22, 15:00 | **[Nano Banana 3 Winter Magic Challenge](https://aicontest.info/contest/nano-banana-3-winter-magic-challenge/)**<br>Create a winter-themed image with Nano Banana 3, and judges pick 5 winners. | $25,000 | [Picsart](https://picsart.com/picsart-x-nano-banana-3-winter-magic-challenge/) | Open |
 | Dec 22, 20:00 | **[Codegeist 2026](https://aicontest.info/contest/codegeist-2026/)**<br>Build an app on Atlassian Forge that gives teams context, with top three winners in each of three tracks. | $120,000 | [Atlassian](https://codegeist2026.devpost.com/) | Open |
 | Dec 23, 00:00 | **[Emergent AI Video Fest](https://aicontest.info/contest/emergent-ai-video-fest/)**<br>Make a video with Emergent, post it on social media and get ranked by engagement. | $26,400 | [Emergent](https://app.emergent.sh/video-fest) | Open |
 | Dec 23, 16:00 | **[Adversarial Fine-Tuning Challenge](https://aicontest.info/contest/adversarial-fine-tuning-challenge/)**<br>Write a training dataset and test whether fine-tuning can break a large model's safety guardrails. | $45,000 | [Gray Swan](https://app.grayswan.ai/arena/challenge/adversarial-fine-tuning) | Open |
