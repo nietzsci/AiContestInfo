@@ -1,6 +1,6 @@
 # 正在报名的 AI 比赛和黑客松
 
-**256 场，现金奖金合计约 $27,517,080。** 2026 年 12 月 22 日更新。
+**260 场，现金奖金合计约 $27,595,643。** 2026 年 12 月 22 日更新。
 
 这里的比赛都还在报名，上架前对着官网核过奖金、截止时间、参赛资格和主办方。收报名费的、查不到主办方的不收。
 
@@ -36,12 +36,12 @@
 | 12月28日 22:59 | **[TapNow AI 运动动画创作大赛](https://aicontest.nietzsci.com/contest/tapnow-ai-sports-animation-2026/)**<br>用 Kling 做一部 30 秒到 3 分钟的原创运动动画 | $1,000 | [TapNow](https://app.tapnow.ai/event/85) | 可以 |
 | 12月28日 23:59 | **[Kling 4.5 Preview 动作大片创作赛](https://aicontest.nietzsci.com/contest/kling-4-5-preview-action-film-challenge/)**<br>用 Kling 4.5 Preview 做一条动作大片短片 | $25,000 | [快手](https://kling.ai/app/activity-zone/brand-activity?id=961103821860646958) | 可以 |
 | 12月29日 04:59 | **[Tabular Turing Test](https://aicontest.nietzsci.com/contest/tabular-turing-test/)**<br>从 38 张表里找出合成的行，并判断是哪种方法生成的 | SAR 10,000 | [Dal](https://www.kaggle.com/competitions/dal-tabular-turing) | 不可以，现金奖只发沙特居民 |
+| 12月29日 12:00 | **[2026 官鸥黑客松](https://aicontest.nietzsci.com/contest/guanou-hackathon-kunming-2026/)**<br>给昆明官渡的企业做 AI 应用，26 小时现场决赛 | ¥142,000 | [昆明市官渡区](https://hackathon.sparko.cn/) | 可以，决赛要到昆明线下 |
 
 ## 12 月晚些时候截止
 
 | 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
 | --- | --- | --- | --- | --- |
-| 12月29日 12:00 | **[2026 官鸥黑客松](https://aicontest.nietzsci.com/contest/guanou-hackathon-kunming-2026/)**<br>给昆明官渡的企业做 AI 应用，26 小时现场决赛 | ¥142,000 | [昆明市官渡区](https://hackathon.sparko.cn/) | 可以，决赛要到昆明线下 |
 | 12月30日 12:00 | **[Singapore Embodied AI Challenge](https://aicontest.nietzsci.com/contest/singapore-embodied-ai-challenge/)**<br>在仿真里训练双臂机器人做半导体设备维护，决赛上真机 | S$88,000 | [NTU](https://nrp.gov.sg/SGEAIchallenge) | 不可以，决赛要到新加坡线下 |
 | 12月30日 22:30 | **[Quackathon 24 小时 Coding Agent 黑客松](https://aicontest.nietzsci.com/contest/quackathon-coding-agent-2026/)**<br>用编程 Agent 在 24 小时内从零做出一个软件 | ₹50,000 | [Produck](https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011) | 不可以，限人在印度，满 18 岁 |
 | 12月30日 23:59 | **[「江河交汇・诗意镇江」长江大运河文化 AI 短视频大赛](https://aicontest.nietzsci.com/contest/zhenjiang-jianghe-ai-video-2026/)**<br>用 AI 做 2~5 分钟讲镇江历史人文的短视频 | ¥18,000 | [镇江文广集团](https://mp.weixin.qq.com/s/7CUArJK3V4ptvMKe_SCqLQ) | 可以 |
@@ -50,6 +50,7 @@
 | 12月31日 07:59 | **[MetaMorph x TapNow 冬季赛](https://aicontest.nietzsci.com/contest/metamorph-tapnow-winter-2026/)**<br>用 TapNow 做一部 10 分钟以内的 AI 短片 | £500 | [MetaMorph Award](https://www.metamorph-award.com/tapnow-activation) | 没确认 |
 | 12月31日 12:00 | **[知乎知学堂大模型挑战赛](https://aicontest.nietzsci.com/contest/tianchi-532510/)**<br>用通义千问识别复杂表格，完成结构恢复、提取或推理计算 | ¥20,000 | [知乎知学堂](https://tianchi.aliyun.com/competition/entrance/532510/introduction) | 可以 |
 | 12月31日 22:59 | **[AI 온이음 DREAM 챌린지](https://aicontest.nietzsci.com/contest/contest-7acdfa66/)**<br>韩国 AI 온이음 高中生用 BAZE 做智能体或网页应用 | ₩30,000,000 | [韩国教育部](https://dream-challenge.baze.cloud/) | 不可以，限 AI 온이음 项目高中生 |
+| 12月31日 23:59 | **[芜湖「E往芜前·守护少年」AI 动画辟谣视频征集](https://aicontest.nietzsci.com/contest/wuhu-ai-anti-rumor-animation-2026/)**<br>用 AI 做普法动画短片，讲辟谣、防诈或个人信息保护 | ¥8,000 | [芜湖市委网信办](https://www.thepaper.cn/newsDetail_forward_34604351) | 可以 |
 | 12月31日 23:59 | **[「用 AI 讲好潍坊故事」潍坊 AIGC 创意视频大赛](https://aicontest.nietzsci.com/contest/weifang-aigc-video-2026/)**<br>用 AI 做一条 30 秒到 3 分钟讲潍坊的短视频 | 有奖金，金额没公布 | [潍坊市融媒体中心](https://www.aitop100.cn/infomation/details/35075.html) | 可以 |
 | 12月31日 23:59 | **[首届江苏省消防宣传 AIGC 短视频创作大赛](https://aicontest.nietzsci.com/contest/jiangsu-fire-safety-aigc-video-2026/)**<br>用 AI 做一条消防安全短视频，短剧也收 | 最高 ¥50,000 | [江苏省消防救援总队](https://www.shejijingsai.com/2026/12/1689144.html) | 可以 |
 | 12月31日 23:59 | **[Flova × HappyWan × 阿里云 AI 视频创作大赛](https://aicontest.nietzsci.com/contest/flova-happywan-aliyun-ai-video-2026/)**<br>用 Flova 里的 HappyWan 做一条 2 分钟以上的原创视频，题材不限 | $5,000 | [Flova](https://www.flova.ai/zh-CN/activity/flova-happywan-aliyun-video-creation/) | 可以 |
@@ -110,6 +111,7 @@
 | 1月10日 23:59 | **[LibTV × 抖音电商年度好东西 AI 创作大赛](https://aicontest.nietzsci.com/contest/libtv-douyin-good-things-2026/)**<br>用 AI 给好物拍一支广告、动漫或短片，发到抖音参赛 | ¥150,000 | [LiblibAI](https://www.libtv.com/activity/81) | 可以 |
 | 1月11日 01:00 | **[Callin.io 电话智能体黑客松 第 1 期](https://aicontest.nietzsci.com/contest/callin-io-voice-agent-hackathon-1/)**<br>48 小时内做一个让 AI 电话更靠谱的工具或智能体 | $1,000 | [Callin.io](https://callin.io/hackathon) | 可以 |
 | 1月11日 15:59 | **[SAIR Prize](https://aicontest.nietzsci.com/contest/sair-prize/)**<br>奖给用 AI 在物理或天文上做出成果的青年科学家 | $100,000 | [SAIR](https://sair.foundation/prize/) | 不可以，限在美国工作的青年科学家 |
+| 1月11日 22:59 | **[第 19 代にゃこ式部猫耳插画大赛 AI 部门](https://aicontest.nietzsci.com/contest/nyako-shikibu-19-nekomimi-ai/)**<br>画一张戴樱花耳的猫耳角色插画，AI 部门收生成 AI 作品 | JP¥95,000 | [Interlink](https://www.575.moe/nekomimi/) | 可以 |
 | 1月11日 23:59 | **[长三角 OPC 人工智能应用创新技能大赛](https://aicontest.nietzsci.com/contest/xiaohuanxiong-opc-ai-2027/)**<br>用商汤小浣熊做一个能用的 AI 作品，或者给企业出的难题做原型 | ¥602,000 | [商汤科技](https://community.xiaohuanxiong.com/2026-winter/competition) | 可以 |
 | 1月11日 23:59 | **[2026 秋季启元人工智能大赛](https://aicontest.nietzsci.com/contest/qiyuan-ai-contest-autumn-2026/)**<br>围绕九源开源软件栈做算子、训练、推理和智能体优化 | ¥210,000 | [启元实验室](https://www.infinitensor.com/contests/autumn2026) | 可以 |
 | 1月11日 23:59 | **[Hong Kong Techathon+ 2027](https://aicontest.nietzsci.com/contest/hong-kong-techathon-2027/)**<br>大学生组队用 AI 做生命科学、能源、城市或制造方向的创业方案 | HK$234,000 | [香港科技园](https://www.hktechathon.com/zh-hk) | 不可以，限香港合办院校师生校友 |
@@ -180,6 +182,7 @@
 | --- | --- | --- | --- | --- |
 | 2月1日 06:59 | **[Ultimate AI Game Hackathon](https://aicontest.nietzsci.com/contest/ultimate-ai-game-hackathon/)**<br>用 AI 做一款能玩的游戏，类型、平台、引擎都不限 | PS5 Pro + GTA VI | [Starfield Labs](https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon) | 可以 |
 | 2月1日 07:59 | **[Healthcare Challenge@RoboCup 2027](https://aicontest.nietzsci.com/contest/healthcare-challengerobocup-2027/)**<br>让机器人在模拟医院里完成导诊、送物、备房和手术协助 | €170,000 | [Siemens Healthineers](https://robotics-institute-germany.de/healthcare-challenge-robocup-2027/) | 不可以，要到纽伦堡线下参赛 |
+| 2月1日 10:59 | **[カクヨム小说大赛 12](https://aicontest.nietzsci.com/contest/kakuyomu-contest-12/)**<br>用日语写 10 万字以上的长篇小说，生成 AI 可用但要打标签 | JP¥8,100,000 | [KADOKAWA](https://kakuyomu.jp/contests/kakuyomu_contest_12/detail) | 没确认 |
 | 2月1日 12:00 | **[鲲鹏高性能计算全球挑战赛 S3 赛季](https://aicontest.nietzsci.com/contest/kunpeng-hpc-challenge-s3/)**<br>在鲲鹏平台上优化 WRF 和 OpenFOAM 的求解性能 | ¥280,000 | [华为](https://www.hikunpeng.com/developer/contests/details/7dd2a94d2ce4489d95b295af4594e45a) | 可以 |
 | 2月1日 12:00 | **[昇腾算子挑战赛 S10 赛季](https://aicontest.nietzsci.com/contest/ascend-operator-challenge-s10/)**<br>给昇腾 NPU 写 5 个常用算子，按性能排名 | ¥120,000 | [华为](https://www.hiascend.com/developer/contests/details/6c5600918af74ed79da00256c7a8813e) | 可以 |
 | 2月1日 12:59 | **[CMBB Biotech Bridge Hackathon 2027](https://aicontest.nietzsci.com/contest/cmbb-biotech-bridge-hackathon-2027/)**<br>FAU 学生跨专业组队，用生物技术、AI 和数据加快医疗进步 | $4,500 | [FAU](https://www.fau.edu/science/research/cmbb/hackathon/index.php) | 不可以，限 FAU 在校生 |
@@ -206,6 +209,7 @@
 | 2月15日 23:59 | **[国际工程智能大赛：CAD 图纸 BIM 重建（CAD2BIM）](https://aicontest.nietzsci.com/contest/tianchi-532538/)**<br>用成套 DXF 施工图自动重建 IFC 格式的 BIM 模型 | ¥50,000 | [华建集团](https://tianchi.aliyun.com/competition/entrance/532538/introduction) | 可以 |
 | 2月15日 23:59 | **[国际工程智能大赛：工程图纸矢量重建（PNG2SVG）](https://aicontest.nietzsci.com/contest/tianchi-532537/)**<br>把工程图纸 PNG 重建成带语义和文字的可编辑 SVG | ¥50,000 | [华建集团](https://tianchi.aliyun.com/competition/entrance/532537/introduction) | 可以 |
 | 2月16日 06:59 | **[+RAIN AI 电影节 2027（巴塞罗那）](https://aicontest.nietzsci.com/contest/rain-film-festival-2027/)**<br>投一部用 AI 实质参与创作的电影，入选在巴塞罗那放映 | €2,500 | [UPF](https://www.upf.edu/web/rainfilmfest) | 可以 |
+| 2月16日 12:59 | **[Envisioning the Future of Computing Prize 2027](https://aicontest.nietzsci.com/contest/envisioning-the-future-of-computing-prize-2027/)**<br>MIT 在校生写文章，论证 AI 在哪个领域最能造福人类 | $22,000 | [MIT](https://computing.mit.edu/ethics-ai/social-and-ethical-responsibilities-of-computing/envisioning-the-future-of-computing-prize/) | 不可以，限 MIT 在校生 |
 | 2月19日 08:00 | **[Low Cost Motor Imagery Decoding for Rehab (Cross Subject)](https://aicontest.nietzsci.com/contest/low-cost-motor-imagery-decoding-for-rehab-cross-subject/)**<br>用 8 通道 EEG 训练跨受试者模型，区分静息和尝试动手 | $650 | [UK BCI Consortium](https://www.kaggle.com/competitions/low-cost-motor-imagery-decoding-for-rehab-cross-subject) | 可以 |
 | 2月20日 07:59 | **[Low Cost Motor Imagery Decoding for Rehab (Single Subject)](https://aicontest.nietzsci.com/contest/low-cost-motor-imagery-decoding-for-rehab-single-subject/)**<br>用 8 通道 EEG 给每名受试者单独区分静息和尝试动手 | $650 | [UK BCI Consortium](https://www.kaggle.com/competitions/low-cost-motor-imagery-decoding-for-rehab) | 可以 |
 | 2月22日 00:37 | **[DotSlash 10.0](https://aicontest.nietzsci.com/contest/dotslash-10-0/)**<br>印度 SVNIT 的 30 小时线下黑客松，现场做作品，题目待公布 | ₹125,000 | [SVNIT](https://unstop.com/hackathons/dotslash-100-beyond-the-binary-acm-nit-surat-1873255) | 不可以，限印度在校生，要到苏拉特线下 |
@@ -259,6 +263,7 @@
 | 3月30日 07:59 | **[Ghana AI Innovation Challenge 2027](https://aicontest.nietzsci.com/contest/ghana-ai-innovation-challenge-2027/)**<br>用加纳本地数据做 AI 方案，解决农业、医疗、金融等问题 | GH₵25,000 现金加非现金奖品 | [Data Nyansa](https://ghanaaisummit.com/research) | 不可以，限加纳人或有加纳合作方 |
 | 3月31日 22:59 | **[ICT マネジメント研究会懸賞論文アワード 第 8 回](https://aicontest.nietzsci.com/contest/8th-ict-management-association-student-essay-award/)**<br>以 AI 和人的关系为主题写论文，限在日本读书的学生 | JP¥150,000 | [ICT マネジメント研究会](https://compe.japandesign.ne.jp/ict-student-essay-2026/) | 不可以，限在日本读书的学生 |
 | 3月31日 22:59 | **[第 15 届早川书房 SF 大赛](https://aicontest.nietzsci.com/contest/contest-f5fc98cf/)**<br>投一篇日文原创科幻中长篇小说，可以用生成式 AI 但要说明 | JP¥1,000,000 | [早川书房](https://www.hayakawa-online.co.jp/literary_prize/sf) | 可以 |
+| 3月31日 23:59 | **[「AI华山·智绘山河」全球创作者大赛](https://aicontest.nietzsci.com/contest/ai-huashan-global-creators-2027/)**<br>给华山做 AI 创意视频、平面或应用作品，分四个方向 | ¥100,000 | [西北大学](https://www.thepaper.cn/newsDetail_forward_34534021) | 可以 |
 | 3月31日 23:59 | **[奥林帕斯奖 2026](https://aicontest.nietzsci.com/contest/huawei-olympus-mons-awards-2026/)**<br>面向全球征集 Agentic AI 数据存储难题的解法 | ¥3,000,000 | [华为](https://e.huawei.com/cn/topic/storage/olympus-mons-awards) | 可以，限科研人员和团队 |
 | 3月31日 23:59 | **[第七届西藏网络影像节：AI 创意单元](https://aicontest.nietzsci.com/contest/tibet-online-image-festival-7/)**<br>用 AI 做一件西藏题材的图片、视频或音乐 | ¥514,000 | [西藏自治区党委网信办](https://wlt.xizang.gov.cn/xwzx_69/tzgg/202609/t20260920_559835.html) | 可以 |
 | 3月31日 23:59 | **[2026-2027 紫金奖 AIGC 创意大赛](https://aicontest.nietzsci.com/contest/zijin-award-aigc-2027/)**<br>用 AI 做短视频或中长视频，已上线的 AI 短剧另设单项奖 | ¥1,440,000 | [江苏省广播电视总台](https://hd3.jstv.com/zijinaigc/index.html) | 可以 |
@@ -287,7 +292,6 @@
 | 5月2日 23:59 | **[Talentbank Tech Hackathon Cohort 2](https://aicontest.nietzsci.com/contest/talentbank-tech-hackathon-cohort-2/)**<br>21 天用 AI 工具做一个面向亚洲求职者和雇主的招聘平台 | MYR 20,000 | [Talentbank](https://www.techhackathon.com/) | 可以，限亚太地区 |
 | 5月6日 08:00 | **[Technovation Challenge 2027](https://aicontest.nietzsci.com/contest/technovation-challenge-2027/)**<br>8~18 岁学生组队用编程或 AI 做解决身边问题的产品 | $78,750 | [Technovation](https://technovationchallenge.org/program-timeline/) | 没确认，限 8~18 岁学生 |
 | 5月24日 02:29 | **[GITAM National AI Challenge 2027](https://aicontest.nietzsci.com/contest/gitam-national-ai-challenge-2027/)**<br>高中生和本科生用 AI 做原型路演，决赛在 GITAM 线下 | ₹2,000,000 | [GITAM](https://unstop.com/competitions/gitam-national-ai-challenge-2026-gitam-university-1748554) | 不可以，限学生，半决赛起在维沙卡帕特南 |
-| 5月27日 23:59 | **[National AI Student Challenge 2027](https://aicontest.nietzsci.com/contest/national-ai-student-challenge-2027/)**<br>新加坡学生按 5 家合作方出的题目做 AI 方案 | S$11,000 | [AI Singapore](https://naisc.aisingapore.org/) | 可以，主要限在新加坡读书的学生 |
 
 ## 2027 年 6 月截止
 
