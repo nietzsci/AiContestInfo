@@ -12,6 +12,9 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - run: python3 update.py
@@ -23,3 +26,20 @@ jobs:
           git config user.email "nietzsci@users.noreply.github.com"
           git commit -m "Update open contests"
           git push
+      # Hugging Face once a day, Kaggle every Monday; a manual run updates both
+      - name: Hugging Face
+        if: env.HF_TOKEN != ''
+        run: |
+          [ "$(date -u +%H)" = "01" ] || [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] || exit 0
+          pip install -q huggingface_hub
+          python3 -c "from huggingface_hub import HfApi; HfApi().upload_folder(folder_path='data', repo_id='nietzsci/ai-competitions', repo_type='dataset', commit_message='Update the list')"
+      - name: Kaggle
+        if: env.KAGGLE_API_TOKEN != ''
+        run: |
+          [ "$(date -u +%u%H)" = "101" ] || [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] || exit 0
+          pip install -q kaggle
+          mkdir -p kaggle-upload
+          cp data/ai_competitions.csv data/ai_competitions.jsonl kaggle-upload/
+          python3 dataset.py --kaggle kaggle-upload
+          kaggle datasets version -p kaggle-upload -m "Weekly update"
+          kaggle datasets metadata tzscheyuuki/open-ai-competitions-and-hackathons --update -p kaggle-upload || true
