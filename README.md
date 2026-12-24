@@ -336,6 +336,7 @@ Every contest here is open for entry and has been checked against its official r
 - **Calendar**: subscribe at [aicontest.info/calendar](https://aicontest.info/calendar/) and every deadline shows up in Google Calendar, Apple Calendar or Outlook in your own time zone, with reminders 3 days and 1 day before.
 - **Claude, Cursor, ChatGPT and other MCP clients**: add `https://aicontest.info/mcp` as a remote server, no key needed. In Claude Code: `claude mcp add --transport http aicontest https://aicontest.info/mcp`
 - **Any other AI**: each contest page has a brief you can copy into the chat to talk through the rules and what to build.
+- **Data**: the same list as CSV and JSON in [data/](data/), also on [Kaggle](https://www.kaggle.com/datasets/tzscheyuuki/open-ai-competitions-and-hackathons) and [Hugging Face](https://huggingface.co/datasets/nietzsci/ai-competitions), free to reuse under CC BY 4.0.
 
 ## Missing or wrong?
 
