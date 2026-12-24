@@ -4,7 +4,7 @@
 
 Every contest here is open for entry and has been checked against its official rules: the prize, the deadline, who can enter and who runs it. Contests with an entry fee or an organizer we can't identify are left out. "Open" in the last column means no limit to one group; some contests still exclude a few countries, which each contest page lists.
 
-[Website](https://aicontest.info/) · [Deadline calendar](https://aicontest.info/calendar/) · [MCP server](https://aicontest.info/mcp) · Data: [CSV, JSON](data/), [Kaggle](https://www.kaggle.com/datasets/tzscheyuuki/ai-contest-info), [Hugging Face](https://huggingface.co/datasets/nietzsci/ai-contest-info) · [RSS](https://aicontest.info/feed.xml) · [中文](README.zh-CN.md)
+[Website](https://aicontest.info/) · [Deadline calendar](https://aicontest.info/calendar/) · [MCP server](https://aicontest.info/mcp) · Data: [CSV, JSON](data/), [Hugging Face](https://huggingface.co/datasets/nietzsci/ai-contest-info) · [RSS](https://aicontest.info/feed.xml) · [中文](README.zh-CN.md)
 
 ## Closing in the next 7 days
 
@@ -336,7 +336,7 @@ Every contest here is open for entry and has been checked against its official r
 - **Calendar**: subscribe at [aicontest.info/calendar](https://aicontest.info/calendar/) and every deadline shows up in Google Calendar, Apple Calendar or Outlook in your own time zone, with reminders 3 days and 1 day before.
 - **Claude, Cursor, ChatGPT and other MCP clients**: add `https://aicontest.info/mcp` as a remote server, no key needed. In Claude Code: `claude mcp add --transport http aicontest https://aicontest.info/mcp`
 - **Any other AI**: each contest page has a brief you can copy into the chat to talk through the rules and what to build.
-- **Data**: the same list as CSV and JSON in [data/](data/), also on [Kaggle](https://www.kaggle.com/datasets/tzscheyuuki/ai-contest-info) and [Hugging Face](https://huggingface.co/datasets/nietzsci/ai-contest-info), free to reuse under CC BY 4.0.
+- **Data**: the same list as CSV and JSON in [data/](data/), also on [Hugging Face](https://huggingface.co/datasets/nietzsci/ai-contest-info), free to reuse under CC BY 4.0.
 
 ## Missing or wrong?
 
