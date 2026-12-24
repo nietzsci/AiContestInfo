@@ -139,7 +139,13 @@ def kaggle_meta(dest):
     card = (OUT / "README.md").read_text(encoding="utf-8").split("---", 2)[2].strip().split("\n", 1)[1].strip()
     meta = {"title": "Open AI Competitions and Hackathons", "id": "tzscheyuuki/open-ai-competitions-and-hackathons",
             "subtitle": "AI contests open for entry, with prizes, deadlines and eligibility", "description": card,
-            "licenses": [{"name": "CC-BY-4.0"}]}
+            "licenses": [{"name": "CC-BY-4.0"}],
+            "keywords": ["artificial intelligence", "education", "tabular", "text"],
+            "resources": [
+                {"path": "ai_competitions.csv", "description": "One row per contest: deadlines, prizes, eligibility and links",
+                 "schema": {"fields": [{"name": k, "description": v} for k, v in COLUMNS]}},
+                {"path": "ai_competitions.jsonl", "description": "The same rows as JSON lines, plus the prize breakdown, the timeline and the full description of each contest"},
+            ]}
     (Path(dest) / "dataset-metadata.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
 
 

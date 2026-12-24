@@ -42,4 +42,3 @@ jobs:
           cp data/ai_competitions.csv data/ai_competitions.jsonl kaggle-upload/
           python3 dataset.py --kaggle kaggle-upload
           kaggle datasets version -p kaggle-upload -m "Weekly update"
-          kaggle datasets metadata tzscheyuuki/open-ai-competitions-and-hackathons --update -p kaggle-upload || true
