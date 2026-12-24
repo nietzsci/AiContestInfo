@@ -1,5 +1,6 @@
 """Rebuild README.md and README.zh-CN.md from the open contests on aicontest.info."""
 import json
+import re
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -19,6 +20,20 @@ def fetch(path):
 
 def link(text, url):
     return f"[{cell(text)}]({urllib.parse.quote(url, safe=':/?#&=%@+,;~')})"
+
+
+# Official links get a source tag so organizers can see visits came from this list.
+# Signed links (WeChat articles, Feishu docs, forms) break with extra parameters, so they stay as they are.
+SKIP_HOSTS = re.compile(r"(^|\.)(mp\.weixin\.qq\.com|feishu\.cn|larksuite\.com|docs\.qq\.com|wj\.qq\.com|forms\.gle|docs\.google\.com|wjx\.cn|wjx\.top|jinshuju\.net|mikecrm\.com)$", re.I)
+
+
+def tagged(url):
+    p = urllib.parse.urlsplit(url)
+    if not p.hostname or SKIP_HOSTS.search(p.hostname) or "utm_source=" in p.query.lower() \
+            or re.search(r"(^|&)(sign|signature|token|sig|auth|key)=", p.query, re.I):
+        return url
+    query = p.query + ("&" if p.query and not p.query.endswith("&") else "") + "utm_source=aicontest.info&utm_medium=referral"
+    return urllib.parse.urlunsplit((p.scheme, p.netloc, p.path, query, p.fragment))
 
 
 def when(c):
@@ -50,7 +65,7 @@ def english():
         prize = c["prize"] if c["prize_usd"] else (c["top_prize"] or "Non-cash")
         return [f"{when(c):%b} {when(c).day}, {when(c):%H:%M}",
                 f"**[{cell(c['title'])}]({c['page']})**<br>{cell(c['summary'])}",
-                cell(prize), link(host, c["official_site"]), who]
+                cell(prize), link(host, tagged(c["official_site"])), who]
 
     head = ["Deadline (UTC)", "Contest", "Prize", "Run by", "Who can enter"]
     soon = [c for c in contests if when(c) - NOW <= timedelta(days=7)]
@@ -99,7 +114,7 @@ def chinese():
         mainland = can.get(c["china_ok"], "没确认") + (f"，{cell(c['audience'])}" if c["audience"] else "")
         return [f"{at.month}月{at.day}日 {at:%H:%M}",
                 f"**[{cell(c['title'])}]({c['page']})**<br>{cell(c['summary'])}",
-                cell(c["prize"]), link(c["organizer"] or "官网", c["official_site"]), mainland]
+                cell(c["prize"]), link(c["organizer"] or "官网", tagged(c["official_site"])), mainland]
 
     head = ["截止（北京时间）", "比赛", "奖金", "主办方", "中国大陆能不能参加"]
     soon = [c for c in contests if when(c) - NOW <= timedelta(days=7)]
