@@ -4,7 +4,7 @@
 
 这里的比赛都还在报名，上架前对着官网核过奖金、截止时间、参赛资格和主办方。收报名费的、查不到主办方的不收。
 
-[网站](https://aicontest.nietzsci.com/) · [截止日历](https://aicontest.nietzsci.com/calendar/) · [MCP 服务](https://aicontest.nietzsci.com/mcp) · 数据：[CSV、JSON](data/)、[Hugging Face](https://huggingface.co/datasets/nietzsci/ai-contest-info) · [English](README.md)
+[网站](https://aicontest.nietzsci.com/) · [截止日历](https://aicontest.nietzsci.com/calendar/) · [MCP 服务](https://aicontest.nietzsci.com/mcp) · 数据：[CSV、JSON](data/)、[Kaggle](https://www.kaggle.com/datasets/nietzsci/ai-contest-info)、[Hugging Face](https://huggingface.co/datasets/nietzsci/ai-contest-info) · [English](README.md)
 
 ## 7 天内截止
 
@@ -331,7 +331,7 @@
 - **日历**：到 [截止日历](https://aicontest.nietzsci.com/calendar/) 订阅，全部截止时间进 Google 日历、Apple 日历或 Outlook，提前 3 天和 1 天提醒。
 - **Claude、Cursor 这类支持 MCP 的**：到 [MCP 说明页](https://aicontest.nietzsci.com/mcp) 接入，接好以后直接问它有什么比赛。
 - **其他 AI**：每场比赛的页面上有一段读懂版，复制给 AI，它就知道规则和要做什么。
-- **数据**：同一份清单的 CSV 和 JSON 在 [data/](data/)，[Hugging Face](https://huggingface.co/datasets/nietzsci/ai-contest-info) 上也有，按 CC BY 4.0 免费使用。
+- **数据**：同一份清单的 CSV 和 JSON 在 [data/](data/)，[Kaggle](https://www.kaggle.com/datasets/nietzsci/ai-contest-info) 和 [Hugging Face](https://huggingface.co/datasets/nietzsci/ai-contest-info) 上也有，按 CC BY 4.0 免费使用。
 
 ## 漏了或者写错了
 
