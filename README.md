@@ -4,7 +4,7 @@
 
 Every contest here is open for entry and has been checked against its official rules: the prize, the deadline, who can enter and who runs it. Contests with an entry fee or an organizer we can't identify are left out. "Open" in the last column means no limit to one group; some contests still exclude a few countries, which each contest page lists.
 
-[Website](https://aicontest.info/) · [Deadline calendar](https://aicontest.info/calendar/) · [MCP server](https://aicontest.info/mcp) · [RSS](https://aicontest.info/feed.xml) · [中文](README.zh-CN.md)
+[Website](https://aicontest.info/) · [Deadline calendar](https://aicontest.info/calendar/) · [MCP server](https://aicontest.info/mcp) · [Data (CSV, JSON)](data/) · [RSS](https://aicontest.info/feed.xml) · [中文](README.zh-CN.md)
 
 ## Closing in the next 7 days
 
