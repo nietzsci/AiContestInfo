@@ -4,7 +4,7 @@
 
 这里的比赛都还在报名，上架前对着官网核过奖金、截止时间、参赛资格和主办方。收报名费的、查不到主办方的不收。
 
-[网站](https://aicontest.nietzsci.com/) · [截止日历](https://aicontest.nietzsci.com/calendar/) · [MCP 服务](https://aicontest.nietzsci.com/mcp) · [数据（CSV、JSON）](data/) · [English](README.md)
+[网站](https://aicontest.nietzsci.com/) · [截止日历](https://aicontest.nietzsci.com/calendar/) · [MCP 服务](https://aicontest.nietzsci.com/mcp) · 数据：[CSV、JSON](data/)、[Kaggle](https://www.kaggle.com/datasets/tzscheyuuki/ai-contest-info)、[Hugging Face](https://huggingface.co/datasets/nietzsci/ai-contest-info) · [English](README.md)
 
 ## 7 天内截止
 
