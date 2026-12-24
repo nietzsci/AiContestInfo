@@ -111,7 +111,7 @@ Each contest is checked against its official site before it is listed: the prize
 
 ## Updates and license
 
-The data is rebuilt from {SITE} every day. It is free to use under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with a link to [aicontest.info]({SITE}/). The same list is on GitHub at {REPO}, on Kaggle at https://www.kaggle.com/datasets/tzscheyuuki/ai-contest-info and on Hugging Face at https://huggingface.co/datasets/nietzsci/ai-contest-info, and AI assistants can query it live through the MCP server at {SITE}/mcp.
+The data is rebuilt from {SITE} every day. It is free to use under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with a link to [aicontest.info]({SITE}/). The same list is on GitHub at {REPO}, on Hugging Face at https://huggingface.co/datasets/nietzsci/ai-contest-info, and AI assistants can query it live through the MCP server at {SITE}/mcp.
 
 To report a mistake or get a contest listed, email info@nietzsci.com.
 """
