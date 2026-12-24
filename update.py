@@ -86,7 +86,7 @@ def english():
 
 Every contest here is open for entry and has been checked against its official rules: the prize, the deadline, who can enter and who runs it. Contests with an entry fee or an organizer we can't identify are left out. "Open" in the last column means no limit to one group; some contests still exclude a few countries, which each contest page lists.
 
-[Website]({SITE}/) · [Deadline calendar]({SITE}/calendar/) · [MCP server]({SITE}/mcp) · Data: [CSV, JSON](data/), [Hugging Face](https://huggingface.co/datasets/nietzsci/ai-contest-info) · [RSS]({SITE}/feed.xml) · [中文](README.zh-CN.md)
+[Website]({SITE}/) · [Deadline calendar]({SITE}/calendar/) · [MCP server]({SITE}/mcp) · Data: [CSV, JSON](data/), [Kaggle](https://www.kaggle.com/datasets/nietzsci/ai-contest-info), [Hugging Face](https://huggingface.co/datasets/nietzsci/ai-contest-info) · [RSS]({SITE}/feed.xml) · [中文](README.zh-CN.md)
 
 {(chr(10) * 2).join(body)}
 
@@ -95,7 +95,7 @@ Every contest here is open for entry and has been checked against its official r
 - **Calendar**: subscribe at [{SITE.removeprefix("https://")}/calendar]({SITE}/calendar/) and every deadline shows up in Google Calendar, Apple Calendar or Outlook in your own time zone, with reminders 3 days and 1 day before.
 - **Claude, Cursor, ChatGPT and other MCP clients**: add `{SITE}/mcp` as a remote server, no key needed. In Claude Code: `claude mcp add --transport http aicontest {SITE}/mcp`
 - **Any other AI**: each contest page has a brief you can copy into the chat to talk through the rules and what to build.
-- **Data**: the same list as CSV and JSON in [data/](data/), also on [Hugging Face](https://huggingface.co/datasets/nietzsci/ai-contest-info), free to reuse under CC BY 4.0.
+- **Data**: the same list as CSV and JSON in [data/](data/), also on [Kaggle](https://www.kaggle.com/datasets/nietzsci/ai-contest-info) and [Hugging Face](https://huggingface.co/datasets/nietzsci/ai-contest-info), free to reuse under CC BY 4.0.
 
 ## Missing or wrong?
 
@@ -138,7 +138,7 @@ def chinese():
 
 这里的比赛都还在报名，上架前对着官网核过奖金、截止时间、参赛资格和主办方。收报名费的、查不到主办方的不收。
 
-[网站]({SITE_ZH}/) · [截止日历]({SITE_ZH}/calendar/) · [MCP 服务]({SITE_ZH}/mcp) · 数据：[CSV、JSON](data/)、[Hugging Face](https://huggingface.co/datasets/nietzsci/ai-contest-info) · [English](README.md)
+[网站]({SITE_ZH}/) · [截止日历]({SITE_ZH}/calendar/) · [MCP 服务]({SITE_ZH}/mcp) · 数据：[CSV、JSON](data/)、[Kaggle](https://www.kaggle.com/datasets/nietzsci/ai-contest-info)、[Hugging Face](https://huggingface.co/datasets/nietzsci/ai-contest-info) · [English](README.md)
 
 {(chr(10) * 2).join(body)}
 
@@ -147,7 +147,7 @@ def chinese():
 - **日历**：到 [截止日历]({SITE_ZH}/calendar/) 订阅，全部截止时间进 Google 日历、Apple 日历或 Outlook，提前 3 天和 1 天提醒。
 - **Claude、Cursor 这类支持 MCP 的**：到 [MCP 说明页]({SITE_ZH}/mcp) 接入，接好以后直接问它有什么比赛。
 - **其他 AI**：每场比赛的页面上有一段读懂版，复制给 AI，它就知道规则和要做什么。
-- **数据**：同一份清单的 CSV 和 JSON 在 [data/](data/)，[Hugging Face](https://huggingface.co/datasets/nietzsci/ai-contest-info) 上也有，按 CC BY 4.0 免费使用。
+- **数据**：同一份清单的 CSV 和 JSON 在 [data/](data/)，[Kaggle](https://www.kaggle.com/datasets/nietzsci/ai-contest-info) 和 [Hugging Face](https://huggingface.co/datasets/nietzsci/ai-contest-info) 上也有，按 CC BY 4.0 免费使用。
 
 ## 漏了或者写错了
 

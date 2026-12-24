@@ -111,7 +111,7 @@ Each contest is checked against its official site before it is listed: the prize
 
 ## Updates and license
 
-The data is rebuilt from {SITE} every day. It is free to use under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with a link to [aicontest.info]({SITE}/). The same list is on GitHub at {REPO}, on Hugging Face at https://huggingface.co/datasets/nietzsci/ai-contest-info, and AI assistants can query it live through the MCP server at {SITE}/mcp.
+The data is rebuilt from {SITE} every day. It is free to use under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with a link to [aicontest.info]({SITE}/). The same list is on GitHub at {REPO}, on Kaggle at https://www.kaggle.com/datasets/nietzsci/ai-contest-info, on Hugging Face at https://huggingface.co/datasets/nietzsci/ai-contest-info, and AI assistants can query it live through the MCP server at {SITE}/mcp.
 
 To report a mistake or get a contest listed, email info@nietzsci.com.
 """
@@ -137,7 +137,7 @@ def main():
 def kaggle_meta(dest):
     """Metadata Kaggle reads next to the files: same title, the card without its YAML header."""
     card = (OUT / "README.md").read_text(encoding="utf-8").split("---", 2)[2].strip().split("\n", 1)[1].strip()
-    meta = {"title": "AI Contest: Open AI Competitions and Hackathons", "id": "tzscheyuuki/ai-contest-info",
+    meta = {"title": "AI Contest: Open AI Competitions and Hackathons", "id": "nietzsci/ai-contest-info",
             "subtitle": "AI contests open for entry, with prizes, deadlines and eligibility", "description": card,
             "licenses": [{"name": "CC-BY-4.0"}],
             "keywords": ["artificial intelligence", "education", "tabular", "text"],
