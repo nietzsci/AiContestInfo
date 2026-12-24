@@ -2,7 +2,7 @@
 license: cc-by-4.0
 language:
 - en
-pretty_name: Open AI Competitions and Hackathons
+pretty_name: "AI Contest: Open AI Competitions and Hackathons"
 size_categories:
 - n<1K
 task_categories:
@@ -19,7 +19,7 @@ configs:
   data_files: ai_competitions.csv
 ---
 
-# Open AI Competitions and Hackathons
+# AI Contest: Open AI Competitions and Hackathons
 
 AI competitions and hackathons listed on [AI Contest](https://aicontest.info/), updated December 24, 2026: 268 open for entry with about $31,530,247 in cash prizes, 11 whose registration has closed but whose submissions are still open, and 65 that recently ended.
 
@@ -58,6 +58,6 @@ Each contest is checked against its official site before it is listed: the prize
 
 ## Updates and license
 
-The data is rebuilt from https://aicontest.info every day. It is free to use under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with a link to [aicontest.info](https://aicontest.info/). The same list is on GitHub at https://github.com/nietzsci/AiContestInfo, on Kaggle at https://www.kaggle.com/datasets/tzscheyuuki/open-ai-competitions-and-hackathons and on Hugging Face at https://huggingface.co/datasets/nietzsci/ai-competitions, and AI assistants can query it live through the MCP server at https://aicontest.info/mcp.
+The data is rebuilt from https://aicontest.info every day. It is free to use under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with a link to [aicontest.info](https://aicontest.info/). The same list is on GitHub at https://github.com/nietzsci/AiContestInfo, on Kaggle at https://www.kaggle.com/datasets/tzscheyuuki/ai-contest-info and on Hugging Face at https://huggingface.co/datasets/nietzsci/ai-contest-info, and AI assistants can query it live through the MCP server at https://aicontest.info/mcp.
 
 To report a mistake or get a contest listed, email info@nietzsci.com.

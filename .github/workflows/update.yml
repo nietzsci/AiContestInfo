@@ -32,7 +32,7 @@ jobs:
         run: |
           [ "$(date -u +%H)" = "01" ] || [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] || exit 0
           pip install -q huggingface_hub
-          python3 -c "from huggingface_hub import HfApi; HfApi().upload_folder(folder_path='data', repo_id='nietzsci/ai-competitions', repo_type='dataset', commit_message='Update the list')"
+          python3 -c "from huggingface_hub import HfApi; HfApi().upload_folder(folder_path='data', repo_id='nietzsci/ai-contest-info', repo_type='dataset', commit_message='Update the list')"
       - name: Kaggle
         if: env.KAGGLE_API_TOKEN != ''
         run: |
