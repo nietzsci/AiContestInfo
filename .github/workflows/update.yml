@@ -15,8 +15,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 update.py
+      - run: python3 dataset.py
       - run: |
-          git add README.md README.zh-CN.md
+          git add README.md README.zh-CN.md data
           git diff --cached --quiet && exit 0
           git config user.name "NietzSci"
           git config user.email "nietzsci@users.noreply.github.com"

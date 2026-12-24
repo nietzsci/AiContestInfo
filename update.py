@@ -86,7 +86,7 @@ def english():
 
 Every contest here is open for entry and has been checked against its official rules: the prize, the deadline, who can enter and who runs it. Contests with an entry fee or an organizer we can't identify are left out. "Open" in the last column means no limit to one group; some contests still exclude a few countries, which each contest page lists.
 
-[Website]({SITE}/) · [Deadline calendar]({SITE}/calendar/) · [MCP server]({SITE}/mcp) · [RSS]({SITE}/feed.xml) · [中文](README.zh-CN.md)
+[Website]({SITE}/) · [Deadline calendar]({SITE}/calendar/) · [MCP server]({SITE}/mcp) · [Data (CSV, JSON)](data/) · [RSS]({SITE}/feed.xml) · [中文](README.zh-CN.md)
 
 {(chr(10) * 2).join(body)}
 
@@ -137,7 +137,7 @@ def chinese():
 
 这里的比赛都还在报名，上架前对着官网核过奖金、截止时间、参赛资格和主办方。收报名费的、查不到主办方的不收。
 
-[网站]({SITE_ZH}/) · [截止日历]({SITE_ZH}/calendar/) · [MCP 服务]({SITE_ZH}/mcp) · [English](README.md)
+[网站]({SITE_ZH}/) · [截止日历]({SITE_ZH}/calendar/) · [MCP 服务]({SITE_ZH}/mcp) · [数据（CSV、JSON）](data/) · [English](README.md)
 
 {(chr(10) * 2).join(body)}
 
