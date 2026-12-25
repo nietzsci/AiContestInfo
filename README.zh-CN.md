@@ -1,6 +1,6 @@
 # 正在报名的 AI 比赛和黑客松
 
-**266 场，现金奖金合计约 $30,747,665。** 2026 年 12 月 26 日更新。
+**265 场，现金奖金合计约 $30,741,059。** 2026 年 12 月 26 日更新。
 
 这里的比赛都还在报名，上架前对着官网核过奖金、截止时间、参赛资格和主办方。收报名费的、查不到主办方的不收。
 
@@ -10,7 +10,6 @@
 
 | 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
 | --- | --- | --- | --- | --- |
-| 12月26日 04:59 | **[Arab AI Developers Competition and Excellence Award 2027](https://aicontest.nietzsci.com/contest/arab-ai-developers-excellence-award-2027/)**<br>交一个做好的 AI 应用，六个方向选一个，高校专家评奖 | IQD 10,000,000 | [UoITC](https://uoitc.edu.iq/2026/launch-of-registration-for-the-5th-arab-ai-developers-competition-and-excellence-award-2027/?utm_source=aicontest.info&utm_medium=referral) | 不可以，限阿拉伯国家国籍 |
 | 12月26日 07:59 | **[Santa Auditions（Magnific × Kling）](https://aicontest.nietzsci.com/contest/santa-auditions-magnific-kling/)**<br>用 Kling 4.0 给你心目中的圣诞老人候选人拍一支试镜短片 | $50,000 | [Magnific](https://www.magnific.com/santa-auditions?utm_source=aicontest.info&utm_medium=referral) | 没确认 |
 | 12月27日 02:29 | **[India AI Open 2026](https://aicontest.nietzsci.com/contest/india-ai-open-2026/)**<br>个人赛，先线上笔试加 AI 面试，再独立做一个 AI 项目 | ₹120,000 | [AccioJob](https://unstop.com/hackathons/india-ai-open-2026-free-ai-talent-contest-for-students-and-engineers-acciojob-1820502?utm_source=aicontest.info&utm_medium=referral) | 没确认，限学生和 5 年内工程师 |
 | 12月27日 23:59 | **[快手 AI 全民创作季第二期](https://aicontest.nietzsci.com/contest/kuaishou-ai-creation-season-2/)**<br>在快手发一部 AI 短剧或漫剧合集，不限题材，另设民俗专题 | ¥60,000 | [快手](https://ent.ifeng.com/c/8y882tUgbTh?utm_source=aicontest.info&utm_medium=referral) | 可以 |

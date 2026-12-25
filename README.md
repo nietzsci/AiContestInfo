@@ -1,6 +1,6 @@
 # AI competitions and hackathons open now
 
-**266 contests, $30,747,665 in cash prizes.** Updated December 25, 2026.
+**265 contests, $30,741,059 in cash prizes.** Updated December 25, 2026.
 
 Every contest here is open for entry and has been checked against its official rules: the prize, the deadline, who can enter and who runs it. Contests with an entry fee or an organizer we can't identify are left out. "Open" in the last column means no limit to one group; some contests still exclude a few countries, which each contest page lists.
 
@@ -10,7 +10,6 @@ Every contest here is open for entry and has been checked against its official r
 
 | Deadline (UTC) | Contest | Prize | Run by | Who can enter |
 | --- | --- | --- | --- | --- |
-| Dec 25, 20:59 | **[Arab AI Developers Competition and Excellence Award 2027](https://aicontest.info/contest/arab-ai-developers-excellence-award-2027/)**<br>Submit a working AI application in one of six tracks, judged by university experts in Iraq. | IQD 10,000,000 | [UoITC](https://uoitc.edu.iq/2026/launch-of-registration-for-the-5th-arab-ai-developers-competition-and-excellence-award-2027/?utm_source=aicontest.info&utm_medium=referral) | Nationals of Arab countries only |
 | Dec 25, 23:59 | **[Santa Auditions (Magnific x Kling)](https://aicontest.info/contest/santa-auditions-magnific-kling/)**<br>Use Kling 4.0 to make a short audition film for your own Santa candidate. | $50,000 | [Magnific](https://www.magnific.com/santa-auditions?utm_source=aicontest.info&utm_medium=referral) | Open |
 | Dec 26, 18:29 | **[India AI Open 2026](https://aicontest.info/contest/india-ai-open-2026/)**<br>A solo contest: an online written test and AI interview first, then build an AI project on your own | ₹120,000 | [AccioJob](https://unstop.com/hackathons/india-ai-open-2026-free-ai-talent-contest-for-students-and-engineers-acciojob-1820502?utm_source=aicontest.info&utm_medium=referral) | Students and engineers with 0-5 years' experience |
 | Dec 27, 15:59 | **[Kuaishou AI Creation Season for All, Round 2](https://aicontest.info/contest/kuaishou-ai-creation-season-2/)**<br>Post an AI short drama or motion comic series on Kuaishou, any genre, with a separate folklore theme. | ¥60,000 | [Kuaishou](https://ent.ifeng.com/c/8y882tUgbTh?utm_source=aicontest.info&utm_medium=referral) | Open |
