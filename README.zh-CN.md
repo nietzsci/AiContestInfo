@@ -1,6 +1,6 @@
 # 正在报名的 AI 比赛和黑客松
 
-**273 场，现金奖金合计约 $31,033,604。** 2026 年 12 月 27 日更新。
+**270 场，现金奖金合计约 $31,015,578。** 2026 年 12 月 28 日更新。
 
 这里的比赛都还在报名，上架前对着官网核过奖金、截止时间、参赛资格和主办方。收报名费的、查不到主办方的不收。
 
@@ -10,9 +10,6 @@
 
 | 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
 | --- | --- | --- | --- | --- |
-| 12月27日 23:59 | **[快手 AI 全民创作季第二期](https://aicontest.nietzsci.com/contest/kuaishou-ai-creation-season-2/)**<br>在快手发一部 AI 短剧或漫剧合集，不限题材，另设民俗专题 | ¥60,000 | [快手](https://ent.ifeng.com/c/8y882tUgbTh?utm_source=aicontest.info&utm_medium=referral) | 可以 |
-| 12月27日 23:59 | **[Pavo「第一镜」AI 短片创作大赛](https://aicontest.nietzsci.com/contest/pavo-first-shot-2026/)**<br>用 Pavo 拍一条 AI 短片发到抖音，按时长分三个赛道 | ¥26,600 | [Pavo](https://icn1st7f10d2.feishu.cn/wiki/MMjhwRcwAiX8gGkLBCBcJNYonqf) | 可以 |
-| 12月27日 23:59 | **[2026 高德空间智能开发者大赛](https://aicontest.nietzsci.com/contest/modelscope-443/)**<br>用高德千舆或高德开放平台能力做一个空间智能 AI 应用 | ¥20,000 | [高德](https://www.modelscope.cn/events/443?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 12月28日 15:59 | **[Presage SmartSpectra SDK Challenge Round Two](https://aicontest.nietzsci.com/contest/presage-smartspectra-sdk-challenge-round-two/)**<br>用 Presage SDK 靠摄像头读生理信号做实时应用 | $3,000 | [Presage Technologies](https://dev.to/challenges/presage-2026-12-09?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 12月28日 15:59 | **[Sentry Agent Tracing Challenge](https://aicontest.nietzsci.com/contest/sentry-agent-tracing-challenge/)**<br>给 AI 智能体接上 Sentry 追踪，写一篇排查优化复盘 | $3,000 | [Sentry](https://dev.to/challenges/sentry-2026-12-02?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 12月28日 22:59 | **[TapNow AI 运动动画创作大赛](https://aicontest.nietzsci.com/contest/tapnow-ai-sports-animation-2026/)**<br>用 Kling 做一部 30 秒到 3 分钟的原创运动动画 | $1,000 | [TapNow](https://app.tapnow.ai/event/85?utm_source=aicontest.info&utm_medium=referral) | 可以 |
@@ -43,11 +40,6 @@
 | 1月2日 07:59 | **[Xelta AI Global Creator Challenge 2026](https://aicontest.nietzsci.com/contest/xelta-ai-global-creator-challenge-2026/)**<br>用任意 AI 工具做一条带 Xelta 品牌的原创视频 | iPhone 18 Pro | [Xelta](https://xelta.ai/contest?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 1月2日 22:59 | **[2026 天安市 AI 基本社会点子赛](https://aicontest.nietzsci.com/contest/cheonan-ai-basic-society-ideas-2026/)**<br>给韩国天安市想一个用 AI 改善市民生活的点子，不用做出成品 | 相当于 ₩1,500,000 | [韩国技术教育大学](https://walla.my/v/tl4z1eDix3EfJ11qyOrR?utm_source=aicontest.info&utm_medium=referral) | 不可以，限韩国在校大学生和研究生 |
 | 1月2日 23:00 | **[Lockdown 智能体越狱挑战](https://aicontest.nietzsci.com/contest/huntr-lockdown-agent-jailbreak/)**<br>手打提示词让 AI 编程智能体泄露密钥、推送密钥、删受保护文件 | $15,000 | [huntr](https://huntr.com/challenges/2IcSieNAjMSh0OAMoGhrbZ/v1/rules?utm_source=aicontest.info&utm_medium=referral) | 没确认 |
-
-## 2027 年 1 月截止
-
-| 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
-| --- | --- | --- | --- | --- |
 | 1月3日 18:00 | **[华为算法挑战赛：推理请求内核图在线调度](https://aicontest.nietzsci.com/contest/huawei-1300000410/)**<br>把在线到达的推理请求计算图调度到多块 GPU 上，压低延迟 | ¥150,000 | [华为](https://developer.huaweicloud.com/competition/information/1300000410/introduction?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 1月3日 23:59 | **[宜春 AIGC 创作大赛](https://aicontest.nietzsci.com/contest/yichun-aigc-contest-2026/)**<br>用 AI 写文章、做海报或短视频，讲宜春和明月山 | 有奖金，金额没公布 | [宜春市委宣传部](https://mp.weixin.qq.com/s/rhy4Z3L5b2MvtLehFQzcLA) | 可以 |
 | 1月3日 23:59 | **[智赋香江 AI 智能体应用大赛](https://aicontest.nietzsci.com/contest/hk-ai-agent-challenge-2027/)**<br>做一个能落地的 AI 智能体，线上报名和交材料 | HK$500,000 | [香港数码港](https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge-agents-in-actions/?utm_source=aicontest.info&utm_medium=referral) | 可以，限高校学生、科研机构和企业 |
@@ -55,6 +47,11 @@
 | 1月4日 02:29 | **[BATON IGNITE 2027](https://aicontest.nietzsci.com/contest/baton-ignite-2027/)**<br>用 AI 做金融方向的项目，先交提案，前 20 队线下决赛 | ₹55,000 | [Baton Systems](https://unstop.com/competitions/baton-ignite-baton-systems-1869350?utm_source=aicontest.info&utm_medium=referral) | 不可以，限印度毕业年级学生，线下决赛 |
 | 1月4日 02:29 | **[Odisha Energy Innovation Hackathon 2027](https://aicontest.nietzsci.com/contest/odisha-energy-innovation-hackathon-2027/)**<br>用奥里萨邦电网脱敏数据做负荷预测、窃电识别等 AI 应用 | ₹1,050,000 | [PanIIT](https://unstop.com/hackathons/odisha-energy-innovation-challenge-hackathon-2027-odisha-energy-innovation-challange-hackathon-2027-paniit-al-1836876?utm_source=aicontest.info&utm_medium=referral) | 不可以，限印度居民和印度注册机构 |
 | 1月4日 02:29 | **[DataForge 2027](https://aicontest.nietzsci.com/contest/dataforge-2027/)**<br>测验、交方案后线下 24 小时做 AI/ML 模型 | ₹80,000 | [IIT Roorkee](https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285?utm_source=aicontest.info&utm_medium=referral) | 不可以，限印度在校生，决赛到鲁尔基 |
+
+## 2027 年 1 月截止
+
+| 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
+| --- | --- | --- | --- | --- |
 | 1月4日 13:59 | **[Draper Data Science Business Plan Competition 2027](https://aicontest.nietzsci.com/contest/draper-data-science-business-plan-competition-2027/)**<br>美加墨大学生拿数据科学和 AI 创业项目比商业计划 | $75,000 | [UTSA](https://caicc.utsa.edu/draper/?utm_source=aicontest.info&utm_medium=referral) | 不可以，限美加墨本国籍在读大学生 |
 | 1月4日 22:00 | **[EdenSpark Game Jam #5](https://aicontest.nietzsci.com/contest/edenspark-game-jam-5/)**<br>用 EdenSpark 引擎做一款 Miracles 主题的游戏 | $5,000 | [Gaijin](https://itch.io/jam/edenspark-game-jam-5?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 1月4日 23:00 | **[The Sandbox「Steal a…」Game Jam](https://aicontest.nietzsci.com/contest/the-sandbox-steal-a-game-jam/)**<br>用 AI 游戏编辑器做一个偷东西再逃跑的小游戏 | $10,000 | [The Sandbox](https://itch.io/jam/thesandbox-steal-a-game-jam?utm_source=aicontest.info&utm_medium=referral) | 没确认 |

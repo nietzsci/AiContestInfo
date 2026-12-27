@@ -1,6 +1,6 @@
 # AI competitions and hackathons open now
 
-**273 contests, $31,033,604 in cash prizes.** Updated December 27, 2026.
+**270 contests, $31,015,578 in cash prizes.** Updated December 27, 2026.
 
 Every contest here is open for entry and has been checked against its official rules: the prize, the deadline, who can enter and who runs it. Contests with an entry fee or an organizer we can't identify are left out. "Open" in the last column means no limit to one group; some contests still exclude a few countries, which each contest page lists.
 
@@ -10,9 +10,6 @@ Every contest here is open for entry and has been checked against its official r
 
 | Deadline (UTC) | Contest | Prize | Run by | Who can enter |
 | --- | --- | --- | --- | --- |
-| Dec 27, 15:59 | **[Kuaishou AI Creation Season for All, Round 2](https://aicontest.info/contest/kuaishou-ai-creation-season-2/)**<br>Post an AI short drama or motion comic series on Kuaishou, any genre, with a separate folklore theme. | ¥60,000 | [Kuaishou](https://ent.ifeng.com/c/8y882tUgbTh?utm_source=aicontest.info&utm_medium=referral) | Open |
-| Dec 27, 15:59 | **[Pavo First Shot AI Short Film Contest](https://aicontest.info/contest/pavo-first-shot-2026/)**<br>Make an AI short with Pavo and post it on Douyin, in three tracks by length. | ¥26,600 | [Pavo](https://icn1st7f10d2.feishu.cn/wiki/MMjhwRcwAiX8gGkLBCBcJNYonqf) | Open |
-| Dec 27, 15:59 | **[2026 Amap Spatial Intelligence Developer Competition](https://aicontest.info/contest/modelscope-443/)**<br>Build a spatial intelligence AI app with Amap Qianyu or Amap Open Platform capabilities | ¥20,000 | [Amap](https://www.modelscope.cn/events/443?utm_source=aicontest.info&utm_medium=referral) | Open; Chinese platform account needed |
 | Dec 28, 07:59 | **[Presage SmartSpectra SDK Challenge Round Two](https://aicontest.info/contest/presage-smartspectra-sdk-challenge-round-two/)**<br>Use the Presage SDK to build a real-time app that reads physiological signals through a camera. | $3,000 | [Presage Technologies](https://dev.to/challenges/presage-2026-12-09?utm_source=aicontest.info&utm_medium=referral) | Open |
 | Dec 28, 07:59 | **[Sentry Agent Tracing Challenge](https://aicontest.info/contest/sentry-agent-tracing-challenge/)**<br>Add Sentry tracing to an AI agent and write up how you debugged and optimized it. | $3,000 | [Sentry](https://dev.to/challenges/sentry-2026-12-02?utm_source=aicontest.info&utm_medium=referral) | Open |
 | Dec 28, 14:59 | **[TapNow AI Sports Animation Contest](https://aicontest.info/contest/tapnow-ai-sports-animation-2026/)**<br>Make an original sports animation of 30 seconds to 3 minutes with Kling. | $1,000 | [TapNow](https://app.tapnow.ai/event/85?utm_source=aicontest.info&utm_medium=referral) | Open |
@@ -43,11 +40,6 @@ Every contest here is open for entry and has been checked against its official r
 | Jan 1, 23:59 | **[Xelta AI Global Creator Challenge 2026](https://aicontest.info/contest/xelta-ai-global-creator-challenge-2026/)**<br>Make an original Xelta-branded video with any AI tools. | iPhone 18 Pro | [Xelta](https://xelta.ai/contest?utm_source=aicontest.info&utm_medium=referral) | Open |
 | Jan 2, 14:59 | **[2026 Cheonan Ideas Contest for an AI Basic Society](https://aicontest.info/contest/cheonan-ai-basic-society-ideas-2026/)**<br>Propose an AI idea that improves daily life in Cheonan, Korea. No product needed. | Worth ₩1,500,000 | [KOREATECH](https://walla.my/v/tl4z1eDix3EfJ11qyOrR?utm_source=aicontest.info&utm_medium=referral) | Students at Korean universities only |
 | Jan 2, 15:00 | **[Lockdown: Make the Agent Break Its Own Rules](https://aicontest.info/contest/huntr-lockdown-agent-jailbreak/)**<br>Hand-write prompts that make an AI coding agent leak a secret key, push it to git, or delete protected files. | $15,000 | [huntr](https://huntr.com/challenges/2IcSieNAjMSh0OAMoGhrbZ/v1/rules?utm_source=aicontest.info&utm_medium=referral) | Open |
-
-## Closing in January 2027
-
-| Deadline (UTC) | Contest | Prize | Run by | Who can enter |
-| --- | --- | --- | --- | --- |
 | Jan 3, 10:00 | **[Huawei Algorithm Challenge: Online Kernel-Graph Scheduling for Inference Requests](https://aicontest.info/contest/huawei-1300000410/)**<br>Schedule inference request compute graphs onto multiple GPUs as they arrive, keeping latency low. | ¥150,000 | [Huawei](https://developer.huaweicloud.com/competition/information/1300000410/introduction?utm_source=aicontest.info&utm_medium=referral) | Open; Chinese platform account needed |
 | Jan 3, 15:59 | **[Yichun AIGC Contest](https://aicontest.info/contest/yichun-aigc-contest-2026/)**<br>Use AI to write, design or film a work about the city of Yichun and Mingyue Mountain. | Cash, amount not published | [Publicity Department of Yichun](https://mp.weixin.qq.com/s/rhy4Z3L5b2MvtLehFQzcLA) | Open |
 | Jan 3, 15:59 | **[Hong Kong AI Agent Challenge: Agent in Actions](https://aicontest.info/contest/hk-ai-agent-challenge-2027/)**<br>Build an AI agent that can be put to real use, with registration and submission online. | HK$500,000 | [Hong Kong Cyberport](https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge-agents-in-actions/?utm_source=aicontest.info&utm_medium=referral) | University students, research institutions and companies |
@@ -55,6 +47,11 @@ Every contest here is open for entry and has been checked against its official r
 | Jan 3, 18:29 | **[BATON IGNITE 2027](https://aicontest.info/contest/baton-ignite-2027/)**<br>Build an AI project in finance, starting with a proposal, with the top 20 teams going to an in-person final. | ₹55,000 | [Baton Systems](https://unstop.com/competitions/baton-ignite-baton-systems-1869350?utm_source=aicontest.info&utm_medium=referral) | Final-year Indian students only, in-person final |
 | Jan 3, 18:29 | **[Odisha Energy Innovation Hackathon 2027](https://aicontest.info/contest/odisha-energy-innovation-hackathon-2027/)**<br>Use anonymized Odisha power grid data to build AI apps for load forecasting, power theft detection and more. | ₹1,050,000 | [PanIIT](https://unstop.com/hackathons/odisha-energy-innovation-challenge-hackathon-2027-odisha-energy-innovation-challange-hackathon-2027-paniit-al-1836876?utm_source=aicontest.info&utm_medium=referral) | Indian residents and India-registered organizations only |
 | Jan 3, 18:29 | **[DataForge 2027](https://aicontest.info/contest/dataforge-2027/)**<br>After an online quiz and a written proposal, finalists build AI/ML models in 24 hours on site. | ₹80,000 | [IIT Roorkee](https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285?utm_source=aicontest.info&utm_medium=referral) | Students in India only, finale in Roorkee |
+
+## Closing in January 2027
+
+| Deadline (UTC) | Contest | Prize | Run by | Who can enter |
+| --- | --- | --- | --- | --- |
 | Jan 4, 05:59 | **[Draper Data Science Business Plan Competition 2027](https://aicontest.info/contest/draper-data-science-business-plan-competition-2027/)**<br>Students in the US, Canada and Mexico pitch business plans for ventures built on data science and AI. | $75,000 | [UT San Antonio](https://caicc.utsa.edu/draper/?utm_source=aicontest.info&utm_medium=referral) | US, Canadian and Mexican college students only |
 | Jan 4, 14:00 | **[EdenSpark Game Jam #5](https://aicontest.info/contest/edenspark-game-jam-5/)**<br>Make a game on the theme Miracles with the EdenSpark engine. | $5,000 | [Gaijin](https://itch.io/jam/edenspark-game-jam-5?utm_source=aicontest.info&utm_medium=referral) | Open |
 | Jan 4, 15:00 | **[The Sandbox "Steal a…" Game Jam](https://aicontest.info/contest/the-sandbox-steal-a-game-jam/)**<br>Make a small steal-and-escape game with The Sandbox Studio. | $10,000 | [The Sandbox](https://itch.io/jam/thesandbox-steal-a-game-jam?utm_source=aicontest.info&utm_medium=referral) | Open |
