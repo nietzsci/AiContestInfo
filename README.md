@@ -1,6 +1,6 @@
 # AI competitions and hackathons open now
 
-**273 contests, $31,033,604 in cash prizes.** Updated December 26, 2026.
+**273 contests, $31,033,604 in cash prizes.** Updated December 27, 2026.
 
 Every contest here is open for entry and has been checked against its official rules: the prize, the deadline, who can enter and who runs it. Contests with an entry fee or an organizer we can't identify are left out. "Open" in the last column means no limit to one group; some contests still exclude a few countries, which each contest page lists.
 
