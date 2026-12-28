@@ -1,6 +1,6 @@
 # 正在报名的 AI 比赛和黑客松
 
-**273 场，现金奖金合计约 $31,133,694。** 2026 年 12 月 28 日更新。
+**270 场，现金奖金合计约 $31,108,203。** 2026 年 12 月 29 日更新。
 
 这里的比赛都还在报名，上架前对着官网核过奖金、截止时间、参赛资格和主办方。收报名费的、查不到主办方的不收。
 
@@ -10,9 +10,6 @@
 
 | 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
 | --- | --- | --- | --- | --- |
-| 12月28日 22:59 | **[TapNow AI 运动动画创作大赛](https://aicontest.nietzsci.com/contest/tapnow-ai-sports-animation-2026/)**<br>用 Kling 做一部 30 秒到 3 分钟的原创运动动画 | $1,000 | [TapNow](https://app.tapnow.ai/event/85?utm_source=aicontest.info&utm_medium=referral) | 可以 |
-| 12月28日 23:59 | **[Kling 4.5 Preview 动作大片创作赛](https://aicontest.nietzsci.com/contest/kling-4-5-preview-action-film-challenge/)**<br>用 Kling 4.5 Preview 做一条动作大片短片 | $25,000 | [快手](https://kling.ai/app/activity-zone/brand-activity?id=961103821860646958&utm_source=aicontest.info&utm_medium=referral) | 可以 |
-| 12月29日 04:59 | **[Tabular Turing Test](https://aicontest.nietzsci.com/contest/tabular-turing-test/)**<br>从 38 张表里找出合成的行，并判断是哪种方法生成的 | SAR 10,000 | [Dal](https://www.kaggle.com/competitions/dal-tabular-turing?utm_source=aicontest.info&utm_medium=referral) | 不可以，现金奖只发沙特居民 |
 | 12月29日 12:00 | **[2026 官鸥黑客松](https://aicontest.nietzsci.com/contest/guanou-hackathon-kunming-2026/)**<br>给昆明官渡的企业做 AI 应用，26 小时现场决赛 | ¥142,000 | [昆明市官渡区](https://hackathon.sparko.cn/?utm_source=aicontest.info&utm_medium=referral) | 可以，决赛要到昆明线下 |
 | 12月30日 12:00 | **[Singapore Embodied AI Challenge](https://aicontest.nietzsci.com/contest/singapore-embodied-ai-challenge/)**<br>在仿真里训练双臂机器人做半导体设备维护，决赛上真机 | S$88,000 | [NTU](https://nrp.gov.sg/SGEAIchallenge?utm_source=aicontest.info&utm_medium=referral) | 不可以，决赛要到新加坡线下 |
 | 12月30日 22:30 | **[Quackathon 24 小时 Coding Agent 黑客松](https://aicontest.nietzsci.com/contest/quackathon-coding-agent-2026/)**<br>用编程 Agent 在 24 小时内从零做出一个软件 | ₹50,000 | [Produck](https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011?utm_source=aicontest.info&utm_medium=referral) | 不可以，限人在印度，满 18 岁 |
@@ -47,14 +44,14 @@
 | 1月4日 02:29 | **[Odisha Energy Innovation Hackathon 2027](https://aicontest.nietzsci.com/contest/odisha-energy-innovation-hackathon-2027/)**<br>用奥里萨邦电网脱敏数据做负荷预测、窃电识别等 AI 应用 | ₹1,050,000 | [PanIIT](https://unstop.com/hackathons/odisha-energy-innovation-challenge-hackathon-2027-odisha-energy-innovation-challange-hackathon-2027-paniit-al-1836876?utm_source=aicontest.info&utm_medium=referral) | 不可以，限印度居民和印度注册机构 |
 | 1月4日 02:29 | **[DataForge 2027](https://aicontest.nietzsci.com/contest/dataforge-2027/)**<br>测验、交方案后线下 24 小时做 AI/ML 模型 | ₹80,000 | [IIT Roorkee](https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285?utm_source=aicontest.info&utm_medium=referral) | 不可以，限印度在校生，决赛到鲁尔基 |
 | 1月4日 13:59 | **[Draper Data Science Business Plan Competition 2027](https://aicontest.nietzsci.com/contest/draper-data-science-business-plan-competition-2027/)**<br>美加墨大学生拿数据科学和 AI 创业项目比商业计划 | $75,000 | [UTSA](https://caicc.utsa.edu/draper/?utm_source=aicontest.info&utm_medium=referral) | 不可以，限美加墨本国籍在读大学生 |
+| 1月4日 22:00 | **[EdenSpark Game Jam #5](https://aicontest.nietzsci.com/contest/edenspark-game-jam-5/)**<br>用 EdenSpark 引擎做一款 Miracles 主题的游戏 | $5,000 | [Gaijin](https://itch.io/jam/edenspark-game-jam-5?utm_source=aicontest.info&utm_medium=referral) | 可以 |
+| 1月4日 23:00 | **[The Sandbox「Steal a…」Game Jam](https://aicontest.nietzsci.com/contest/the-sandbox-steal-a-game-jam/)**<br>用 AI 游戏编辑器做一个偷东西再逃跑的小游戏 | $10,000 | [The Sandbox](https://itch.io/jam/thesandbox-steal-a-game-jam?utm_source=aicontest.info&utm_medium=referral) | 没确认 |
+| 1月5日 06:00 | **[Bluehost AI Builder Tour 芝加哥站](https://aicontest.nietzsci.com/contest/bluehost-ai-builder-tour-chicago-2027/)**<br>芝加哥本地小企业交一个 AI 作品，活动当天现场评奖 | $20,000 | [Bluehost](https://luma.com/96xf5db4?utm_source=aicontest.info&utm_medium=referral) | 不可以，限芝加哥本地小企业 |
 
 ## 2027 年 1 月截止
 
 | 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
 | --- | --- | --- | --- | --- |
-| 1月4日 22:00 | **[EdenSpark Game Jam #5](https://aicontest.nietzsci.com/contest/edenspark-game-jam-5/)**<br>用 EdenSpark 引擎做一款 Miracles 主题的游戏 | $5,000 | [Gaijin](https://itch.io/jam/edenspark-game-jam-5?utm_source=aicontest.info&utm_medium=referral) | 可以 |
-| 1月4日 23:00 | **[The Sandbox「Steal a…」Game Jam](https://aicontest.nietzsci.com/contest/the-sandbox-steal-a-game-jam/)**<br>用 AI 游戏编辑器做一个偷东西再逃跑的小游戏 | $10,000 | [The Sandbox](https://itch.io/jam/thesandbox-steal-a-game-jam?utm_source=aicontest.info&utm_medium=referral) | 没确认 |
-| 1月5日 06:00 | **[Bluehost AI Builder Tour 芝加哥站](https://aicontest.nietzsci.com/contest/bluehost-ai-builder-tour-chicago-2027/)**<br>芝加哥本地小企业交一个 AI 作品，活动当天现场评奖 | $20,000 | [Bluehost](https://luma.com/96xf5db4?utm_source=aicontest.info&utm_medium=referral) | 不可以，限芝加哥本地小企业 |
 | 1月5日 07:59 | **[Prompt Challenge with PixVerse V7](https://aicontest.nietzsci.com/contest/pixverse-v7-prompt-challenge-2026/)**<br>用 PixVerse V7 做圣诞或年末视频，公开提示词让别人翻拍 | $2,000 | [PixVerse](https://app.pixverse.ai/challenge/440694667475008?utm_source=aicontest.info&utm_medium=referral) | 没确认 |
 | 1月5日 22:59 | **[第 1 届 iCoRP 创意大赛 2027](https://aicontest.nietzsci.com/contest/contest-4bdbaaa2/)**<br>用 100 字提帮老人解决难题的点子，入围后用 AI 做原型 | JP¥150,000 | [iU 情報経営イノベーション専門職大学](https://contest.icorp.i-u.ac.jp/?utm_source=aicontest.info&utm_medium=referral) | 不可以，限日本在住 18~39 岁 |
 | 1月5日 22:59 | **[NEW TAKE ON AI 视频大赛](https://aicontest.nietzsci.com/contest/new-take-on-ai-video-contest/)**<br>用 AI 做短片、短剧，或给 Newtake 拍广告 | ₩22,000,000 | [Newtake](https://aikive.com/event/801d4e8cf26949ddba0ed968517f1e05?utm_source=aicontest.info&utm_medium=referral) | 不可以，限韩国公民 |
