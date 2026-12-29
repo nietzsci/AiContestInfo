@@ -1,6 +1,6 @@
 # 正在报名的 AI 比赛和黑客松
 
-**273 场，现金奖金合计约 $31,148,810。** 2026 年 12 月 29 日更新。
+**273 场，现金奖金合计约 $31,148,810。** 2026 年 12 月 30 日更新。
 
 这里的比赛都还在报名，上架前对着官网核过奖金、截止时间、参赛资格和主办方。收报名费的、查不到主办方的不收。
 
@@ -47,14 +47,14 @@
 | 1月4日 23:00 | **[The Sandbox「Steal a…」Game Jam](https://aicontest.nietzsci.com/contest/the-sandbox-steal-a-game-jam/)**<br>用 AI 游戏编辑器做一个偷东西再逃跑的小游戏 | $10,000 | [The Sandbox](https://itch.io/jam/thesandbox-steal-a-game-jam?utm_source=aicontest.info&utm_medium=referral) | 没确认 |
 | 1月5日 06:00 | **[Bluehost AI Builder Tour 芝加哥站](https://aicontest.nietzsci.com/contest/bluehost-ai-builder-tour-chicago-2027/)**<br>芝加哥本地小企业交一个 AI 作品，活动当天现场评奖 | $20,000 | [Bluehost](https://luma.com/96xf5db4?utm_source=aicontest.info&utm_medium=referral) | 不可以，限芝加哥本地小企业 |
 | 1月5日 07:59 | **[Prompt Challenge with PixVerse V7](https://aicontest.nietzsci.com/contest/pixverse-v7-prompt-challenge-2026/)**<br>用 PixVerse V7 做圣诞或年末视频，公开提示词让别人翻拍 | $2,000 | [PixVerse](https://app.pixverse.ai/challenge/440694667475008?utm_source=aicontest.info&utm_medium=referral) | 没确认 |
+| 1月5日 22:59 | **[第 1 届 iCoRP 创意大赛 2027](https://aicontest.nietzsci.com/contest/contest-4bdbaaa2/)**<br>用 100 字提帮老人解决难题的点子，入围后用 AI 做原型 | JP¥150,000 | [iU 情報経営イノベーション専門職大学](https://contest.icorp.i-u.ac.jp/?utm_source=aicontest.info&utm_medium=referral) | 不可以，限日本在住 18~39 岁 |
+| 1月5日 22:59 | **[NEW TAKE ON AI 视频大赛](https://aicontest.nietzsci.com/contest/new-take-on-ai-video-contest/)**<br>用 AI 做短片、短剧，或给 Newtake 拍广告 | ₩22,000,000 | [Newtake](https://aikive.com/event/801d4e8cf26949ddba0ed968517f1e05?utm_source=aicontest.info&utm_medium=referral) | 不可以，限韩国公民 |
+| 1月5日 23:59 | **[「音画无界」AIMV 创作大赛](https://aicontest.nietzsci.com/contest/mvland-happyshrimp-aimv-2027/)**<br>用 HappyShrimp 写歌，再用 MVLAND 做成一支 AI 音乐短片 | ¥100,000 | [美图](https://mvland.cn/activity/3?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 
 ## 2027 年 1 月截止
 
 | 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
 | --- | --- | --- | --- | --- |
-| 1月5日 22:59 | **[第 1 届 iCoRP 创意大赛 2027](https://aicontest.nietzsci.com/contest/contest-4bdbaaa2/)**<br>用 100 字提帮老人解决难题的点子，入围后用 AI 做原型 | JP¥150,000 | [iU 情報経営イノベーション専門職大学](https://contest.icorp.i-u.ac.jp/?utm_source=aicontest.info&utm_medium=referral) | 不可以，限日本在住 18~39 岁 |
-| 1月5日 22:59 | **[NEW TAKE ON AI 视频大赛](https://aicontest.nietzsci.com/contest/new-take-on-ai-video-contest/)**<br>用 AI 做短片、短剧，或给 Newtake 拍广告 | ₩22,000,000 | [Newtake](https://aikive.com/event/801d4e8cf26949ddba0ed968517f1e05?utm_source=aicontest.info&utm_medium=referral) | 不可以，限韩国公民 |
-| 1月5日 23:59 | **[「音画无界」AIMV 创作大赛](https://aicontest.nietzsci.com/contest/mvland-happyshrimp-aimv-2027/)**<br>用 HappyShrimp 写歌，再用 MVLAND 做成一支 AI 音乐短片 | ¥100,000 | [美图](https://mvland.cn/activity/3?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 1月6日 07:59 | **[Physical Engineering’s Last Exam](https://aicontest.nietzsci.com/contest/physical-engineerings-last-exam/)**<br>给大模型搭 agent 框架，去做土木、结构、电气、机械的真实工程题 | $400,000 | [Google](https://www.kaggle.com/competitions/physical-engineerings-last-exam?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 1月6日 14:30 | **[Build & Break AI Hackathon](https://aicontest.nietzsci.com/contest/build-break-ai-hackathon/)**<br>做一个 AI 应用并守住它，同时攻破别队的 AI 助手 | ₹80,000 | [IIT Roorkee](https://unstop.com/hackathons/buildbreak-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1866770?utm_source=aicontest.info&utm_medium=referral) | 不可以，限印度在校生，决赛在鲁尔基 |
 | 1月6日 14:30 | **[NeuroHack](https://aicontest.nietzsci.com/contest/neurohack/)**<br>用脑电数据做情绪识别，复赛和决赛在金奈线下 | ₹80,000 | [IIT Madras](https://unstop.com/hackathons/neurohack-2027-iit-madras-1781449?utm_source=aicontest.info&utm_medium=referral) | 不可以，限在校生，复赛要到金奈 |
