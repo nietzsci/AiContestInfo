@@ -1,6 +1,6 @@
 # 正在报名的 AI 比赛和黑客松
 
-**288 场，现金奖金合计约 $31,441,179。** 2026 年 12 月 30 日更新。
+**284 场，现金奖金合计约 $31,390,203。** 2026 年 12 月 31 日更新。
 
 这里的比赛都还在报名，上架前对着官网核过奖金、截止时间、参赛资格和主办方。收报名费的、查不到主办方的不收。
 
@@ -10,10 +10,6 @@
 
 | 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
 | --- | --- | --- | --- | --- |
-| 12月30日 22:30 | **[Quackathon 24 小时 Coding Agent 黑客松](https://aicontest.nietzsci.com/contest/quackathon-coding-agent-2026/)**<br>用编程 Agent 在 24 小时内从零做出一个软件 | ₹50,000 | [Produck](https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011?utm_source=aicontest.info&utm_medium=referral) | 不可以，限人在印度，满 18 岁 |
-| 12月30日 23:59 | **[「江河交汇・诗意镇江」长江大运河文化 AI 短视频大赛](https://aicontest.nietzsci.com/contest/zhenjiang-jianghe-ai-video-2026/)**<br>用 AI 做 2~5 分钟讲镇江历史人文的短视频 | ¥18,000 | [镇江文广集团](https://mp.weixin.qq.com/s/7CUArJK3V4ptvMKe_SCqLQ) | 可以 |
-| 12月30日 23:59 | **[Kling 4.5 Preview Animation Challenge](https://aicontest.nietzsci.com/contest/kling-4-5-preview-animation-challenge/)**<br>用 Kling 4.5 Preview 做一条原创动画短片 | $47,000 | [快手](https://kling.ai/app/activity-zone/brand-activity?id=962166130473975814&utm_source=aicontest.info&utm_medium=referral) | 可以 |
-| 12月31日 02:30 | **[XGEN AI 工程黑客松](https://aicontest.nietzsci.com/contest/xgen-ai-hackathon-2026/)**<br>先线上比编程，入围后到现场限时做一个能演示的 AI 方案 | ₹70,000 | [Xiarch](https://unstop.com/hackathons/xgen-ai-xiarch-solutions-1865683?utm_source=aicontest.info&utm_medium=referral) | 不可以，限应届和在职，决赛线下 |
 | 12月31日 07:59 | **[MetaMorph x TapNow 冬季赛](https://aicontest.nietzsci.com/contest/metamorph-tapnow-winter-2026/)**<br>用 TapNow 做一部 10 分钟以内的 AI 短片 | £500 | [MetaMorph Award](https://www.metamorph-award.com/tapnow-activation?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 12月31日 12:00 | **[知乎知学堂大模型挑战赛](https://aicontest.nietzsci.com/contest/tianchi-532510/)**<br>用通义千问识别复杂表格，完成结构恢复、提取或推理计算 | ¥20,000 | [知乎知学堂](https://tianchi.aliyun.com/competition/entrance/532510/introduction?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 12月31日 22:59 | **[Kstory.ai AI 绘本创作大赛](https://aicontest.nietzsci.com/contest/contest-bac828f0/)**<br>在 Kstory.ai 用 AI 做一本年末温暖故事绘本 | HP 笔记本电脑 | [TILONSOFT](https://kstory.ai/event/challenge?utm_source=aicontest.info&utm_medium=referral) | 不可以，要韩国手机本人认证 |
@@ -53,14 +49,14 @@
 | 1月6日 07:59 | **[Physical Engineering’s Last Exam](https://aicontest.nietzsci.com/contest/physical-engineerings-last-exam/)**<br>给大模型搭 agent 框架，去做土木、结构、电气、机械的真实工程题 | $400,000 | [Google](https://www.kaggle.com/competitions/physical-engineerings-last-exam?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 1月6日 14:30 | **[Build & Break AI Hackathon](https://aicontest.nietzsci.com/contest/build-break-ai-hackathon/)**<br>做一个 AI 应用并守住它，同时攻破别队的 AI 助手 | ₹80,000 | [IIT Roorkee](https://unstop.com/hackathons/buildbreak-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1866770?utm_source=aicontest.info&utm_medium=referral) | 不可以，限印度在校生，决赛在鲁尔基 |
 | 1月6日 14:30 | **[NeuroHack](https://aicontest.nietzsci.com/contest/neurohack/)**<br>用脑电数据做情绪识别，复赛和决赛在金奈线下 | ₹80,000 | [IIT Madras](https://unstop.com/hackathons/neurohack-2027-iit-madras-1781449?utm_source=aicontest.info&utm_medium=referral) | 不可以，限在校生，复赛要到金奈 |
+| 1月6日 17:00 | **[金鱼 AI 短剧大奖赛](https://aicontest.nietzsci.com/contest/kimhit-ai-short-drama-contest/)**<br>用生成式 AI 做直式短剧，先交 3 集，决赛补到 10 集 | NT$420,000 | [金鱼短剧](https://kimhit.heph-ai.com/e/ai-drama-contest?utm_source=aicontest.info&utm_medium=referral) | 可以 |
+| 1月6日 23:59 | **[红果 AI 短剧创作计划](https://aicontest.nietzsci.com/contest/hongguo-ai-short-drama-plan-2026/)**<br>做一部 20 分钟以上的原创 AI 短剧，上架红果和抖音参评 | 保底分成共 ¥3,000,000 | [短剧创作者中心](https://jimeng.jianying.com/ai-tool/activity-detail/2026-888-dreamina-weekly-challenge?utm_source=aicontest.info&utm_medium=referral) | 可以 |
+| 1月6日 23:59 | **[iconfont × 天猫校园 AI 视频大赛](https://aicontest.nietzsci.com/contest/iconfont-ai-video-2027/)**<br>用 if Studio 做一条 40 秒以上的 AI 短片，题材不限。 | iPhone 18 Pro Max | [iconfont](https://www.iconfont.cn/activity/entries/index?activity_id=17&utm_source=aicontest.info&utm_medium=referral) | 可以 |
 
 ## 2027 年 1 月截止
 
 | 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
 | --- | --- | --- | --- | --- |
-| 1月6日 17:00 | **[金鱼 AI 短剧大奖赛](https://aicontest.nietzsci.com/contest/kimhit-ai-short-drama-contest/)**<br>用生成式 AI 做直式短剧，先交 3 集，决赛补到 10 集 | NT$420,000 | [金鱼短剧](https://kimhit.heph-ai.com/e/ai-drama-contest?utm_source=aicontest.info&utm_medium=referral) | 可以 |
-| 1月6日 23:59 | **[红果 AI 短剧创作计划](https://aicontest.nietzsci.com/contest/hongguo-ai-short-drama-plan-2026/)**<br>做一部 20 分钟以上的原创 AI 短剧，上架红果和抖音参评 | 保底分成共 ¥3,000,000 | [短剧创作者中心](https://jimeng.jianying.com/ai-tool/activity-detail/2026-888-dreamina-weekly-challenge?utm_source=aicontest.info&utm_medium=referral) | 可以 |
-| 1月6日 23:59 | **[iconfont × 天猫校园 AI 视频大赛](https://aicontest.nietzsci.com/contest/iconfont-ai-video-2027/)**<br>用 if Studio 做一条 40 秒以上的 AI 短片，题材不限。 | iPhone 18 Pro Max | [iconfont](https://www.iconfont.cn/activity/entries/index?activity_id=17&utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 1月7日 06:00 | **[Arena Zero Contest](https://aicontest.nietzsci.com/contest/arena-zero-contest/)**<br>给 AI 剧集 Arena Zero 做一集 5~15 分钟的番外短片 | $50,000 | [Higgsfield](https://higgsfield.ai/contests/arena-zero?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 1月7日 07:59 | **[NFL Big Data Bowl 2027](https://aicontest.nietzsci.com/contest/nfl-big-data-bowl-2027/)**<br>用选秀体测的传感器数据，找出能预测职业赛场表现的信号 | $100,000 | [NFL](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 1月7日 23:59 | **[LibTV × HappyWan 中国人给全世界做剧大赛](https://aicontest.nietzsci.com/contest/libtv-happywan-ai-drama-2026/)**<br>用外语对白做一条 AI 短剧，韩剧、日剧、美剧、拉美剧等五个赛道 | ¥300,000 | [LiblibAI](https://www.libtv.com/activity/80?utm_source=aicontest.info&utm_medium=referral) | 可以 |
