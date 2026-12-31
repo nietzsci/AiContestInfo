@@ -1,6 +1,6 @@
 # 正在报名的 AI 比赛和黑客松
 
-**285 场，现金奖金合计约 $31,460,764。** 2026 年 12 月 31 日更新。
+**275 场，现金奖金合计约 $30,919,653。** 2027 年 1 月 1 日更新。
 
 这里的比赛都还在报名，上架前对着官网核过奖金、截止时间、参赛资格和主办方。收报名费的、查不到主办方的不收。
 
@@ -10,16 +10,6 @@
 
 | 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
 | --- | --- | --- | --- | --- |
-| 12月31日 22:59 | **[Kstory.ai AI 绘本创作大赛](https://aicontest.nietzsci.com/contest/contest-bac828f0/)**<br>在 Kstory.ai 用 AI 做一本年末温暖故事绘本 | HP 笔记本电脑 | [TILONSOFT](https://kstory.ai/event/challenge?utm_source=aicontest.info&utm_medium=referral) | 不可以，要韩国手机本人认证 |
-| 12月31日 22:59 | **[AI 온이음 DREAM 챌린지](https://aicontest.nietzsci.com/contest/contest-7acdfa66/)**<br>韩国 AI 온이음 高中生用 BAZE 做智能体或网页应用 | ₩30,000,000 | [韩国教育部](https://dream-challenge.baze.cloud/?utm_source=aicontest.info&utm_medium=referral) | 不可以，限 AI 온이음 项目高中生 |
-| 12月31日 23:59 | **[FUSO「FU音计划」AI 音乐创作募集](https://aicontest.nietzsci.com/contest/fuso-taiwan-fu-sound-ai-music-contest-2026/)**<br>用 AI 做一首歌词里有 FUSO 和英雄的歌 | iPhone Duo 256GB | [FUSO Taiwan](https://fusoaicampaign.com.tw/?utm_source=aicontest.info&utm_medium=referral) | 不可以，限台湾身份证或居留证持有人 |
-| 12月31日 23:59 | **[芜湖「E往芜前·守护少年」AI 动画辟谣视频征集](https://aicontest.nietzsci.com/contest/wuhu-ai-anti-rumor-animation-2026/)**<br>用 AI 做普法动画短片，讲辟谣、防诈或个人信息保护 | ¥8,000 | [芜湖市委网信办](https://www.thepaper.cn/newsDetail_forward_34604351?utm_source=aicontest.info&utm_medium=referral) | 可以 |
-| 12月31日 23:59 | **[「用 AI 讲好潍坊故事」潍坊 AIGC 创意视频大赛](https://aicontest.nietzsci.com/contest/weifang-aigc-video-2026/)**<br>用 AI 做 30 秒到 3 分钟的潍坊城市短视频 | 有奖金，金额没公布 | [潍坊市融媒体中心](https://mp.weixin.qq.com/s?__biz=MzI5NTc3OTQ5Mg==&mid=2247603125&idx=1&sn=da183eb4ea78ae5d7653df3a038b3569) | 可以 |
-| 12月31日 23:59 | **[首届江苏省消防宣传 AIGC 短视频创作大赛](https://aicontest.nietzsci.com/contest/jiangsu-fire-safety-aigc-video-2026/)**<br>用 AI 做一条消防安全短视频，短剧也收 | 有奖金，金额没公布 | [江苏省消防救援总队](https://js.119.gov.cn/202612/jsxfww-menu-xfyw_c_120a4c88feef489d848b.html?utm_source=aicontest.info&utm_medium=referral) | 可以 |
-| 12月31日 23:59 | **[2026「云创福建」AIGC 创作大赛](https://aicontest.nietzsci.com/contest/yunchuang-fujian-aigc-2026/)**<br>用 AI 做 1~4 分钟讲福建故事的创意短片或 AI 漫剧 | 大疆 Osmo Pocket 4P | [福建广电集团](https://news.qq.com/rain/a/20261118A085Y600?utm_source=aicontest.info&utm_medium=referral) | 可以 |
-| 12月31日 23:59 | **[第三届「金种子杯」大学生创业大赛](https://aicontest.nietzsci.com/contest/3rd-golden-seed-cup-college-student-entrepreneurship-competition/)**<br>大学生带创业项目参赛，6 个赛道里有人工智能与信息技术 | ¥3,420,000 | [湖南省人民政府](https://hnjzz.hunan-data.com/?utm_source=aicontest.info&utm_medium=referral#/competition/seed) | 可以，限创业的在校和毕业五年内学生 |
-| 12月31日 23:59 | **[光合组织首届 AI 短视频创作大赛](https://aicontest.nietzsci.com/contest/hieco-ai-short-video-2026/)**<br>拍一条带国产工作站或超算互联网植入的 AI 短视频 | ¥34,000 | [光合组织](https://www.scnet.cn/home/news/271558.html?utm_source=aicontest.info&utm_medium=referral) | 可以 |
-| 12月31日 23:59 | **[TapNow × 小红书年度短电影节](https://aicontest.nietzsci.com/contest/tapnow-xiaohongshu-short-film-2026/)**<br>拍一部 2 分钟以上的原创短电影，至少 20% 在 TapNow 里做 | ¥50,000 创作基金 | [TapNow](https://app.tapnow.ai/event/82?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 1月1日 09:00 | **[CSAI Research Winter 26](https://aicontest.nietzsci.com/contest/csai-research-winter-26/)**<br>写一篇 AI 研究论文，再录一段 10 分钟以内的讲解 | $1,000 | [Cal Poly CSAI](https://csai-research-winter-26.devpost.com/?utm_source=aicontest.info&utm_medium=referral) | 不可以，限美国在校学生 |
 | 1月1日 12:59 | **[IRIS 5 手语 AI 黑客松](https://aicontest.nietzsci.com/contest/iris-5-sign-language-hackathon/)**<br>用 Sign-Speak 的手语识别接口做一个能用的应用 | $7,500 | [Sign-Speak](https://www.sign-speak.com/hackathon?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 1月1日 15:59 | **[Migoo Video Challenge 2026](https://aicontest.nietzsci.com/contest/migoo-video-challenge-2026/)**<br>用 Migoo 做产品广告、AI 网红短片或品牌故事广告 | $12,300 | [Migoo](https://migoo.ai/campaign/agenthon?utm_source=aicontest.info&utm_medium=referral) | 不可以，限美国居民，18 岁以上 |
@@ -51,13 +41,13 @@
 | 1月6日 23:59 | **[iconfont × 天猫校园 AI 视频大赛](https://aicontest.nietzsci.com/contest/iconfont-ai-video-2027/)**<br>用 if Studio 做一条 40 秒以上的 AI 短片，题材不限。 | iPhone 18 Pro Max | [iconfont](https://www.iconfont.cn/activity/entries/index?activity_id=17&utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 1月7日 06:00 | **[Arena Zero Contest](https://aicontest.nietzsci.com/contest/arena-zero-contest/)**<br>给 AI 剧集 Arena Zero 做一集 5~15 分钟的番外短片 | $50,000 | [Higgsfield](https://higgsfield.ai/contests/arena-zero?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 1月7日 07:59 | **[NFL Big Data Bowl 2027](https://aicontest.nietzsci.com/contest/nfl-big-data-bowl-2027/)**<br>用选秀体测的传感器数据，找出能预测职业赛场表现的信号 | $100,000 | [NFL](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027?utm_source=aicontest.info&utm_medium=referral) | 可以 |
+| 1月7日 23:59 | **[LibTV × HappyWan 中国人给全世界做剧大赛](https://aicontest.nietzsci.com/contest/libtv-happywan-ai-drama-2026/)**<br>用外语对白做一条 AI 短剧，韩剧、日剧、美剧、拉美剧等五个赛道 | ¥300,000 | [LiblibAI](https://www.libtv.com/activity/80?utm_source=aicontest.info&utm_medium=referral) | 可以 |
+| 1月7日 23:59 | **[2026 邯郸和氏璧奖 AIGC 短视频大赛](https://aicontest.nietzsci.com/contest/handan-heshibi-aigc-2026/)**<br>用 AI 拍一条 1~10 分钟的邯郸主题短片 | ¥450,000 | [邯郸市文化广电和旅游局](https://www.hdopc.com/competition/?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 
-## 2027 年 1 月截止
+## 1 月晚些时候截止
 
 | 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
 | --- | --- | --- | --- | --- |
-| 1月7日 23:59 | **[LibTV × HappyWan 中国人给全世界做剧大赛](https://aicontest.nietzsci.com/contest/libtv-happywan-ai-drama-2026/)**<br>用外语对白做一条 AI 短剧，韩剧、日剧、美剧、拉美剧等五个赛道 | ¥300,000 | [LiblibAI](https://www.libtv.com/activity/80?utm_source=aicontest.info&utm_medium=referral) | 可以 |
-| 1月7日 23:59 | **[2026 邯郸和氏璧奖 AIGC 短视频大赛](https://aicontest.nietzsci.com/contest/handan-heshibi-aigc-2026/)**<br>用 AI 拍一条 1~10 分钟的邯郸主题短片 | ¥450,000 | [邯郸市文化广电和旅游局](https://www.hdopc.com/competition/?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 1月8日 12:59 | **[Wiley AI Impact Award](https://aicontest.nietzsci.com/contest/wiley-ai-impact-award/)**<br>申报用 AI 加速医疗和生命科学研究、已经落地见效的成果 | $35,000 | [Wiley](https://www.wiley.com/en-us/campaign/ai-impact-award?utm_source=aicontest.info&utm_medium=referral) | 可以，限在职的生命科学研究人员 |
 | 1月8日 15:45 | **[Chroma Awards Season 2](https://aicontest.nietzsci.com/contest/chroma-awards-season-2/)**<br>用 AI 做短片、广告、MV 或网页游戏，5 个大类分别评奖 | $336,500 | [ElevenLabs](https://www.chromaawards.com/?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 1月8日 22:59 | **[Maekyung AladdinX AI 创业大赛](https://aicontest.nietzsci.com/contest/maekyung-aladdinx-ai-startup-contest/)**<br>用 AladdinX 说话做应用，不会写代码也行 | ₩17,000,000 | [韩国每日经济](https://challenge.aladdinx.app/?utm_source=aicontest.info&utm_medium=referral) | 没确认，决赛要到首尔 |
