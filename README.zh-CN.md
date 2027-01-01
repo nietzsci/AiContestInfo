@@ -1,6 +1,6 @@
 # 正在报名的 AI 比赛和黑客松
 
-**278 场，现金奖金合计约 $31,537,742。** 2027 年 1 月 1 日更新。
+**278 场，现金奖金合计约 $31,537,742。** 2027 年 1 月 2 日更新。
 
 这里的比赛都还在报名，上架前对着官网核过奖金、截止时间、参赛资格和主办方。收报名费的、查不到主办方的不收。
 
@@ -41,12 +41,12 @@
 | 1月7日 23:59 | **[2026 邯郸和氏璧奖 AIGC 短视频大赛](https://aicontest.nietzsci.com/contest/handan-heshibi-aigc-2026/)**<br>用 AI 拍一条 1~10 分钟的邯郸主题短片 | ¥450,000 | [邯郸市文化广电和旅游局](https://www.hdopc.com/competition/?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 1月8日 12:59 | **[Wiley AI Impact Award](https://aicontest.nietzsci.com/contest/wiley-ai-impact-award/)**<br>申报用 AI 加速医疗和生命科学研究、已经落地见效的成果 | $35,000 | [Wiley](https://www.wiley.com/en-us/campaign/ai-impact-award?utm_source=aicontest.info&utm_medium=referral) | 可以，限在职的生命科学研究人员 |
 | 1月8日 15:45 | **[Chroma Awards Season 2](https://aicontest.nietzsci.com/contest/chroma-awards-season-2/)**<br>用 AI 做短片、广告、MV 或网页游戏，5 个大类分别评奖 | $336,500 | [ElevenLabs](https://www.chromaawards.com/?utm_source=aicontest.info&utm_medium=referral) | 可以 |
+| 1月8日 22:59 | **[Maekyung AladdinX AI 创业大赛](https://aicontest.nietzsci.com/contest/maekyung-aladdinx-ai-startup-contest/)**<br>用 AladdinX 说话做应用，不会写代码也行 | ₩17,000,000 | [韩国每日经济](https://challenge.aladdinx.app/?utm_source=aicontest.info&utm_medium=referral) | 没确认，决赛要到首尔 |
 
 ## 1 月晚些时候截止
 
 | 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
 | --- | --- | --- | --- | --- |
-| 1月8日 22:59 | **[Maekyung AladdinX AI 创业大赛](https://aicontest.nietzsci.com/contest/maekyung-aladdinx-ai-startup-contest/)**<br>用 AladdinX 说话做应用，不会写代码也行 | ₩17,000,000 | [韩国每日经济](https://challenge.aladdinx.app/?utm_source=aicontest.info&utm_medium=referral) | 没确认，决赛要到首尔 |
 | 1月9日 08:00 | **[Emergent AI Video Fest](https://aicontest.nietzsci.com/contest/emergent-ai-video-fest/)**<br>用 Emergent 做视频发社交平台，按互动排名 | $26,400 | [Emergent](https://app.emergent.sh/video-fest?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 1月9日 09:00 | **[NOURISH 自身免疫数字健康挑战赛](https://aicontest.nietzsci.com/contest/nourish-digital-health-challenge/)**<br>做一个工具，帮自身免疫病患者记录饮食和症状的关系 | $650,000 | [NIH](https://www.nourishchallenge.org/?utm_source=aicontest.info&utm_medium=referral) | 不可以，限美国公民、绿卡和美国机构 |
 | 1月9日 12:59 | **[HolyMolly 互动内容创作赛第一季](https://aicontest.nietzsci.com/contest/holymolly-playable-jam-s1/)**<br>用提示词做一个圣诞、冬日或跨年主题的 3D 小游戏 | $14,000 | [HolyMolly](https://studio.holymolly.ai/christmas-challenge?utm_source=aicontest.info&utm_medium=referral) | 可以 |
