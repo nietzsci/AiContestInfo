@@ -1,6 +1,6 @@
 # AI competitions and hackathons open now
 
-**284 contests, $31,679,749 in cash prizes.** Updated January 2, 2027.
+**283 contests, $31,679,749 in cash prizes.** Updated January 2, 2027.
 
 Every contest here is open for entry and has been checked against its official rules: the prize, the deadline, who can enter and who runs it. Contests with an entry fee or an organizer we can't identify are left out. "Open" in the last column means no limit to one group; some contests still exclude a few countries, which each contest page lists.
 
@@ -10,7 +10,6 @@ Every contest here is open for entry and has been checked against its official r
 
 | Deadline (UTC) | Contest | Prize | Run by | Who can enter |
 | --- | --- | --- | --- | --- |
-| Jan 2, 14:59 | **[2026 Cheonan Ideas Contest for an AI Basic Society](https://aicontest.info/contest/cheonan-ai-basic-society-ideas-2026/)**<br>Propose an AI idea that improves daily life in Cheonan, Korea. No product needed. | Worth ₩1,500,000 | [KOREATECH](https://walla.my/v/tl4z1eDix3EfJ11qyOrR?utm_source=aicontest.info&utm_medium=referral) | Students at Korean universities only |
 | Jan 3, 10:00 | **[Huawei Algorithm Challenge: Online Kernel-Graph Scheduling for Inference Requests](https://aicontest.info/contest/huawei-1300000410/)**<br>Schedule inference request compute graphs onto multiple GPUs as they arrive, keeping latency low. | ¥150,000 | [Huawei](https://developer.huaweicloud.com/competition/information/1300000410/introduction?utm_source=aicontest.info&utm_medium=referral) | Open; Chinese platform account needed |
 | Jan 3, 15:59 | **[Yichun AIGC Contest](https://aicontest.info/contest/yichun-aigc-contest-2026/)**<br>Use AI to write, design or film a work about the city of Yichun and Mingyue Mountain. | Cash, amount not published | [Publicity Department of Yichun](https://mp.weixin.qq.com/s/rhy4Z3L5b2MvtLehFQzcLA) | Open |
 | Jan 3, 15:59 | **[Hong Kong AI Agent Challenge: Agent in Actions](https://aicontest.info/contest/hk-ai-agent-challenge-2027/)**<br>Build an AI agent that can be put to real use, with registration and submission online. | HK$500,000 | [Hong Kong Cyberport](https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge-agents-in-actions/?utm_source=aicontest.info&utm_medium=referral) | University students, research institutions and companies |
@@ -44,12 +43,12 @@ Every contest here is open for entry and has been checked against its official r
 | Jan 9, 00:00 | **[Emergent AI Video Fest](https://aicontest.info/contest/emergent-ai-video-fest/)**<br>Make a video with Emergent, post it on social media and get ranked by engagement. | $26,400 | [Emergent](https://app.emergent.sh/video-fest?utm_source=aicontest.info&utm_medium=referral) | Open |
 | Jan 9, 01:00 | **[NOURISH: Autoimmunity Digital Health Challenge](https://aicontest.info/contest/nourish-digital-health-challenge/)**<br>Build a tool that helps people with autoimmune diseases track how diet relates to their symptoms. | $650,000 | [NIH](https://www.nourishchallenge.org/?utm_source=aicontest.info&utm_medium=referral) | US citizens, permanent residents and US organizations only |
 | Jan 9, 04:59 | **[HolyMolly Playable Jam Season 1](https://aicontest.info/contest/holymolly-playable-jam-s1/)**<br>Use prompts to make a small 3D game with a Christmas, winter or New Year theme. | $14,000 | [HolyMolly](https://studio.holymolly.ai/christmas-challenge?utm_source=aicontest.info&utm_medium=referral) | Open |
+| Jan 9, 09:00 | **[AI Memory Mini Hackathon Shanghai](https://aicontest.info/contest/ai-memory-mini-hackathon-shanghai-2027/)**<br>Plug MemOS memory into your project so a new agent can carry on the work from a single sentence. | ¥3,000 | [MemTensor](https://www.tsalon.tech/en/events/ai-memory-hackathon-shanghai/?utm_source=aicontest.info&utm_medium=referral) | In person in Shanghai only |
 
 ## Later in January 2027
 
 | Deadline (UTC) | Contest | Prize | Run by | Who can enter |
 | --- | --- | --- | --- | --- |
-| Jan 9, 09:00 | **[AI Memory Mini Hackathon Shanghai](https://aicontest.info/contest/ai-memory-mini-hackathon-shanghai-2027/)**<br>Plug MemOS memory into your project so a new agent can carry on the work from a single sentence. | ¥3,000 | [MemTensor](https://www.tsalon.tech/en/events/ai-memory-hackathon-shanghai/?utm_source=aicontest.info&utm_medium=referral) | In person in Shanghai only |
 | Jan 10, 10:00 | **[Open Gravity OPC Pioneer Challenge (Yancheng)](https://aicontest.info/contest/opencsg-opc-pioneer-challenge-yancheng/)**<br>Build an AI app prototype that uses models from the Open Yancheng OPC community platform. | ¥500,000 | [OpenCSG](https://opencsg.com/academy/hackathon/b71a9b25-cd68-4632-bc0b-22833e18517a?utm_source=aicontest.info&utm_medium=referral) | Final pitch held in person in Yancheng |
 | Jan 10, 14:59 | **[2027 Beyond Your Imagination AI Short Video Contest](https://aicontest.info/contest/adoba-beyond-your-imagination-2027/)**<br>Make an AI short video that shows how you imagine 2027. | ₩3,500,000 | [adoba](https://aigc.adobaro.com/events?utm_source=aicontest.info&utm_medium=referral) | Adults in Korea only |
 | Jan 10, 14:59 | **[1st AIMMOVIE AI Film Awards](https://aicontest.info/contest/aimmovie-ai-film-awards/)**<br>Submit a fully AI-made film of 5 to 30 minutes. Audience votes count for 70% of the final ranking. | ₩7,300,000 | [AIMMOVIE](https://awards.aimmovie.com/?utm_source=aicontest.info&utm_medium=referral) | Open |

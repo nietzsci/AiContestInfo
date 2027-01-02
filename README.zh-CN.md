@@ -1,6 +1,6 @@
 # 正在报名的 AI 比赛和黑客松
 
-**284 场，现金奖金合计约 $31,679,749。** 2027 年 1 月 2 日更新。
+**283 场，现金奖金合计约 $31,679,749。** 2027 年 1 月 3 日更新。
 
 这里的比赛都还在报名，上架前对着官网核过奖金、截止时间、参赛资格和主办方。收报名费的、查不到主办方的不收。
 
@@ -10,7 +10,6 @@
 
 | 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
 | --- | --- | --- | --- | --- |
-| 1月2日 22:59 | **[2026 天安市 AI 基本社会点子赛](https://aicontest.nietzsci.com/contest/cheonan-ai-basic-society-ideas-2026/)**<br>给韩国天安市想一个用 AI 改善市民生活的点子，不用做出成品 | 相当于 ₩1,500,000 | [韩国技术教育大学](https://walla.my/v/tl4z1eDix3EfJ11qyOrR?utm_source=aicontest.info&utm_medium=referral) | 不可以，限韩国在校大学生和研究生 |
 | 1月3日 18:00 | **[华为算法挑战赛：推理请求内核图在线调度](https://aicontest.nietzsci.com/contest/huawei-1300000410/)**<br>把在线到达的推理请求计算图调度到多块 GPU 上，压低延迟 | ¥150,000 | [华为](https://developer.huaweicloud.com/competition/information/1300000410/introduction?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 1月3日 23:59 | **[宜春 AIGC 创作大赛](https://aicontest.nietzsci.com/contest/yichun-aigc-contest-2026/)**<br>用 AI 写文章、做海报或短视频，讲宜春和明月山 | 有奖金，金额没公布 | [宜春市委宣传部](https://mp.weixin.qq.com/s/rhy4Z3L5b2MvtLehFQzcLA) | 可以 |
 | 1月3日 23:59 | **[智赋香江 AI 智能体应用大赛](https://aicontest.nietzsci.com/contest/hk-ai-agent-challenge-2027/)**<br>做一个能落地的 AI 智能体，线上报名和交材料 | HK$500,000 | [香港数码港](https://www.cyberport.hk/file/news/hong-kong-ai-agent-challenge-agents-in-actions/?utm_source=aicontest.info&utm_medium=referral) | 可以，限高校学生、科研机构和企业 |
@@ -44,12 +43,12 @@
 | 1月9日 08:00 | **[Emergent AI Video Fest](https://aicontest.nietzsci.com/contest/emergent-ai-video-fest/)**<br>用 Emergent 做视频发社交平台，按互动排名 | $26,400 | [Emergent](https://app.emergent.sh/video-fest?utm_source=aicontest.info&utm_medium=referral) | 可以 |
 | 1月9日 09:00 | **[NOURISH 自身免疫数字健康挑战赛](https://aicontest.nietzsci.com/contest/nourish-digital-health-challenge/)**<br>做一个工具，帮自身免疫病患者记录饮食和症状的关系 | $650,000 | [NIH](https://www.nourishchallenge.org/?utm_source=aicontest.info&utm_medium=referral) | 不可以，限美国公民、绿卡和美国机构 |
 | 1月9日 12:59 | **[HolyMolly 互动内容创作赛第一季](https://aicontest.nietzsci.com/contest/holymolly-playable-jam-s1/)**<br>用提示词做一个圣诞、冬日或跨年主题的 3D 小游戏 | $14,000 | [HolyMolly](https://studio.holymolly.ai/christmas-challenge?utm_source=aicontest.info&utm_medium=referral) | 可以 |
+| 1月9日 17:00 | **[AI Memory Mini Hackathon 上海站](https://aicontest.nietzsci.com/contest/ai-memory-mini-hackathon-shanghai-2027/)**<br>把 MemOS 记忆接进项目，让新 Agent 一句话接着干 | ¥3,000 | [MemTensor](https://www.tsalon.tech/en/events/ai-memory-hackathon-shanghai/?utm_source=aicontest.info&utm_medium=referral) | 可以，要到上海线下参赛 |
 
 ## 1 月晚些时候截止
 
 | 截止（北京时间） | 比赛 | 奖金 | 主办方 | 中国大陆能不能参加 |
 | --- | --- | --- | --- | --- |
-| 1月9日 17:00 | **[AI Memory Mini Hackathon 上海站](https://aicontest.nietzsci.com/contest/ai-memory-mini-hackathon-shanghai-2027/)**<br>把 MemOS 记忆接进项目，让新 Agent 一句话接着干 | ¥3,000 | [MemTensor](https://www.tsalon.tech/en/events/ai-memory-hackathon-shanghai/?utm_source=aicontest.info&utm_medium=referral) | 可以，要到上海线下参赛 |
 | 1月10日 18:00 | **[开放引力 OPC 先锋挑战赛（盐城站）](https://aicontest.nietzsci.com/contest/opencsg-opc-pioneer-challenge-yancheng/)**<br>用开放盐城 OPC 社区平台的模型做一个 AI 应用原型 | ¥500,000 | [OpenCSG](https://opencsg.com/academy/hackathon/b71a9b25-cd68-4632-bc0b-22833e18517a?utm_source=aicontest.info&utm_medium=referral) | 可以，决赛要到盐城路演 |
 | 1月10日 22:59 | **[2027 Beyond Your Imagination AI 短视频大赛](https://aicontest.nietzsci.com/contest/adoba-beyond-your-imagination-2027/)**<br>用 AI 做一支短视频，拍出你想象中的 2027 年 | ₩3,500,000 | [adoba](https://aigc.adobaro.com/events?utm_source=aicontest.info&utm_medium=referral) | 不可以，限韩国国内成年人 |
 | 1月10日 22:59 | **[AIMMOVIE AI Film Awards](https://aicontest.nietzsci.com/contest/aimmovie-ai-film-awards/)**<br>投一部 5~30 分钟的全 AI 电影，观众投票占七成 | ₩7,300,000 | [AIMMOVIE](https://awards.aimmovie.com/?utm_source=aicontest.info&utm_medium=referral) | 可以 |
